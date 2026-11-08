@@ -30,18 +30,26 @@ assert gpu, "No GPU found: select an L4 runtime (Runtime -> Change runtime type)
 assert "T4" not in gpu, "T4 does not support bf16: select an L4 runtime"
 print("GPU:", gpu)
 
+token = None
 try:
     from google.colab import userdata
     token = userdata.get("GITHUB_TOKEN")
-except Exception:
+except Exception as e:
+    print("Could not read the GITHUB_TOKEN secret (", type(e).__name__, "). Add it in the key icon on the left, "
+          "switch on 'Notebook access', then rerun this cell. Or paste the token here:")
     from getpass import getpass
-    token = getpass("GitHub token: ")
+    token = getpass("GitHub token: ").strip()
+assert token, "no GitHub token given"
 if os.path.exists("/content/churro-newspaper/.git"):
-    !cd /content/churro-newspaper && git pull -q
+    !cd /content/churro-newspaper && git pull
     print("repo updated")
 else:
-    !git clone -q https://{{token}}@github.com/{REPO} /content/churro-newspaper
-    print("repo cloned")
+    r = subprocess.run(f"git clone https://{{token}}@github.com/{REPO} /content/churro-newspaper",
+                       shell=True, capture_output=True, text=True)
+    print(r.stdout, r.stderr.replace(token, "***"))
+assert os.path.exists("/content/churro-newspaper/README.md"), \\
+    "clone failed: check that the token has read access to the Contents of yatingzhuzz/churro-newspaper"
+print("repo ready")
 %cd /content/churro-newspaper
 !ls''')
 
