@@ -53,6 +53,22 @@ print("repo ready")
 %cd /content/churro-newspaper
 !ls''')
 
+md("## 1b. Keep data and results in Google Drive\nThe Colab machine's disk is wiped when the runtime is recycled. This cell mounts your Google Drive and points the `data/` and `results/` folders at `My Drive/churro-newspaper/`, so downloaded pages, rendered sets and model outputs survive. Every script caches its outputs, so after a crash rerunning a cell continues where it stopped.")
+code('''import os
+from google.colab import drive
+drive.mount("/content/drive")
+store = "/content/drive/MyDrive/churro-newspaper"
+for d in ("data", "results"):
+    os.makedirs(f"{store}/{d}", exist_ok=True)
+    link = f"/content/churro-newspaper/{d}"
+    if os.path.islink(link):
+        os.unlink(link)
+    elif os.path.isdir(link):
+        !rm -rf {link}
+    os.symlink(f"{store}/{d}", link)
+print("data/ and results/ now live in Google Drive:", store)
+!ls -la /content/churro-newspaper | grep -E "data|results"''')
+
 md("## 2. Install dependencies and fonts, start CHURRO\n`transformers` is pinned to 4.55.2 for vLLM 0.10.2. The server starts in the background and takes a few minutes; step 3 does not need it.")
 code('''!pip install -q vllm==0.10.2 "transformers==4.55.2" -r requirements.txt
 !apt-get -qq install -y fonts-noto-cjk fonts-arphic-uming > /dev/null
