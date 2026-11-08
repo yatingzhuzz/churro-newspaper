@@ -9,21 +9,21 @@ code = lambda s: cells.append(nbf.v4.new_code_cell(s))
 
 md(f"""# CHURRO on Republican-era Chinese newspapers: agent tools (week of Nov 2)
 
-CS224V project. Everything here uses the **original, untrained CHURRO-3B**; the fine-tuned model from Kevin's run plugs in later by changing the vLLM command (step 4). Real pages come only from the **dev** split.
+CS224V project. Everything here uses the **original, untrained CHURRO-3B**; a fine-tuned checkpoint can be served under the same name later (see README). Real pages come only from the **dev** split.
 
 The code lives in GitHub ([{REPO}](https://github.com/{REPO})); this notebook only runs it. Steps:
 
-1. Clone the repo (private: needs a GitHub token in Colab secrets, see step 1).
+1. Clone the repo.
 2. Install dependencies, fonts, start CHURRO.
-3. Prepare real dev pages and the Wikisource text corpus (same as last week).
-4. **Render a base set** with `render.py` from `configs/base.json` (same settings as last week's best set S2, but every rule is now a knob in the config).
+3. Prepare real dev pages and the Wikisource text corpus.
+4. **Render a base set** with `render.py` from `configs/base.json` (settings of the week-2 set S2, every rule as a knob in the config).
 5. **CHURRO reads the base set** → per-page scores.
 6. **`analyze_errors.py`**: which kinds of pages (character size, aging, blocks, ads, column length, ...) does the model score worst on?
 7. **`probe.py`**: try the candidate rule changes in `configs/candidates.json`, rank them by how much they hurt the model, and flag the ones that no longer look like real newspapers.
 
 Needs an **L4** runtime (Runtime → Change runtime type).""")
 
-md("## 1. GPU check + clone the repo\nThe repo is private. Create a GitHub token (GitHub → Settings → Developer settings → Fine-grained tokens, repository access: this repo, permission: Contents read) and store it in Colab as a secret named `GITHUB_TOKEN` (key icon in the left sidebar, allow notebook access). Without the secret you are prompted for it.")
+md("## 1. GPU check + clone the repo\nThe repo is private: cloning needs a fine-grained GitHub token (Contents: read) stored as the Colab secret `GITHUB_TOKEN`.")
 code(f'''import subprocess, os
 gpu = subprocess.run("nvidia-smi --query-gpu=name --format=csv,noheader", shell=True, capture_output=True, text=True).stdout.strip()
 assert gpu, "No GPU found: select an L4 runtime (Runtime -> Change runtime type)"
@@ -53,7 +53,7 @@ print("repo ready")
 %cd /content/churro-newspaper
 !ls''')
 
-md("## 1b. Keep data and results in Google Drive\nThe Colab machine's disk is wiped when the runtime is recycled. This cell mounts your Google Drive and points the `data/` and `results/` folders at `My Drive/churro-newspaper/`, so downloaded pages, rendered sets and model outputs survive. Every script caches its outputs, so after a crash rerunning a cell continues where it stopped.")
+md("## 1b. Keep data and results in Google Drive\nThe Colab machine's disk is wiped when the runtime is recycled. This cell mounts Google Drive and points the `data/` and `results/` folders at `My Drive/churro-newspaper/`, so downloaded pages, rendered sets and model outputs survive. Every script caches its outputs, so after a crash rerunning a cell continues where it stopped.")
 code('''import os
 from google.colab import drive
 drive.mount("/content/drive")
@@ -92,7 +92,7 @@ except Exception:
         "> /content/vllm.log 2>&1", shell=True, start_new_session=True)
     print("CHURRO server starting; log at /content/vllm.log")''')
 
-md("## 3. Real dev pages + text corpus\nSame as last week: 30 Chinese printed dev pages, and Republican-era text from Chinese Wikisource (not in CHURRO's training data). Takes a few minutes the first time.")
+md("## 3. Real dev pages + text corpus\n30 Chinese printed dev pages, and Republican-era text from Chinese Wikisource (not in CHURRO's training data). Takes a few minutes the first time.")
 code('''%cd /content/churro-newspaper
 !python prepare_data.py real --split dev
 !python prepare_data.py wikisource --max_chars 3000000
@@ -112,7 +112,7 @@ ax[1].imshow(Image.open(p[:-4] + "_debug.jpg")); ax[1].axis("off")
 plt.tight_layout(); plt.show()
 import json; print(json.dumps(json.load(open(p[:-4] + ".json"))["features"], ensure_ascii=False, indent=1))''')
 
-md("## 5. CHURRO reads the base set\nWaits for the server, then transcribes the 20 pages whole (2 requests at a time; outputs are cached, so rerunning resumes). Also runs the real dev pages whole if last week's result is not there, because step 7 needs them as the realism reference.")
+md("## 5. CHURRO reads the base set\nWaits for the server, then transcribes the 20 pages whole (2 requests at a time; outputs are cached, so rerunning resumes). Also runs the real dev pages whole if that result is not there yet, because step 7 needs them as the realism reference.")
 code('''import time, urllib.request
 for i in range(120):
     try:

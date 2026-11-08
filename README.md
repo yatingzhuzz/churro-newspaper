@@ -20,16 +20,16 @@ prepare_data.py      exports real Chinese printed dev pages; builds text corpora
 add_text.py          adds extra plain-text sources to the corpus (Simplified -> Traditional)
 coverage.py          character coverage of the real transcriptions by a corpus
 inspect_gold.py      structure of the real gold XML (pages per file, tags, line length, punctuation)
-configs/             base.json (= last week's v0.1 settings), candidates.json (rule changes for probe.py)
-notebooks/           Colab notebooks: week1 = last week's experiments (self-contained), week3 = the tools above
+configs/             base.json (renderer settings of the week-2 set S2), candidates.json (rule changes for probe.py)
+notebooks/           Colab notebooks: week 2 experiments (self-contained) and week 3 tools
 samples/             small invented sample text for smoke tests (not used in experiments)
 ```
 
 ## How to run
 
 On Colab: open `notebooks/CHURRO_week3_agent_tools.ipynb` (L4 runtime). It clones this repo, installs
-everything, starts CHURRO with vLLM and runs the steps below in order. The repo is private, so the
-notebook needs a GitHub token stored as the Colab secret `GITHUB_TOKEN` (see its first cell).
+everything, starts CHURRO with vLLM and runs the steps below in order. Cloning a private repo from
+Colab needs a GitHub token in the Colab secret `GITHUB_TOKEN`.
 
 Command-line equivalents (GPU only needed for the steps that call the model):
 
@@ -61,7 +61,7 @@ To probe a **fine-tuned** model instead of the original, serve its checkpoint un
 
 ## The config (what the agent can change)
 
-`configs/base.json` reproduces last week's best settings (two-page spreads, 12–18 px type, aging
+`configs/base.json` reproduces the week-2 set S2 (two-page spreads, 12–18 px type, aging
 strength 1.0–1.6, Wikisource text). Every value is documented at the top of `render.py`. The groups:
 
 | group | knobs |
@@ -79,6 +79,11 @@ same `"group.key": value` form.
 Each rendered page writes a `.json` with its layout and a `features` block (the values it actually
 got: character size, aging strength, number of blocks / ads / continuations, mean column length,
 which aging effects fired, ...). `analyze_errors.py` groups scores by these features.
+
+## Where things are
+
+- Code: this repo.
+- Weekly reports, project notes and raw results (model outputs, rendered pages): the shared Google Drive folder `CS 224 V`.
 
 ## Data handling
 

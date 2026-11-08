@@ -1,6 +1,6 @@
 """Synthetic Republican-era Chinese newspaper pages, driven by a JSON config (v1).
 
-Same renderer as last week's render_v0.py (rule-based layouts = baseline B1), but every rule
+Same renderer as the week-2 render_v0.py (rule-based layouts), but every rule
 that used to be a number inside the code is now a knob in a config file, so an agent (or a
 person) can change the rules without touching the code.
 
@@ -16,7 +16,7 @@ For each page it writes:
   python render.py --config configs/base.json --n 20 --seed 0 --out data/synth/base
   python render.py --config configs/base.json --set layout.p_ad=0.5 degrade.strength=1.4 --out data/synth/try1
 
-Knobs (configs/base.json reproduces last week's v0.1 settings):
+Knobs (configs/base.json reproduces the week-2 set S2):
   page.width/height        pixels of one page (a spread is two pages side by side)
   page.spread              true = two-page spread, smaller page number on the left and first in the gold
   page.margin_frac         page margin as a fraction of the width
