@@ -1,0 +1,7 @@
+pillow
+numpy
+opencv-python-headless
+fonttools
+rapidfuzz
+datasets
+opencc-python-reimplemented

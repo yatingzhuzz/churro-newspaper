@@ -1,0 +1,17 @@
+[
+ {"name": "small_type", "set": {"text.body_size": [9, 12]}},
+ {"name": "large_type", "set": {"text.body_size": [18, 24]}},
+ {"name": "short_columns", "set": {"layout.max_column_chars": 8}},
+ {"name": "more_cuts", "set": {"layout.max_depth": [5, 6], "layout.min_block_w_chars": 5, "layout.min_block_h_chars": 6}},
+ {"name": "fewer_cuts", "set": {"layout.max_depth": [2, 3]}},
+ {"name": "dense_columns", "set": {"layout.column_pitch": [1.1, 1.25]}},
+ {"name": "more_ads", "set": {"layout.p_ad": 0.5}},
+ {"name": "no_ads", "set": {"layout.p_ad": 0.0, "layout.p_figure": 0.0}},
+ {"name": "more_continuation", "set": {"layout.p_continue": 0.8}},
+ {"name": "horizontal_headlines", "set": {"layout.p_horizontal_headline": 0.8}},
+ {"name": "no_block_borders", "set": {"layout.block_borders": false}},
+ {"name": "heavy_aging", "set": {"degrade.strength": [1.6, 2.2]}},
+ {"name": "clean_scan", "set": {"degrade.strength": [0.3, 0.6]}},
+ {"name": "show_through", "set": {"degrade.show_through_prob": 1.0, "degrade.show_through": 0.25}},
+ {"name": "low_res", "set": {"degrade.downscale_prob": 1.0, "degrade.downscale": [0.45, 0.6]}}
+]

@@ -1,0 +1,122 @@
+{
+ "page": {
+  "width": 1300,
+  "height": 1850,
+  "spread": true,
+  "margin_frac": 0.04,
+  "masthead_h_frac": 0.06
+ },
+ "text": {
+  "corpus": [
+   "data/corpus/wikisource_roc.jsonl"
+  ],
+  "punct": "sparse",
+  "body_size": [
+   12,
+   18
+  ]
+ },
+ "fonts": {
+  "body": [
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc:3"
+  ],
+  "bold": [
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc:3"
+  ]
+ },
+ "layout": {
+  "max_depth": [
+   3,
+   5
+  ],
+  "min_block_w_chars": 7,
+  "min_block_h_chars": 9,
+  "early_stop_prob": 0.25,
+  "top_vertical_prob": 0.35,
+  "cut_range": [
+   0.3,
+   0.7
+  ],
+  "p_ad": 0.25,
+  "p_figure": 0.08,
+  "p_continue": 0.4,
+  "column_pitch": [
+   1.3,
+   1.6
+  ],
+  "tiers": [
+   1,
+   1,
+   2,
+   3
+  ],
+  "max_column_chars": null,
+  "headline_scale": [
+   1.6,
+   2.6
+  ],
+  "p_horizontal_headline": 0.3,
+  "p_subhead": 0.5,
+  "block_borders": true,
+  "ad_border_styles": [
+   "single",
+   "single",
+   "double",
+   "dotted",
+   "none"
+  ]
+ },
+ "degrade": {
+  "strength": [
+   1.0,
+   1.6
+  ],
+  "ink_spread_prob": 0.35,
+  "ink_erode_prob": 0.1,
+  "fade": 0.4,
+  "broken_type": 0.03,
+  "show_through_prob": 0.5,
+  "show_through": 0.12,
+  "paper_tones": [
+   [
+    236,
+    228,
+    205
+   ],
+   [
+    225,
+    220,
+    205
+   ],
+   [
+    240,
+    238,
+    232
+   ],
+   [
+    215,
+    205,
+    180
+   ]
+  ],
+  "paper_noise": 8,
+  "crease_prob": 0.35,
+  "vignette": 0.25,
+  "blur": [
+   0.3,
+   1.2
+  ],
+  "rotation": 0.8,
+  "scan_noise": 4,
+  "grayscale_prob": 0.6,
+  "downscale_prob": 0.5,
+  "downscale": [
+   0.6,
+   0.9
+  ],
+  "jpeg_quality": [
+   45,
+   90
+  ]
+ }
+}
