@@ -621,9 +621,12 @@ def page_xml(header_cols, blocks) -> str:
 
     page_no = [c for c in header_cols if c.kind == "pageno"]
     mast = [c for c in header_cols if c.kind != "pageno"]
-    out = ["  <Page>\n    <Header>\n",
-           "".join(f"      <PageNumber>{escape(c.text)}</PageNumber>\n" for c in page_no),
-           heading(mast, "      "), "    </Header>\n    <Body>\n"]
+    out = ["  <Page>\n"]
+    if header_cols:  # a crop of a page (one article, one block) has no masthead and so no Header
+        out += ["    <Header>\n",
+                "".join(f"      <PageNumber>{escape(c.text)}</PageNumber>\n" for c in page_no),
+                heading(mast, "      "), "    </Header>\n"]
+    out.append("    <Body>\n")
     for b in blocks:
         if b.kind == "figure":
             continue

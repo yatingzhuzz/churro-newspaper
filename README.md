@@ -11,6 +11,7 @@ find where it fails → change the rules → render again.
 
 ```
 render.py            synthetic page renderer; every rule is a knob in a JSON config (configs/base.json)
+build_dataset.py     builds a mixed training set from the renderer (kinds of examples x difficulty levels, configs/training_mix.json)
 analyze_errors.py    which kinds of pages does the model score worst on? (joins scores with page features)
 probe.py             tries candidate rule changes, ranks them by how much they hurt the model, flags unrealistic ones
 crop_diagnostic.py   has CHURRO read a folder of pages (whole and/or in tiles) and scores them
@@ -20,8 +21,9 @@ prepare_data.py      exports real Chinese printed dev pages; builds text corpora
 add_text.py          adds extra plain-text sources to the corpus (Simplified -> Traditional)
 coverage.py          character coverage of the real transcriptions by a corpus
 inspect_gold.py      structure of the real gold XML (pages per file, tags, line length, punctuation)
-configs/             base.json (renderer settings of the week-2 set S2), candidates.json (rule changes for probe.py)
-notebooks/           Colab notebooks: week 2 experiments (self-contained) and week 3 tools
+configs/             base.json (renderer settings of the week-2 set S2), candidates.json (rule changes for probe.py),
+                     training_mix.json (what a training set is made of)
+notebooks/           Colab notebooks: week 2 experiments (self-contained), week 3 tools, building a training set
 samples/             small invented sample text for smoke tests (not used in experiments)
 ```
 
@@ -79,6 +81,56 @@ same `"group.key": value` form.
 Each rendered page writes a `.json` with its layout and a `features` block (the values it actually
 got: character size, aging strength, number of blocks / ads / continuations, mean column length,
 which aging effects fired, ...). `analyze_errors.py` groups scores by these features.
+
+## Building a training set
+
+`build_dataset.py` turns the renderer into a training set with a fixed composition, set in
+`configs/training_mix.json`. On Colab: `notebooks/CHURRO_training_set.ipynb` (no GPU needed except
+for the optional check against the model).
+
+| in the mix file | meaning |
+| --- | --- |
+| `kinds` | share of two-page spreads, single pages, single articles (headline block plus the blocks the article continues into, rest of the page blanked), single blocks (or a few neighbouring columns), and `replay` = pages of CHURRO's own training set |
+| `difficulty` | share of three levels: `real_like` (base rules plus a random 2–4 of the rule changes in `changes`, found with `probe.py`), `standard` (base rules), `easy` (large type, light aging) |
+| `max_chars` | an example with a longer transcription is drawn again, so every example fits the model's sequence length |
+| `legible` | an example is aged again or drawn again until its body text can still be read off the pixels (smallest character size after a low-resolution scan; largest blur relative to character size) |
+| `text` | the corpus is split by document into a training part and a held-out part that is never rendered into training images |
+
+```bash
+python prepare_data.py wikisource --max_chars 12000000 --out_file data/corpus/wikisource_roc_12m.jsonl
+python build_dataset.py corpus                        # split the text; the held-out part is then frozen
+python build_dataset.py check --n 20                  # spreads per difficulty level -> data/synth/check/<level>/
+python build_dataset.py check_report                  # density and character coverage vs. real dev pages; model scores once crop_diagnostic.py has run
+python build_dataset.py render --total 10000 --workers 8                # the training set -> data/training_set/train/shard-*/
+python build_dataset.py render --split test_heldout_text --shards 0     # test pages from unseen text
+python build_dataset.py render --split test_seen_text --shards 0        # test pages from training text
+python build_dataset.py replay --total 10000          # ids of the CHURRO training pages (train split) to mix in
+python build_dataset.py verify                        # every finished shard complete? (--deep decodes all images, --fix removes broken ones)
+python build_dataset.py stats                         # examples per kind and level, characters, approximate tokens, how each run built them
+python build_dataset.py list --kinds spread,page --n 5000 --out_file subset.jsonl   # a subset for one training run
+```
+
+**Growing a set.** Each shard holds every kind and level in the mix's proportions and is rendered
+independently. `--total 10000` now and `--total 20000` later (same `--out`) adds shards and keeps
+the first ones, so the larger set contains the smaller one; `replay` extends its choice the same way.
+Shards can also be split over machines (`--shards 0-9` here, `10-19` there).
+
+**Stopping and resuming.** A shard is finished when its `.jsonl` exists (written last). A rerun
+skips finished shards and redoes a half-built one. `--tar --tmp <local dir>` renders locally and
+moves one archive per shard to `--out` (for network drives); `verify` compares each archive with
+its recorded size.
+
+**What a set was built with.** `<out>/mix.json` and `drawing_rules.json` hold the composition and
+every renderer setting; `build_log.jsonl` has one line per run (time, machine, command, git commit,
+text version, fonts, library versions) and every example row names its run. A run whose mix,
+drawing rules or installed fonts differ from the earlier shards stops with an explanation.
+
+**What is kept apart for evaluation.** Held-out text (5% of the documents) is never rendered into
+training images and stays frozen when the corpus grows; `test_seen_text` and `test_heldout_text`
+are rendered from the two parts with seeds of their own. Only real *dev* pages are used for the
+checks, and `replay` reads only the dataset's *train* split. Characters are not held out: test
+pages show unseen passages, not unseen characters (`check_report` lists the characters of the real
+dev pages that the training text lacks).
 
 ## Where things are
 

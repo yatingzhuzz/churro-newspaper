@@ -1,0 +1,123 @@
+{
+ "name": "mix_v1",
+ "seed": 2026,
+ "total": 20000,
+ "shard_size": 450,
+ "base_config": "configs/base.json",
+ "max_chars": 11000,
+ "legible": {
+  "min_char_px": 8,
+  "max_blur_per_char_px": 0.09
+ },
+ "kinds": {
+  "spread": 0.25,
+  "page": 0.3,
+  "article": 0.2,
+  "block": 0.15,
+  "replay": 0.1
+ },
+ "article": {
+  "min_chars": 60,
+  "multi_block_weight": 2
+ },
+ "block": {
+  "min_chars": 20,
+  "p_columns": 0.3,
+  "columns": [
+   2,
+   6
+  ]
+ },
+ "difficulty": {
+  "real_like": {
+   "share": 0.5,
+   "n_changes": [
+    2,
+    4
+   ]
+  },
+  "standard": {
+   "share": 0.3,
+   "set": {}
+  },
+  "easy": {
+   "share": 0.2,
+   "set": {
+    "text.body_size": [
+     18,
+     24
+    ],
+    "degrade.strength": [
+     0.3,
+     0.6
+    ]
+   }
+  }
+ },
+ "changes": {
+  "small_type": {
+   "text.body_size": [
+    9,
+    12
+   ]
+  },
+  "low_res": {
+   "degrade.downscale_prob": 1.0,
+   "degrade.downscale": [
+    0.45,
+    0.6
+   ]
+  },
+  "horizontal_headlines": {
+   "layout.p_horizontal_headline": 0.8
+  },
+  "more_continuation": {
+   "layout.p_continue": 0.8
+  },
+  "heavy_aging": {
+   "degrade.strength": [
+    1.6,
+    2.2
+   ]
+  },
+  "more_ads": {
+   "layout.p_ad": 0.5
+  }
+ },
+ "exclusive": [
+  [
+   "small_type",
+   "low_res"
+  ]
+ ],
+ "text": {
+  "corpus": [
+   "data/corpus/wikisource_roc_12m.jsonl"
+  ],
+  "heldout_share": 0.05,
+  "chunk_chars": 4000
+ },
+ "fonts": {
+  "body": [
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc:3",
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc:3",
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-Medium.ttc:3",
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-Light.ttc:3",
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-SemiBold.ttc:3",
+   "/usr/share/fonts/truetype/arphic/uming.ttc:2",
+   "/usr/share/fonts/truetype/arphic/uming.ttc:2",
+   "/usr/share/fonts/truetype/arphic/ukai.ttc:2"
+  ],
+  "bold": [
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc:3",
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc:3",
+   "/usr/share/fonts/opentype/noto/NotoSerifCJK-Black.ttc:3",
+   "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc:3"
+  ]
+ },
+ "replay": {
+  "balance": 0.5,
+  "run_length": 8,
+  "gold_column": "cleaned_transcription"
+ }
+}

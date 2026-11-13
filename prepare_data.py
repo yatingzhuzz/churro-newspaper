@@ -210,9 +210,10 @@ def cmd_wikisource(a):
         if n_chars >= a.max_chars:
             break
     os.makedirs(os.path.dirname(a.out_file) or ".", exist_ok=True)
-    with open(a.out_file, "w", encoding="utf-8") as fh:
+    with open(a.out_file + ".part", "w", encoding="utf-8") as fh:
         for d in docs:
             fh.write(json.dumps(d, ensure_ascii=False) + "\n")
+    os.replace(a.out_file + ".part", a.out_file)  # an interrupted run never leaves a half-written corpus behind
     print(f"scanned {seen} Wikisource pages")
     print("example titles:", " | ".join(d["title"] for d in docs[:15]))
     report(docs, a.out_file)
