@@ -1,0 +1,3281 @@
+{
+  "schema_version": "1.0",
+  "spread_id": "jb_3801_1939-04-27_0002to0003",
+  "split": "dev",
+  "era": "1939",
+  "issue_seq": "3801",
+  "issue_date": "1939-04-27",
+  "page_numbers": [
+    2,
+    3
+  ],
+  "page_reading_order": [
+    "right",
+    "left"
+  ],
+  "image": {
+    "native_wh": [
+      3000,
+      2126
+    ],
+    "gutter_x": 1611,
+    "halfpages": {
+      "left": {
+        "wh": [
+          1623,
+          2126
+        ],
+        "x_offset": 0
+      },
+      "right": {
+        "wh": [
+          1401,
+          2126
+        ],
+        "x_offset": 1599
+      }
+    },
+    "files": {
+      "spread": "jb_3801_1939-04-27_0002to0003__spread.jpg",
+      "left": "jb_3801_1939-04-27_0002to0003__left.png",
+      "right": "jb_3801_1939-04-27_0002to0003__right.png"
+    }
+  },
+  "metrics": {
+    "page_nls": 52.57,
+    "oracle_order_upper_bound_nls": 79.53,
+    "order_gap_pp": 26.96,
+    "char_bag_recall": 88.8,
+    "char_bag_precision": 94.7,
+    "char_bag_f1": 91.66
+  },
+  "notes": [],
+  "n_boxes": 129,
+  "boxes": [
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__034",
+      "side": "right",
+      "program_order": 1,
+      "program_order_in_side": 1,
+      "gold_order": 45,
+      "gold_order_in_side": 45,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2267,
+        234,
+        2572,
+        263
+      ],
+      "box_halfpage_xyxy": [
+        668,
+        234,
+        973,
+        263
+      ],
+      "pred_text": "日七廿月四年八十二國民華中",
+      "han_count": 13,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayoutv3-17-9ce2d92039c879",
+      "side": "right",
+      "program_order": 2,
+      "program_order_in_side": 2,
+      "gold_order": 51,
+      "gold_order_in_side": 51,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1635,
+        233,
+        1901,
+        260
+      ],
+      "box_halfpage_xyxy": [
+        36,
+        233,
+        302,
+        260
+      ],
+      "pred_text": "版二第 四期星",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__042",
+      "side": "right",
+      "program_order": 3,
+      "program_order_in_side": 3,
+      "gold_order": 50,
+      "gold_order_in_side": 50,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2025,
+        223,
+        2146,
+        281
+      ],
+      "box_halfpage_xyxy": [
+        426,
+        223,
+        547,
+        281
+      ],
+      "pred_text": "報晶",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__022",
+      "side": "right",
+      "program_order": 4,
+      "program_order_in_side": 4,
+      "gold_order": 43,
+      "gold_order_in_side": 43,
+      "gold_char_pos": 3623,
+      "box_native_xyxy": [
+        2646,
+        260,
+        2681,
+        1855
+      ],
+      "box_halfpage_xyxy": [
+        1047,
+        260,
+        1082,
+        1855
+      ],
+      "pred_text": "廣吿刊例：報名旁每日每方二十元長行計七寸高每日每行一元八角短行計三寸半高每日每行九角中繩計三寸半高二寸濶每日每格八元",
+      "han_count": 57,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__032",
+      "side": "right",
+      "program_order": 5,
+      "program_order_in_side": 5,
+      "gold_order": 44,
+      "gold_order_in_side": 44,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2520,
+        335,
+        2592,
+        757
+      ],
+      "box_halfpage_xyxy": [
+        921,
+        335,
+        993,
+        757
+      ],
+      "pred_text": "實行強迫兵役",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__029",
+      "side": "right",
+      "program_order": 6,
+      "program_order_in_side": 6,
+      "gold_order": 1,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 39,
+      "box_native_xyxy": [
+        2442,
+        381,
+        2516,
+        827
+      ],
+      "box_halfpage_xyxy": [
+        843,
+        381,
+        917,
+        827
+      ],
+      "pred_text": "自十八至廿一歲男子均入伍\n此舉在給予各小國充分保障",
+      "han_count": 24,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__017",
+      "side": "right",
+      "program_order": 7,
+      "program_order_in_side": 7,
+      "gold_order": 4,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 377,
+      "box_native_xyxy": [
+        2300,
+        437,
+        2418,
+        561
+      ],
+      "box_halfpage_xyxy": [
+        701,
+        437,
+        819,
+        561
+      ],
+      "pred_text": "（倫敦廿六日哈\n瓦斯電）張伯倫首\n相於本日午前接見\n總工會代表、吿以\n政府决定實施徵兵\n制、全國青年男子",
+      "han_count": 43,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__023",
+      "side": "right",
+      "program_order": 8,
+      "program_order_in_side": 8,
+      "gold_order": 5,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 429,
+      "box_native_xyxy": [
+        2299,
+        570,
+        2438,
+        696
+      ],
+      "box_halfpage_xyxy": [
+        700,
+        570,
+        839,
+        696
+      ],
+      "pred_text": "、年在二十歲至二\n十一歲之間、除留\n洛不適宜者而外、\n共有二十餘萬人、\n均願入伍服役、爲\n期六個月、滿期之\n後、或編入後備軍、",
+      "han_count": 49,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__002",
+      "side": "right",
+      "program_order": 9,
+      "program_order_in_side": 9,
+      "gold_order": 2,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 165,
+      "box_native_xyxy": [
+        1832,
+        292,
+        2437,
+        426
+      ],
+      "box_halfpage_xyxy": [
+        233,
+        292,
+        838,
+        426
+      ],
+      "pred_text": "（倫敦廿六日海\n通社電）據消息靈\n通人士宣稱，英內\n閣昨日舉行特別會\n議時、决定徵募\n全國自十八歲至二\n十一歲之男子入伍\n、散會後、首相卽\n赴白金漢宮、關見\n英王喬治六世、報\n吿內閣此項決議、\n截至此時、關於實\n行強迫兵役之詳細\n內容之官方文吿、\n尚未發表、所可知\n者、英國所以採行\n之者、一方面應\n法國再三之請、另\n一方面以祛除各小\n國對英國兵力不多\n、不足以援助之\n憂懼、據政府人士\n宣稱、內閣特別會\n議中、全體閣員意\n見一致、外傳某某\n閣員不贊成此項步\n驟之說、幷無根據\n、衆料此項步驟决\n定後、受到影響之\n青年、當在一百萬\n人附近云、",
+      "han_count": 216,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__039",
+      "side": "right",
+      "program_order": 10,
+      "program_order_in_side": 10,
+      "gold_order": 6,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 454,
+      "box_native_xyxy": [
+        2399,
+        705,
+        2438,
+        827
+      ],
+      "box_halfpage_xyxy": [
+        800,
+        705,
+        839,
+        827
+      ],
+      "pred_text": "或編入預備軍、聽\n其自願云、",
+      "han_count": 11,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__026",
+      "side": "right",
+      "program_order": 11,
+      "program_order_in_side": 11,
+      "gold_order": 7,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 480,
+      "box_native_xyxy": [
+        2301,
+        705,
+        2398,
+        827
+      ],
+      "box_halfpage_xyxy": [
+        702,
+        705,
+        799,
+        827
+      ],
+      "pred_text": "(倫敦廿六日美\n聯軍)今日首相張\n伯倫氏、在下院中\n發表、英國徵兵制\n之計劃、",
+      "han_count": 30,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__010",
+      "side": "right",
+      "program_order": 12,
+      "program_order_in_side": 12,
+      "gold_order": 3,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 299,
+      "box_native_xyxy": [
+        1607,
+        295,
+        1831,
+        423
+      ],
+      "box_halfpage_xyxy": [
+        8,
+        295,
+        232,
+        423
+      ],
+      "pred_text": "(倫敦廿六日路\n透電)英柏張伯倫\n、將於今日午後一\n時三刻、（英國夏\n季時如、、）在下院\n宣布强迫軍役之計\n謀、內閣今晨集諸\n一時半、散會後英\n國工會總幹事應張\n伯倫之召、赴唐青\n橋十號相臨、聽取\n及府關於羅伯裏設",
+      "han_count": 84,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__right__006",
+      "side": "right",
+      "program_order": 13,
+      "program_order_in_side": 13,
+      "gold_order": 8,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 495,
+      "box_native_xyxy": [
+        2265,
+        450,
+        2292,
+        663
+      ],
+      "box_halfpage_xyxy": [
+        666,
+        450,
+        693,
+        663
+      ],
+      "pred_text": "英法蘇與土耳其合作",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__041",
+      "side": "right",
+      "program_order": 14,
+      "program_order_in_side": 14,
+      "gold_order": 9,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 504,
+      "box_native_xyxy": [
+        2211,
+        470,
+        2263,
+        798
+      ],
+      "box_halfpage_xyxy": [
+        612,
+        470,
+        664,
+        798
+      ],
+      "pred_text": "反侵略陣線增強",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__027",
+      "side": "right",
+      "program_order": 15,
+      "program_order_in_side": 15,
+      "gold_order": 10,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 511,
+      "box_native_xyxy": [
+        2172,
+        508,
+        2203,
+        762
+      ],
+      "box_halfpage_xyxy": [
+        573,
+        508,
+        604,
+        762
+      ],
+      "pred_text": "傳蘇聯對案範圍較前廣大",
+      "han_count": 11,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__004",
+      "side": "right",
+      "program_order": 16,
+      "program_order_in_side": 16,
+      "gold_order": 11,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 522,
+      "box_native_xyxy": [
+        1962,
+        435,
+        2161,
+        560
+      ],
+      "box_halfpage_xyxy": [
+        363,
+        435,
+        562,
+        560
+      ],
+      "pred_text": "（巴黎廿六日海\n通電）關於法國邀\n請土耳其、加入反\n侵略公約之最近動\n態、極爲此間各國\n外交使節所注意、\n今晨外交當局、曾\n明白表示、英法與\n土耳其進行中之軍\n事合作談判、雖極",
+      "han_count": 71,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__006",
+      "side": "right",
+      "program_order": 17,
+      "program_order_in_side": 17,
+      "gold_order": 21,
+      "gold_order_in_side": 21,
+      "gold_char_pos": 1237,
+      "box_native_xyxy": [
+        1607,
+        433,
+        1888,
+        558
+      ],
+      "box_halfpage_xyxy": [
+        8,
+        433,
+        289,
+        558
+      ],
+      "pred_text": "又據熟悉國際問\n題者稱、如果歐戰\n不致發生、則德國\n或能對日作物質上\n之援助、以補精神\n援助之不足、但如\n果歐戰發生、則日\n本軍火原料之獲取\n、卽將發生困難、\n但在中國反而有利\n、屆時蘇俄自華必\n將一變其滑極之同\n盟關係、而爲積極\n之同盟關係也、又",
+      "han_count": 101,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__016",
+      "side": "right",
+      "program_order": 18,
+      "program_order_in_side": 18,
+      "gold_order": 12,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 624,
+      "box_native_xyxy": [
+        1963,
+        569,
+        2161,
+        694
+      ],
+      "box_halfpage_xyxy": [
+        364,
+        569,
+        562,
+        694
+      ],
+      "pred_text": "圓滿、且已談至相\n當眉目、但尙不能\n表示如收界人士之\n樂觀、關於蘇聯外\n交副委員長波丹金\n突然離開莫昕私、\n前往土耳其東城一\n專、此間人士咸極\n重視，認爲此乃開\n拓局勢之新要素、",
+      "han_count": 73,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__005",
+      "side": "right",
+      "program_order": 19,
+      "program_order_in_side": 19,
+      "gold_order": 22,
+      "gold_order_in_side": 22,
+      "gold_char_pos": 1341,
+      "box_native_xyxy": [
+        1607,
+        566,
+        1885,
+        692
+      ],
+      "box_halfpage_xyxy": [
+        8,
+        566,
+        286,
+        692
+      ],
+      "pred_text": "中國金融\n界方面稱、英國\n如能解决歐戰問題\n之後、卽將進而獲\n取中日問題之解决\n、蓋因英國在財政\n上、借款上、及貨\n幣平衡上、對華曾\n有極大之援助、而\n尚未真正罪日本\n、故其調人資格、\n極合羅輯、英美極\n顧豈力投助中國、\n使中國能延長其對",
+      "han_count": 95,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__024",
+      "side": "right",
+      "program_order": 20,
+      "program_order_in_side": 20,
+      "gold_order": 13,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 678,
+      "box_native_xyxy": [
+        2038,
+        703,
+        2157,
+        826
+      ],
+      "box_halfpage_xyxy": [
+        439,
+        703,
+        558,
+        826
+      ],
+      "pred_text": "據悉、英國此次拉\n拋蘇聯、使之玉成\n土耳其加入民主國\n家陣線、無非欲增\n強反殖民國家之陣\n容云、",
+      "han_count": 39,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__028",
+      "side": "right",
+      "program_order": 21,
+      "program_order_in_side": 21,
+      "gold_order": 14,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 720,
+      "box_native_xyxy": [
+        1961,
+        704,
+        2035,
+        827
+      ],
+      "box_halfpage_xyxy": [
+        362,
+        704,
+        436,
+        827
+      ],
+      "pred_text": "巴黎廿五日路\n透冨）華聯對案内\n容、官方保守秘密\n、惟此間確悉、該",
+      "han_count": 26,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__right__top__016",
+      "side": "right",
+      "program_order": 22,
+      "program_order_in_side": 22,
+      "gold_order": 23,
+      "gold_order_in_side": 23,
+      "gold_char_pos": 1406,
+      "box_native_xyxy": [
+        1909,
+        710,
+        1952,
+        824
+      ],
+      "box_halfpage_xyxy": [
+        310,
+        710,
+        353,
+        824
+      ],
+      "pred_text": "和平之可能、惟在\n相當期間",
+      "han_count": 11,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__007",
+      "side": "right",
+      "program_order": 23,
+      "program_order_in_side": 23,
+      "gold_order": 24,
+      "gold_order_in_side": 24,
+      "gold_char_pos": 1471,
+      "box_native_xyxy": [
+        1607,
+        702,
+        1909,
+        825
+      ],
+      "box_halfpage_xyxy": [
+        8,
+        702,
+        310,
+        825
+      ],
+      "pred_text": "能直接出而干涉\n者、必爲英國、蓋\n其出而干涉之原因\n、非爲中國之同盟\n、實以中立國之立\n場出之也、是以將\n來之中日和平問題\n、實將由於英國之\n出面斡旋、而最近\n英國駐日大使、與\n駐華大使之會晤、\n實爲英國調解遠東\n問題之一種徵兆而\n已、至於召集、\n遠東會議",
+      "han_count": 103,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__013",
+      "side": "right",
+      "program_order": 24,
+      "program_order_in_side": 24,
+      "gold_order": 15,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 779,
+      "box_native_xyxy": [
+        2346,
+        839,
+        2634,
+        962
+      ],
+      "box_halfpage_xyxy": [
+        747,
+        839,
+        1035,
+        962
+      ],
+      "pred_text": "對案未涉及遠東、\n但其範圍較參法原\n提建議僅涉及土羅\n波三國者爲廣大、\n蘇波（華沙廿\n邦交　六日哈瓦\n進步　斯電）外\n交部發言人、頃向\n各報發表談話稱、\n「波蘭與蘇俄兩國\n邦交演進情形、深\n堪滿目」、而波蘭\n利益之所在、蘇俄\n當局予以充分瞭解\n、尤足欣慰云、",
+      "han_count": 100,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__021",
+      "side": "right",
+      "program_order": 25,
+      "program_order_in_side": 25,
+      "gold_order": 16,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 869,
+      "box_native_xyxy": [
+        2099,
+        839,
+        2344,
+        961
+      ],
+      "box_halfpage_xyxy": [
+        500,
+        839,
+        745,
+        961
+      ],
+      "pred_text": "蘇外（保加利\n次赴亞國京城\n保土廿六日電\n）蘇俄外交委員會\n副委員長波丹金、\n今晨七時到達此間\n、由外交部派代表\n在車站歡迎、中午\n與內閣總理俄外交\n部長古賽伐諾夫晤\n談、午後四時二十\n分廣稽行程、前往\n土耳其京城、",
+      "han_count": 88,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__031",
+      "side": "right",
+      "program_order": 26,
+      "program_order_in_side": 26,
+      "gold_order": 17,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 936,
+      "box_native_xyxy": [
+        1961,
+        840,
+        2096,
+        962
+      ],
+      "box_halfpage_xyxy": [
+        362,
+        840,
+        497,
+        962
+      ],
+      "pred_text": "法波（巴黎廿\n六日海通\n電）法國\n公共工程部長孟齊\n、前以主持波闕\n上西利西亞鐵道通\n車事、行抵華波",
+      "han_count": 40,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__008",
+      "side": "right",
+      "program_order": 27,
+      "program_order_in_side": 27,
+      "gold_order": 18,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 1000,
+      "box_native_xyxy": [
+        2427,
+        972,
+        2631,
+        1097
+      ],
+      "box_halfpage_xyxy": [
+        828,
+        972,
+        1032,
+        1097
+      ],
+      "pred_text": "後業已多日、聞日\n來正與波蘭政府各\n閣員進行談話、今\n晨巴黎各報對之成\n界以重大意義、據\n稱、孟齊曾與波蘭\n總參謀長史密格萊\n上將、就法波兩國\n在戰時之軍事合作\n問題、加以多方面\n之討論、",
+      "han_count": 77,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__025",
+      "side": "right",
+      "program_order": 28,
+      "program_order_in_side": 28,
+      "gold_order": 19,
+      "gold_order_in_side": 19,
+      "gold_char_pos": 1045,
+      "box_native_xyxy": [
+        2426,
+        1106,
+        2616,
+        1230
+      ],
+      "box_halfpage_xyxy": [
+        827,
+        1106,
+        1017,
+        1230
+      ],
+      "pred_text": "實行獨裁\n（波利維亞京城\n廿六日海通電）波\n利維亞總統白熙、\n藉軍人之擁護、解\n散議會、樹立獨裁\n政制後、並未招致\n任何混亂結果、據\n悉、國家政務、現",
+      "han_count": 58,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__035",
+      "side": "right",
+      "program_order": 29,
+      "program_order_in_side": 29,
+      "gold_order": 46,
+      "gold_order_in_side": 46,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2303,
+        983,
+        2418,
+        1012
+      ],
+      "box_halfpage_xyxy": [
+        704,
+        983,
+        819,
+        1012
+      ],
+      "pred_text": "定决府政日",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__right__bot__004",
+      "side": "right",
+      "program_order": 30,
+      "program_order_in_side": 30,
+      "gold_order": 26,
+      "gold_order_in_side": 26,
+      "gold_char_pos": 1669,
+      "box_native_xyxy": [
+        2300,
+        1089,
+        2319,
+        1207
+      ],
+      "box_halfpage_xyxy": [
+        701,
+        1089,
+        720,
+        1207
+      ],
+      "pred_text": "對法租界考慮中",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__001",
+      "side": "right",
+      "program_order": 31,
+      "program_order_in_side": 31,
+      "gold_order": 27,
+      "gold_order_in_side": 27,
+      "gold_char_pos": 1763,
+      "box_native_xyxy": [
+        2029,
+        973,
+        2300,
+        1230
+      ],
+      "box_halfpage_xyxy": [
+        430,
+        973,
+        701,
+        1230
+      ],
+      "pred_text": "(東京廿六日路透電)據朝日新聞載\n稱、日外相有田、不久卽將請求英美合\n作、以實行日本、對於上海公共租界所\n施之公允正直的政策、該報續稱、日政\n府已切實決定、維持不承認第三列强、\n與蔣介石所領導政府間、現有一切關於\n公共租界協定之原則、日政府根據此項\n原則、將竭力設法解决各種重大之隱案\n、最注意者如(一)改組公共租界之投\n票制度、(二)改組工部局董事會(三\n)改組公共租界推廣區域之地位、該報\n末稱、日政府鑒於上海法租界恐怖事件\n之層見疊出、現正慎重考量向法方作同\n樣之交涉云、",
+      "han_count": 201,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__030",
+      "side": "right",
+      "program_order": 32,
+      "program_order_in_side": 32,
+      "gold_order": 38,
+      "gold_order_in_side": 38,
+      "gold_char_pos": 2497,
+      "box_native_xyxy": [
+        1951,
+        1003,
+        2000,
+        1054
+      ],
+      "box_halfpage_xyxy": [
+        352,
+        1003,
+        401,
+        1054
+      ],
+      "pred_text": "長篇小說",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__009",
+      "side": "right",
+      "program_order": 33,
+      "program_order_in_side": 33,
+      "gold_order": 20,
+      "gold_order_in_side": 20,
+      "gold_char_pos": 1138,
+      "box_native_xyxy": [
+        2377,
+        1240,
+        2629,
+        1364
+      ],
+      "box_halfpage_xyxy": [
+        778,
+        1240,
+        1030,
+        1364
+      ],
+      "pred_text": "暫時仍由內閣治理\n、同時白熙總統、\n擬在最短期內、實\n行總調舉、白熙總\n統、昨日發表如下\n之文吿稱、「余此\n次突然解散議會、\n、宣佈樹立獨裁政\n制、其動機乃鑒於\n國政之腐敗、官吏\n私利心重、愛國心\n輕、故遂出此斷然\n手段」云、",
+      "han_count": 86,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__right__022",
+      "side": "right",
+      "program_order": 34,
+      "program_order_in_side": 34,
+      "gold_order": 28,
+      "gold_order_in_side": 28,
+      "gold_char_pos": 1877,
+      "box_native_xyxy": [
+        2346,
+        1244,
+        2367,
+        1336
+      ],
+      "box_halfpage_xyxy": [
+        747,
+        1244,
+        768,
+        1336
+      ],
+      "pred_text": "在日本旅客",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__right__024",
+      "side": "right",
+      "program_order": 35,
+      "program_order_in_side": 35,
+      "gold_order": 29,
+      "gold_order_in_side": 29,
+      "gold_char_pos": 1882,
+      "box_native_xyxy": [
+        2316,
+        1250,
+        2341,
+        1362
+      ],
+      "box_halfpage_xyxy": [
+        717,
+        1250,
+        742,
+        1362
+      ],
+      "pred_text": "購外幣困難",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__012",
+      "side": "right",
+      "program_order": 36,
+      "program_order_in_side": 36,
+      "gold_order": 30,
+      "gold_order_in_side": 30,
+      "gold_char_pos": 1932,
+      "box_native_xyxy": [
+        2027,
+        1240,
+        2314,
+        1363
+      ],
+      "box_halfpage_xyxy": [
+        428,
+        1240,
+        715,
+        1363
+      ],
+      "pred_text": "(東京廿六日路\n透電)旅客自日本\n赴上海、天津、及\n日圓折扣扣行用之\n各地者、今後苟非\n得大藏省特准、不\n復能有日本各銀行\n購買外幣、欲購此\n以備途中使用者、\n須出其護照、由售\n出外幣之銀行蓋章\n、並載明日期與所\n兌日圓之數額、大\n藏省已以此兩項現\n則、通吿日本各銀",
+      "han_count": 107,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__036",
+      "side": "right",
+      "program_order": 37,
+      "program_order_in_side": 37,
+      "gold_order": 39,
+      "gold_order_in_side": 39,
+      "gold_char_pos": 2501,
+      "box_native_xyxy": [
+        1944,
+        1083,
+        2001,
+        1295
+      ],
+      "box_halfpage_xyxy": [
+        345,
+        1083,
+        402,
+        1295
+      ],
+      "pred_text": "新上海春秋",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_pl__jb_3801_1939-04-27_0002to0003__right__bot__015",
+      "side": "right",
+      "program_order": 38,
+      "program_order_in_side": 38,
+      "gold_order": 31,
+      "gold_order_in_side": 31,
+      "gold_char_pos": 1994,
+      "box_native_xyxy": [
+        2565,
+        1374,
+        2629,
+        1494
+      ],
+      "box_halfpage_xyxy": [
+        966,
+        1374,
+        1030,
+        1494
+      ],
+      "pred_text": "行、而於四月十五\n日實行矣、\n德土締結",
+      "han_count": 15,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__038",
+      "side": "right",
+      "program_order": 39,
+      "program_order_in_side": 39,
+      "gold_order": 32,
+      "gold_order_in_side": 32,
+      "gold_char_pos": 2029,
+      "box_native_xyxy": [
+        2470,
+        1376,
+        2535,
+        1500
+      ],
+      "box_halfpage_xyxy": [
+        871,
+        1376,
+        936,
+        1500
+      ],
+      "pred_text": "（土耳其京城目\n六日海通電）藉於\n開航柏林與斯丹項\n間商業航空線之協",
+      "han_count": 29,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__033",
+      "side": "right",
+      "program_order": 40,
+      "program_order_in_side": 40,
+      "gold_order": 33,
+      "gold_order_in_side": 33,
+      "gold_char_pos": 2066,
+      "box_native_xyxy": [
+        2475,
+        1507,
+        2629,
+        1630
+      ],
+      "box_halfpage_xyxy": [
+        876,
+        1507,
+        1030,
+        1630
+      ],
+      "pred_text": "定已於昨日在此聞\n經土耳其交通部長\n賽蒂加耶、與德國\n虞夫漢商航空公司\n代表溫特斐德、正\n式簽字、開斷越線\n通航日期、訂於六\n月一日云、",
+      "han_count": 56,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__037",
+      "side": "right",
+      "program_order": 41,
+      "program_order_in_side": 41,
+      "gold_order": 34,
+      "gold_order_in_side": 34,
+      "gold_char_pos": 2104,
+      "box_native_xyxy": [
+        2398,
+        1403,
+        2437,
+        1615
+      ],
+      "box_halfpage_xyxy": [
+        799,
+        1403,
+        838,
+        1615
+      ],
+      "pred_text": "不受英國軟化",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__right__029",
+      "side": "right",
+      "program_order": 42,
+      "program_order_in_side": 42,
+      "gold_order": 47,
+      "gold_order_in_side": 47,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2368,
+        1448,
+        2390,
+        1600
+      ],
+      "box_halfpage_xyxy": [
+        769,
+        1448,
+        791,
+        1600
+      ],
+      "pred_text": "準儲留難英使沙德森",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__003",
+      "side": "right",
+      "program_order": 43,
+      "program_order_in_side": 43,
+      "gold_order": 35,
+      "gold_order_in_side": 35,
+      "gold_char_pos": 2175,
+      "box_native_xyxy": [
+        2025,
+        1373,
+        2356,
+        1497
+      ],
+      "box_halfpage_xyxy": [
+        426,
+        1373,
+        757,
+        1497
+      ],
+      "pred_text": "(柏林廿六日美\n聯電)國此黨方面\n昨晚表示、希特勒\n於四月廿八日、向\n國會發表演說時、\n或將不顧英國軟化\n德方、對美答覆之\n企圖、同時德政府\n、似已準備對英國\n駐柏林大使漢德森\n、予以留難、漢氏\n始於昨日回返柏林\n、並帶有致希特勒\n之警告牒文一件、\n（柏林廿六日路\n透電）英國駐德大\n使漢特森、與希特",
+      "han_count": 119,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__right__032",
+      "side": "right",
+      "program_order": 44,
+      "program_order_in_side": 44,
+      "gold_order": 48,
+      "gold_order_in_side": 48,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2318,
+        1513,
+        2357,
+        1628
+      ],
+      "box_halfpage_xyxy": [
+        719,
+        1513,
+        758,
+        1628
+      ],
+      "pred_text": "勅昨日之明談、並\n未實現、",
+      "han_count": 10,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__right__033",
+      "side": "right",
+      "program_order": 45,
+      "program_order_in_side": 45,
+      "gold_order": 49,
+      "gold_order_in_side": 49,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2266,
+        1524,
+        2312,
+        1632
+      ],
+      "box_halfpage_xyxy": [
+        667,
+        1524,
+        713,
+        1632
+      ],
+      "pred_text": "我爲蘇造船\n(羅媽廿六日海",
+      "han_count": 11,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__019",
+      "side": "right",
+      "program_order": 46,
+      "program_order_in_side": 46,
+      "gold_order": 40,
+      "gold_order_in_side": 40,
+      "gold_char_pos": 2506,
+      "box_native_xyxy": [
+        1957,
+        1310,
+        1990,
+        1473
+      ],
+      "box_halfpage_xyxy": [
+        358,
+        1310,
+        391,
+        1473
+      ],
+      "pred_text": "(三四一)天笑",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__018",
+      "side": "right",
+      "program_order": 47,
+      "program_order_in_side": 47,
+      "gold_order": 36,
+      "gold_order_in_side": 36,
+      "gold_char_pos": 2326,
+      "box_native_xyxy": [
+        2265,
+        1641,
+        2628,
+        1768
+      ],
+      "box_halfpage_xyxy": [
+        666,
+        1641,
+        1029,
+        1768
+      ],
+      "pred_text": "通電）義大利爲蘇\n聯所出透之大盤延\n署、「建極坎特」\n號、自完工以後、\n迭次試航、已發明\n爲世界最速之戰艦\n、昨日自里洪提提\n、駛往巴德莎、然\n後獨續前往斯丹埠\n、交予蘇聯當局撲\n收、艦中之所有義\n籍水手、換乘一次\n問多一號汽車起回\n、踐盤迪車爲四十\n二噸、裝有十三件\n的口徑之大炮六尊\n、高射炮六尊、及\n魚雷髮射管九支云",
+      "han_count": 127,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__020",
+      "side": "right",
+      "program_order": 48,
+      "program_order_in_side": 48,
+      "gold_order": 37,
+      "gold_order_in_side": 37,
+      "gold_char_pos": 2405,
+      "box_native_xyxy": [
+        2267,
+        1777,
+        2625,
+        1906
+      ],
+      "box_halfpage_xyxy": [
+        668,
+        1777,
+        1026,
+        1906
+      ],
+      "pred_text": "英輪被扣留\n向日提抗議\n（香港廿六日路\n透電）週月八日被\n日悔軍扣留之英輪\n四格利斯我輪且與\n水夫、昨日午後自\n貝斯加杜萊斯島、\n乘廣州丸返抵此面\n、該輪則被扣留以\n待稽查查究、輪中\n所載食物八十噸、\n已被沒收、問悉當\n局已向日悔軍當局\n提出強硬抗議、此\n案現已提交日外務\n省、",
+      "han_count": 113,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__015",
+      "side": "right",
+      "program_order": 49,
+      "program_order_in_side": 49,
+      "gold_order": 25,
+      "gold_order_in_side": 25,
+      "gold_char_pos": 1576,
+      "box_native_xyxy": [
+        1607,
+        838,
+        1954,
+        965
+      ],
+      "box_halfpage_xyxy": [
+        8,
+        838,
+        355,
+        965
+      ],
+      "pred_text": "紛、日本必將反對、\n因日人之外交天才\n不及中國、故彼等\n反對會議式之調解\n也、目前英國之態\n度、旣不願使日獲\n勝、但亦不顧中國\n完全獲勝、彼等之\n政策、無非使中國\n在遠東方面與日本\n作戰、在此時期、\n彼等難以充分借欵\n給予中國、但在中\n國方面、固可藉此\n獲得商業上經濟上\n及原料獲得上之利",
+      "han_count": 117,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__040",
+      "side": "right",
+      "program_order": 50,
+      "program_order_in_side": 50,
+      "gold_order": 41,
+      "gold_order_in_side": 41,
+      "gold_char_pos": 2521,
+      "box_native_xyxy": [
+        1901,
+        1014,
+        1927,
+        1400
+      ],
+      "box_halfpage_xyxy": [
+        302,
+        1014,
+        328,
+        1400
+      ],
+      "pred_text": "第十八回 姿雯游餐館小排當 窮窘欲博塌新巡禮",
+      "han_count": 20,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__right__000",
+      "side": "right",
+      "program_order": 51,
+      "program_order_in_side": 51,
+      "gold_order": 42,
+      "gold_order_in_side": 42,
+      "gold_char_pos": 2751,
+      "box_native_xyxy": [
+        1607,
+        982,
+        1901,
+        1490
+      ],
+      "box_halfpage_xyxy": [
+        8,
+        982,
+        302,
+        1490
+      ],
+      "pred_text": "且步周局長送楊賓秋到了柳老五那裏，自行回去，約定明日再行會見，晚上\n可以同吃小館子。柳老五也約定楊賓秋明日下午再來，略時耽擱，已聽到時候\n了。便打了個電話給顧生汽車行，雇了車子，回顧家裏。家中人很相信，以爲\n老爺是由倫東剛到家裏。唐太太不是預先聯照了徐媽，倘然你們老爺回來了，\n立刻打個電話來，我們可以送你們太太回家。現在楊賓秋歸家，見他夫人不在\n家裏，心知是回娘家去了。徐媽以爲賓秋不知唐少魯被綁的事，還絮絮叨叨的\n告訴他，說是：「唐老太爺被綁的那天晚上，夜裏有九點鐘了，老太太用汽車\n來接了太太去了，連小姐姐也帶了去了，阿寶也去了。那邊老太太關照，老爺\n回來後，打電話去通知，她那裏用汽車送太太回來。我就打電話去！」賓秋道\n：「辰光不太遲了嗎？或者太太已經睡了，也未可知。」徐媽道：「今天是禮\n拜六，太太盼望老爺回來，一定是沒有睡的。況且他們關照我打電話去的，我\n總得打上話去。」賓秋被徐媽這陣一說，自己也覺得有些內愧，想她們還以\n爲我忙裏偷閒，到星期六方纔回家，豈知我在星期四在晚上，已經到了上海，\n只是緣由別處罷了。",
+      "han_count": 394,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__right__bot__021",
+      "side": "right",
+      "program_order": 52,
+      "program_order_in_side": 52,
+      "gold_order": 52,
+      "gold_order_in_side": 52,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1821,
+        1699,
+        1853,
+        1768
+      ],
+      "box_halfpage_xyxy": [
+        222,
+        1699,
+        254,
+        1768
+      ],
+      "pred_text": "煙中",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__right__bot__022",
+      "side": "right",
+      "program_order": 53,
+      "program_order_in_side": 53,
+      "gold_order": 53,
+      "gold_order_in_side": 53,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1647,
+        1707,
+        1679,
+        1771
+      ],
+      "box_halfpage_xyxy": [
+        48,
+        1707,
+        80,
+        1771
+      ],
+      "pred_text": "鐵軍",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-17-7849c8776abad3",
+      "side": "left",
+      "program_order": 54,
+      "program_order_in_side": 1,
+      "gold_order": 113,
+      "gold_order_in_side": 60,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        913,
+        227,
+        1219,
+        254
+      ],
+      "box_halfpage_xyxy": [
+        913,
+        227,
+        1219,
+        254
+      ],
+      "pred_text": "日七廿月四年八十二國民華中",
+      "han_count": 13,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__049",
+      "side": "left",
+      "program_order": 55,
+      "program_order_in_side": 2,
+      "gold_order": 129,
+      "gold_order_in_side": 76,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        294,
+        228,
+        365,
+        254
+      ],
+      "box_halfpage_xyxy": [
+        294,
+        228,
+        365,
+        254
+      ],
+      "pred_text": "版三第",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__left__002",
+      "side": "left",
+      "program_order": 56,
+      "program_order_in_side": 3,
+      "gold_order": 119,
+      "gold_order_in_side": 66,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        680,
+        220,
+        802,
+        280
+      ],
+      "box_halfpage_xyxy": [
+        680,
+        220,
+        802,
+        280
+      ],
+      "pred_text": "報晶",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__left__001",
+      "side": "left",
+      "program_order": 57,
+      "program_order_in_side": 4,
+      "gold_order": 54,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 2972,
+      "box_native_xyxy": [
+        1465,
+        318,
+        1560,
+        812
+      ],
+      "box_halfpage_xyxy": [
+        1465,
+        318,
+        1560,
+        812
+      ],
+      "pred_text": "董惠民醫師",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__026",
+      "side": "left",
+      "program_order": 58,
+      "program_order_in_side": 5,
+      "gold_order": 56,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 3131,
+      "box_native_xyxy": [
+        1302,
+        314,
+        1459,
+        830
+      ],
+      "box_halfpage_xyxy": [
+        1302,
+        314,
+        1459,
+        830
+      ],
+      "pred_text": "淋病最易傳染而最難斷根 欲求澈底斷根 首宜用最高偽顯微鏡驗檢毒菌種類\n混合性）（抑無淋毒性）分門別類 施以有效療法 對於慢性淋病 更須用尿\n道視淋直破壞程度及潛伏深淺 參以特殊療法 故白濁並非眞正不能斷根\n手術●經驗●敷備俱俊之醫師 始克奏功 若不明淋菌種類 窮以同一方法治\n療注射患者仍未全愈 治淋者不明自己療法錯誤 反斥患者不善擣養，而自詡\n新類 臨診悠久 寐非可恠 本醫師對於淋病及花柳各科 則不敢自詡獨步\n務使患者不受【時間】經濟【精神等痛苦 而掩澈眞斷根 卜餘年來幸賜百不失\n茲爲節省病家\n經濟起見初期 白濁梅毒橫痃下疳 庶收\n特備長短波電療機 最高倍顯微鏡 橫枝消散機 尿道檢查鏡 證務助治愈後可向",
+      "han_count": 263,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-17-e5fcc0346edf86",
+      "side": "left",
+      "program_order": 59,
+      "program_order_in_side": 6,
+      "gold_order": 55,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 2979,
+      "box_native_xyxy": [
+        1298,
+        820,
+        1566,
+        933
+      ],
+      "box_halfpage_xyxy": [
+        1298,
+        820,
+        1566,
+        933
+      ],
+      "pred_text": "四馬路天蟾舞\n地合斜對面大西\n址洋染社西首第\n二家崇善醫院\n上午九時起\n下午九時止\n爲（單純性●\n這反光鏡檢查尿\n惟須額●學識●\n療用藥眞確●療械\n然必竭盡貢獻\n一尙覺苐可自慰\n電捩永不復破\n在內生育照常\n衛生局檢驗薌根",
+      "han_count": 91,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__left__bot__000",
+      "side": "left",
+      "program_order": 60,
+      "program_order_in_side": 7,
+      "gold_order": 57,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 3356,
+      "box_native_xyxy": [
+        1506,
+        976,
+        1559,
+        1249
+      ],
+      "box_halfpage_xyxy": [
+        1506,
+        976,
+        1559,
+        1249
+      ],
+      "pred_text": "上海河南路四馬路口第一號\n洗種福堂",
+      "han_count": 16,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__044",
+      "side": "left",
+      "program_order": 61,
+      "program_order_in_side": 8,
+      "gold_order": 58,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 3377,
+      "box_native_xyxy": [
+        1513,
+        1247,
+        1560,
+        1371
+      ],
+      "box_halfpage_xyxy": [
+        1513,
+        1247,
+        1560,
+        1371
+      ],
+      "pred_text": "電話 九五四○\n諧音 叫吾試益盟",
+      "han_count": 12,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__left__bot__002",
+      "side": "left",
+      "program_order": 62,
+      "program_order_in_side": 9,
+      "gold_order": 59,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 3395,
+      "box_native_xyxy": [
+        1454,
+        1103,
+        1492,
+        1359
+      ],
+      "box_halfpage_xyxy": [
+        1454,
+        1103,
+        1492,
+        1359
+      ],
+      "pred_text": "救母經驗 救母止咳散 (風寒咳嗽氣喘\n痰壅當喉見效",
+      "han_count": 21,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__left__bot__004",
+      "side": "left",
+      "program_order": 63,
+      "program_order_in_side": 10,
+      "gold_order": 60,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 3410,
+      "box_native_xyxy": [
+        1414,
+        1107,
+        1446,
+        1358
+      ],
+      "box_halfpage_xyxy": [
+        1414,
+        1107,
+        1446,
+        1358
+      ],
+      "pred_text": "超人\n一等\n馬寶猴棗散\n小兒除痰止咳\n退熱第一良藥",
+      "han_count": 21,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__048",
+      "side": "left",
+      "program_order": 64,
+      "program_order_in_side": 11,
+      "gold_order": 61,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 3443,
+      "box_native_xyxy": [
+        1366,
+        1098,
+        1403,
+        1361
+      ],
+      "box_halfpage_xyxy": [
+        1366,
+        1098,
+        1403,
+        1361
+      ],
+      "pred_text": "痰喘必變龍涎哮喘丸\n當治哮喘氣急\n日久咳嗽必愈",
+      "han_count": 21,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__023",
+      "side": "left",
+      "program_order": 65,
+      "program_order_in_side": 12,
+      "gold_order": 62,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 3452,
+      "box_native_xyxy": [
+        1307,
+        971,
+        1354,
+        1363
+      ],
+      "box_halfpage_xyxy": [
+        1307,
+        971,
+        1354,
+        1363
+      ],
+      "pred_text": "寒熱往來 咳嗽痰喘 偶患斯疾 宜早治之\n本堂咳藥 確有經驗 請嘗試之 方知不謬",
+      "han_count": 32,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__left__003",
+      "side": "left",
+      "program_order": 66,
+      "program_order_in_side": 13,
+      "gold_order": 67,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 3687,
+      "box_native_xyxy": [
+        1175,
+        360,
+        1223,
+        679
+      ],
+      "box_halfpage_xyxy": [
+        1175,
+        360,
+        1223,
+        679
+      ],
+      "pred_text": "日籍巡捕自殺案",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__025",
+      "side": "left",
+      "program_order": 67,
+      "program_order_in_side": 14,
+      "gold_order": 114,
+      "gold_order_in_side": 61,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1126,
+        392,
+        1169,
+        674
+      ],
+      "box_halfpage_xyxy": [
+        1126,
+        392,
+        1169,
+        674
+      ],
+      "pred_text": "發覺尙早切腹未遂",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__004",
+      "side": "left",
+      "program_order": 68,
+      "program_order_in_side": 15,
+      "gold_order": 68,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 3762,
+      "box_native_xyxy": [
+        965,
+        294,
+        1123,
+        687
+      ],
+      "box_halfpage_xyxy": [
+        965,
+        294,
+        1123,
+        687
+      ],
+      "pred_text": "工部局自尤日方之請求、添用日籍巡捕後、卽進行添用、\n最近由日僱到大批日捕到滬、但彼輩抵滬後、因不諧上海情\n形、以及一切交通章程等、故須加以練習、然後再行分配職\n務、日捕中有名井上其人、在日賦闌已久、潦困無狀、滿意\n一到中國、卽可派到職司、不圖來滬後、大失所望、於是抑\n鬱異常、竟在昨日下午三時餘、在工部局三樓圖畫、實行切\n腹、所幸發覺尙早、傷勢不重、若此人者、可見其竅極志短\n之一般也。",
+      "han_count": 162,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__016",
+      "side": "left",
+      "program_order": 69,
+      "program_order_in_side": 16,
+      "gold_order": 77,
+      "gold_order_in_side": 24,
+      "gold_char_pos": 4431,
+      "box_native_xyxy": [
+        1099,
+        700,
+        1282,
+        825
+      ],
+      "box_halfpage_xyxy": [
+        1099,
+        700,
+        1282,
+        825
+      ],
+      "pred_text": "樓等、未得自訴人\n之同意、擅將老正\n和染坊改組、自訴\n人登報反對、被吿\n置之不理、檻由魯\n王相讎供稱、吳泉\n生虛構事實、論令\n掃論一過、定五月\n二日宜判、",
+      "han_count": 60,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__left__005",
+      "side": "left",
+      "program_order": 70,
+      "program_order_in_side": 17,
+      "gold_order": 69,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 3878,
+      "box_native_xyxy": [
+        840,
+        353,
+        870,
+        545
+      ],
+      "box_halfpage_xyxy": [
+        840,
+        353,
+        870,
+        545
+      ],
+      "pred_text": "最高法院發回重審",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__007",
+      "side": "left",
+      "program_order": 71,
+      "program_order_in_side": 18,
+      "gold_order": 70,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 3949,
+      "box_native_xyxy": [
+        588,
+        291,
+        824,
+        552
+      ],
+      "box_halfpage_xyxy": [
+        588,
+        291,
+        824,
+        552
+      ],
+      "pred_text": "向以販賣紅丸毒品常業之軍田匪、\n李金山、沈榮生等、因與同黨高阿根等\n、爭奪權利關係、以致結仇、於民國廿\n二年八月六日上午三時、結夥在福州路\n會樂里口、用手槍轟擊高阿根、結果未\n遂、至同月廿九日上午、董李二人、在九\n江路被捕拘獲、解除訊判、重處刑十五\n年、李十二年、已三審確定、送監執行\n、其同謀犯沈英生、去年六月九日、亦\n被拘、訊判徒刑五年、上訴高二分院遭\n駁回後、又上訴最高法院、茲由最高法\n院發回重審、昨晨開庭、",
+      "han_count": 171,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__013",
+      "side": "left",
+      "program_order": 72,
+      "program_order_in_side": 19,
+      "gold_order": 71,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 4118,
+      "box_native_xyxy": [
+        231,
+        289,
+        580,
+        419
+      ],
+      "box_halfpage_xyxy": [
+        231,
+        289,
+        580,
+        419
+      ],
+      "pred_text": "據沈供稱\n高阿\n根向不認識、亦素\n無仇怨、我何必要\n打死他、又據季供\n稱、我被刺吃十二\n年官司實冤枉、不\n過高阿根根一定說有\n我、我亦無法子、\n現在我已判决確定\n、本不願再講過去\n事情、我與沈案不\n認識、怎能與他一\n起去殺人呢、我們\n已被高阿根根害得很\n苦了、希望他不要\n再害別人、高阿根根\n究係何等人物、大",
+      "han_count": 123,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__000",
+      "side": "left",
+      "program_order": 73,
+      "program_order_in_side": 20,
+      "gold_order": 72,
+      "gold_order_in_side": 19,
+      "gold_char_pos": 4215,
+      "box_native_xyxy": [
+        380,
+        428,
+        590,
+        553
+      ],
+      "box_halfpage_xyxy": [
+        380,
+        428,
+        590,
+        553
+      ],
+      "pred_text": "擠住在上海的人都\n知道、他現在又在\n滬西開賭窟，末獲\n承辦探目向庭上報\n吿稱、我到高阿根\n住所去傳他時、他\n家裏人說不在上海\n、到香港去了、平\n日來往港車無定、\n庭論上訴人還押、\n候改期再訊、",
+      "han_count": 77,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__035",
+      "side": "left",
+      "program_order": 74,
+      "program_order_in_side": 21,
+      "gold_order": 128,
+      "gold_order_in_side": 75,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        335,
+        429,
+        374,
+        541
+      ],
+      "box_halfpage_xyxy": [
+        335,
+        429,
+        374,
+        541
+      ],
+      "pred_text": "孀婦家",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__028",
+      "side": "left",
+      "program_order": 75,
+      "program_order_in_side": 22,
+      "gold_order": 73,
+      "gold_order_in_side": 20,
+      "gold_char_pos": 4259,
+      "box_native_xyxy": [
+        243,
+        430,
+        334,
+        553
+      ],
+      "box_halfpage_xyxy": [
+        243,
+        430,
+        334,
+        553
+      ],
+      "pred_text": "匪徒覬覦行劫\n損失六千餘元\n孀婦王婉貞、寓\n居法租界勞爾東路",
+      "han_count": 26,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__002",
+      "side": "left",
+      "program_order": 76,
+      "program_order_in_side": 23,
+      "gold_order": 74,
+      "gold_order_in_side": 21,
+      "gold_char_pos": 4320,
+      "box_native_xyxy": [
+        762,
+        563,
+        955,
+        687
+      ],
+      "box_halfpage_xyxy": [
+        762,
+        563,
+        955,
+        687
+      ],
+      "pred_text": "境尙裕、皆啓匪徒\n覬覦、前日（廿五\n日）中午十二時許\n、王正在家午聚時\n、突有年約廿餘歲\n之盜匪四名闖入、\n搶刦歷一小時之久\n、計搶去首飾衣服\n現鈔、值洋六千餘\n元之鉅、",
+      "han_count": 66,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__052",
+      "side": "left",
+      "program_order": 77,
+      "program_order_in_side": 24,
+      "gold_order": 75,
+      "gold_order_in_side": 22,
+      "gold_char_pos": 4378,
+      "box_native_xyxy": [
+        617,
+        572,
+        754,
+        688
+      ],
+      "box_halfpage_xyxy": [
+        617,
+        572,
+        754,
+        688
+      ],
+      "pred_text": "老正經\n和改控\n被及職員\n魯志獻\n、近被",
+      "han_count": 15,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__024",
+      "side": "left",
+      "program_order": 78,
+      "program_order_in_side": 25,
+      "gold_order": 76,
+      "gold_order_in_side": 23,
+      "gold_char_pos": 4403,
+      "box_native_xyxy": [
+        526,
+        564,
+        616,
+        688
+      ],
+      "box_halfpage_xyxy": [
+        526,
+        564,
+        616,
+        688
+      ],
+      "pred_text": "該坊股東吳泉生、\n控吿申通侵占背信\n等罪、該案昨日午\n後三時傳訊、吳泉\n生供述被吿、王月",
+      "han_count": 36,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__019",
+      "side": "left",
+      "program_order": 79,
+      "program_order_in_side": 26,
+      "gold_order": 81,
+      "gold_order_in_side": 28,
+      "gold_char_pos": 4651,
+      "box_native_xyxy": [
+        944,
+        700,
+        1060,
+        824
+      ],
+      "box_halfpage_xyxy": [
+        944,
+        700,
+        1060,
+        824
+      ],
+      "pred_text": "廿六日法文上海\n日報戰、法國駐華\n大使署秘書韋法奈\n、自中日戰事起後\n、曾奉訓至天津法\n領事署服務、茲聞",
+      "han_count": 43,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__050",
+      "side": "left",
+      "program_order": 80,
+      "program_order_in_side": 27,
+      "gold_order": 116,
+      "gold_order_in_side": 63,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        915,
+        709,
+        938,
+        861
+      ],
+      "box_halfpage_xyxy": [
+        915,
+        709,
+        938,
+        861
+      ],
+      "pred_text": "暗殺場再三未遂案",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__005",
+      "side": "left",
+      "program_order": 81,
+      "program_order_in_side": 28,
+      "gold_order": 87,
+      "gold_order_in_side": 34,
+      "gold_char_pos": 4929,
+      "box_native_xyxy": [
+        523,
+        699,
+        848,
+        822
+      ],
+      "box_halfpage_xyxy": [
+        523,
+        699,
+        848,
+        822
+      ],
+      "pred_text": "本月六日中午十\n二時許、東新橋口\n、有一常熟人楊再\n三、被人開槍暗殺\n未遂、事後、經捕\n獲開槍之徐子拯一\n名、供出由熊桂松\n主使、以三百代價\n、囑其殺楊、該案\n昨又審訊、被害人\n楊再三到庭陳述、\n有樊發林者、本任\n合興輪職員、欠共\n借欵二千五百元、\n曾向其備索、致老\n羞成怒、串同熊桂\n松、使人將其暗殺",
+      "han_count": 118,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__053",
+      "side": "left",
+      "program_order": 82,
+      "program_order_in_side": 29,
+      "gold_order": 78,
+      "gold_order_in_side": 25,
+      "gold_char_pos": 4486,
+      "box_native_xyxy": [
+        436,
+        572,
+        489,
+        808
+      ],
+      "box_halfpage_xyxy": [
+        436,
+        572,
+        489,
+        808
+      ],
+      "pred_text": "搜查五角場",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__left__top__017",
+      "side": "left",
+      "program_order": 83,
+      "program_order_in_side": 30,
+      "gold_order": 79,
+      "gold_order_in_side": 26,
+      "gold_char_pos": 4493,
+      "box_native_xyxy": [
+        408,
+        633,
+        431,
+        785
+      ],
+      "box_halfpage_xyxy": [
+        408,
+        633,
+        431,
+        785
+      ],
+      "pred_text": "耿海寶暗殺案揭曉",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__010",
+      "side": "left",
+      "program_order": 84,
+      "program_order_in_side": 31,
+      "gold_order": 80,
+      "gold_order_in_side": 27,
+      "gold_char_pos": 4541,
+      "box_native_xyxy": [
+        245,
+        563,
+        402,
+        821
+      ],
+      "box_halfpage_xyxy": [
+        245,
+        563,
+        402,
+        821
+      ],
+      "pred_text": "前夜七時起、至昨晨四時半止、僞「\n上海市警察局偵緝隊」、在滬西曹家渡\n五角場一帶、大事拘捕、當在該處一三\n一四號前樓、捕去周子英、並抄出盒子\n銓一枝、手槍一枝、押往僞『局』、據\n供彼等徒黨、共有二十二人、首領名謝\n祥林、前次槍殺僞偵緝隊長耿壽寶、卽\n係渠等所爲云、現僞局據詞後、已大事",
+      "han_count": 115,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__045",
+      "side": "left",
+      "program_order": 85,
+      "program_order_in_side": 32,
+      "gold_order": 82,
+      "gold_order_in_side": 29,
+      "gold_char_pos": 4674,
+      "box_native_xyxy": [
+        1213,
+        835,
+        1282,
+        1091
+      ],
+      "box_halfpage_xyxy": [
+        1213,
+        835,
+        1282,
+        1091
+      ],
+      "pred_text": "已於昨日抵滬、轉\n程返法休假、\n（又訊）比利時\n駐華大使紀佑穆男\n爵夫婦、昨已趁船\n返國、",
+      "han_count": 34,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__027",
+      "side": "left",
+      "program_order": 86,
+      "program_order_in_side": 33,
+      "gold_order": 84,
+      "gold_order_in_side": 31,
+      "gold_char_pos": 4756,
+      "box_native_xyxy": [
+        944,
+        835,
+        1081,
+        958
+      ],
+      "box_halfpage_xyxy": [
+        944,
+        835,
+        1081,
+        958
+      ],
+      "pred_text": "當時直延及日領館\n警察署、損失達五\n十萬以上、事後日\n方警探、紛紛出動\n密查、謂該次起火\n、實由華方之放火\n團體所爲、迄至昨",
+      "han_count": 50,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__059",
+      "side": "left",
+      "program_order": 87,
+      "program_order_in_side": 34,
+      "gold_order": 86,
+      "gold_order_in_side": 33,
+      "gold_char_pos": 4873,
+      "box_native_xyxy": [
+        852,
+        729,
+        916,
+        940
+      ],
+      "box_halfpage_xyxy": [
+        852,
+        729,
+        916,
+        940
+      ],
+      "pred_text": "雙方供詞各執\n改期五月一日再訊",
+      "han_count": 14,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__029",
+      "side": "left",
+      "program_order": 88,
+      "program_order_in_side": 35,
+      "gold_order": 88,
+      "gold_order_in_side": 35,
+      "gold_char_pos": 5023,
+      "box_native_xyxy": [
+        722,
+        832,
+        847,
+        957
+      ],
+      "box_halfpage_xyxy": [
+        722,
+        832,
+        847,
+        957
+      ],
+      "pred_text": "爭論、詰之被吿、\n供稱熊司令按卽熊\n桂松與具有仇、故\n由周國光介紹其殺\n楊、庭上核詞、以\n尙須調查、諭改期\n五月一日再訊云、",
+      "han_count": 49,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__034",
+      "side": "left",
+      "program_order": 89,
+      "program_order_in_side": 36,
+      "gold_order": 89,
+      "gold_order_in_side": 36,
+      "gold_char_pos": 5072,
+      "box_native_xyxy": [
+        645,
+        834,
+        714,
+        955
+      ],
+      "box_halfpage_xyxy": [
+        645,
+        834,
+        714,
+        955
+      ],
+      "pred_text": "工部局禁毒科、\n昨在福建路永安旅\n社卅二號勇世、拘\n獲墾土販王春三、",
+      "han_count": 28,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayoutv3-17-25f5aa4e26df1a",
+      "side": "left",
+      "program_order": 90,
+      "program_order_in_side": 37,
+      "gold_order": 125,
+      "gold_order_in_side": 72,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        502,
+        845,
+        645,
+        898
+      ],
+      "box_halfpage_xyxy": [
+        502,
+        845,
+        645,
+        898
+      ],
+      "pred_text": "大抄批出\n土巨犯量\n被捕被煙",
+      "han_count": 12,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__033",
+      "side": "left",
+      "program_order": 91,
+      "program_order_in_side": 38,
+      "gold_order": 83,
+      "gold_order_in_side": 30,
+      "gold_char_pos": 4732,
+      "box_native_xyxy": [
+        1088,
+        879,
+        1122,
+        1091
+      ],
+      "box_halfpage_xyxy": [
+        1088,
+        879,
+        1122,
+        1091
+      ],
+      "pred_text": "虹口黃浦路日郵船會社第二倉\n庫、於上月廿四日、發生大火、",
+      "han_count": 24,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__038",
+      "side": "left",
+      "program_order": 92,
+      "program_order_in_side": 39,
+      "gold_order": 90,
+      "gold_order_in_side": 37,
+      "gold_char_pos": 5121,
+      "box_native_xyxy": [
+        428,
+        831,
+        505,
+        953
+      ],
+      "box_halfpage_xyxy": [
+        428,
+        831,
+        505,
+        953
+      ],
+      "pred_text": "共十三名、抄出烟\n土八百二十兩、昨\n晨解皖、諭還押改\n期七天再訊、",
+      "han_count": 26,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__022",
+      "side": "left",
+      "program_order": 93,
+      "program_order_in_side": 40,
+      "gold_order": 91,
+      "gold_order_in_side": 38,
+      "gold_char_pos": 5141,
+      "box_native_xyxy": [
+        232,
+        830,
+        421,
+        953
+      ],
+      "box_halfpage_xyxy": [
+        232,
+        830,
+        421,
+        953
+      ],
+      "pred_text": "冠華里\n捕去一毒販韓人\n昨日上午十一時\n左右、法租界辣斐\n德路冠華里三號、\n突遭日方所派人員\n、會同法捕房中西\n探員、搜查結果、\n捕去販毒犯韓人男\n子一名云、",
+      "han_count": 64,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__037",
+      "side": "left",
+      "program_order": 94,
+      "program_order_in_side": 41,
+      "gold_order": 92,
+      "gold_order_in_side": 39,
+      "gold_char_pos": 5232,
+      "box_native_xyxy": [
+        1135,
+        1103,
+        1279,
+        1227
+      ],
+      "box_halfpage_xyxy": [
+        1135,
+        1103,
+        1279,
+        1227
+      ],
+      "pred_text": "販賣野味熟品爲業\n、近有人致函衛生\n處、報吿鍾所出售\n之燒熟兎肉、均係\n死狗死猫之肉所冒\n充、日前新聞扣房\n派探在康韻脫路八",
+      "han_count": 52,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__051",
+      "side": "left",
+      "program_order": 95,
+      "program_order_in_side": 42,
+      "gold_order": 93,
+      "gold_order_in_side": 40,
+      "gold_char_pos": 5291,
+      "box_native_xyxy": [
+        1139,
+        1235,
+        1252,
+        1359
+      ],
+      "box_halfpage_xyxy": [
+        1139,
+        1235,
+        1252,
+        1359
+      ],
+      "pred_text": "據供此項肉食、係\n向謝阿寶購買、途\n又將謝逮捕、昨解\n特一階、各處徒刑\n三月、",
+      "han_count": 30,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__042",
+      "side": "left",
+      "program_order": 96,
+      "program_order_in_side": 43,
+      "gold_order": 94,
+      "gold_order_in_side": 41,
+      "gold_char_pos": 5315,
+      "box_native_xyxy": [
+        1082,
+        1127,
+        1128,
+        1323
+      ],
+      "box_halfpage_xyxy": [
+        1082,
+        1127,
+        1128,
+        1323
+      ],
+      "pred_text": "招頂房屋施行騙術\n「中外圖書公司主被控",
+      "han_count": 17,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__017",
+      "side": "left",
+      "program_order": 97,
+      "program_order_in_side": 44,
+      "gold_order": 85,
+      "gold_order_in_side": 32,
+      "gold_char_pos": 4830,
+      "box_native_xyxy": [
+        937,
+        969,
+        1085,
+        1092
+      ],
+      "box_halfpage_xyxy": [
+        937,
+        969,
+        1085,
+        1092
+      ],
+      "pred_text": "日、日方始宣佈、\n據稱於事後曾捕獲\n該團領袖青年蔣人\n陳康泰一名、及嫌\n疑者八人、並謂陳\n已供認參加該次之\n放火行爲、至嫌疑\n者、則尙在密訊中\n云、",
+      "han_count": 59,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__056",
+      "side": "left",
+      "program_order": 98,
+      "program_order_in_side": 45,
+      "gold_order": 117,
+      "gold_order_in_side": 64,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        902,
+        969,
+        931,
+        1067
+      ],
+      "box_halfpage_xyxy": [
+        902,
+        969,
+        931,
+        1067
+      ],
+      "pred_text": "死狗死猫",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__055",
+      "side": "left",
+      "program_order": 99,
+      "program_order_in_side": 46,
+      "gold_order": 118,
+      "gold_order_in_side": 65,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        825,
+        984,
+        845,
+        1092
+      ],
+      "box_halfpage_xyxy": [
+        825,
+        984,
+        845,
+        1092
+      ],
+      "pred_text": "小阪鐘與林、以",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__015",
+      "side": "left",
+      "program_order": 100,
+      "program_order_in_side": 47,
+      "gold_order": 95,
+      "gold_order_in_side": 42,
+      "gold_char_pos": 5370,
+      "box_native_xyxy": [
+        826,
+        1103,
+        1073,
+        1228
+      ],
+      "box_halfpage_xyxy": [
+        826,
+        1103,
+        1073,
+        1228
+      ],
+      "pred_text": "現住離安大樓三\n三六號中外圖書公\n司主人翁摩唐等、\n近被亞利酒家職員\n王德心、控吿詐欺\n、緣被告等於本年\n三月十五日、登報\n招頂謂有坐落亞爾\n坵路梅谷公寓三七\n六號有大店面一間\n、原係開設書店、\n刻因主人另有別圖\n、願康價出頂、當",
+      "han_count": 95,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__043",
+      "side": "left",
+      "program_order": 101,
+      "program_order_in_side": 48,
+      "gold_order": 121,
+      "gold_order_in_side": 68,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        739,
+        1037,
+        791,
+        1223
+      ],
+      "box_halfpage_xyxy": [
+        739,
+        1037,
+        791,
+        1223
+      ],
+      "pred_text": "少女怨",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__054",
+      "side": "left",
+      "program_order": 102,
+      "program_order_in_side": 49,
+      "gold_order": 98,
+      "gold_order_in_side": 45,
+      "gold_char_pos": 5553,
+      "box_native_xyxy": [
+        706,
+        1080,
+        734,
+        1269
+      ],
+      "box_halfpage_xyxy": [
+        706,
+        1080,
+        734,
+        1269
+      ],
+      "pred_text": "父母擇婚不慎之害",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__009",
+      "side": "left",
+      "program_order": 103,
+      "program_order_in_side": 50,
+      "gold_order": 96,
+      "gold_order_in_side": 43,
+      "gold_char_pos": 5463,
+      "box_native_xyxy": [
+        822,
+        1237,
+        1076,
+        1361
+      ],
+      "box_halfpage_xyxy": [
+        822,
+        1237,
+        1076,
+        1361
+      ],
+      "pred_text": "時自訴人前往接洽\n、訂定預價一千六\n百七十元、先付定\n洋一百元、餘款約\n於三月二十日付給\n五百七十元、及支\n票三百三十元、六\n百元二紙、詎知若\n三月三十一日建局\n各種契約交出、始\n知聘屋在四月一目\n業已期滿、同時業\n主亦已函知盛際唐",
+      "han_count": 96,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__014",
+      "side": "left",
+      "program_order": 104,
+      "program_order_in_side": 51,
+      "gold_order": 99,
+      "gold_order_in_side": 46,
+      "gold_char_pos": 5576,
+      "box_native_xyxy": [
+        610,
+        972,
+        680,
+        1155
+      ],
+      "box_halfpage_xyxy": [
+        610,
+        972,
+        680,
+        1155
+      ],
+      "pred_text": "本市錢業巨子孫劼卿、擁\n養數百萬、妻徐氏、妾老五\n、同居一處、徐氏曾生一女",
+      "han_count": 30,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__020",
+      "side": "left",
+      "program_order": 105,
+      "program_order_in_side": 52,
+      "gold_order": 100,
+      "gold_order_in_side": 47,
+      "gold_char_pos": 5636,
+      "box_native_xyxy": [
+        441,
+        971,
+        573,
+        1153
+      ],
+      "box_halfpage_xyxy": [
+        441,
+        971,
+        573,
+        1153
+      ],
+      "pred_text": "自老五爲孫筮室後、不但孫\n爲所蠱惑、徐氏亦聽信讒言\n、待遇親女、從此易愛爲憎\n、復經老五慫恿、將永和線\n與沈比德爲婦、結婚之後、\n始發覺沈在廣西原籍、早有\n妻室、當時",
+      "han_count": 67,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__012",
+      "side": "left",
+      "program_order": 106,
+      "program_order_in_side": 53,
+      "gold_order": 101,
+      "gold_order_in_side": 48,
+      "gold_char_pos": 5730,
+      "box_native_xyxy": [
+        247,
+        970,
+        438,
+        1152
+      ],
+      "box_halfpage_xyxy": [
+        247,
+        970,
+        438,
+        1152
+      ],
+      "pred_text": "永和年僅二九、雖怨父\n母操持不憤、然而\n木已成舟、徒恨無裨、勉相\n共處、數年間、計育四子、\n前歲初夏、沈擱第三子回籍\n、去後被永和杳出所有奩中\n飾物、大部爲沈取殆盡、故\n是年歲尾、沈獨自由桂歸來\n永和旣痛愛子不返、更\n慾良人無恥、益咎",
+      "han_count": 94,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__006",
+      "side": "left",
+      "program_order": 107,
+      "program_order_in_side": 54,
+      "gold_order": 102,
+      "gold_order_in_side": 49,
+      "gold_char_pos": 5816,
+      "box_native_xyxy": [
+        506,
+        1169,
+        683,
+        1352
+      ],
+      "box_halfpage_xyxy": [
+        506,
+        1169,
+        683,
+        1352
+      ],
+      "pred_text": "、歸與雙親交涉、並實老五\n之爲禍首罪魁、時孫及其妻\n妾、亦自悔孟浪、遂圖補救\n、命女投新關捕房、吿發沈\n重婚、當經捕房對周提起公\n訴後、以被告傳不到案、至\n上年五月十日、由法院出爾\n拘提、乃沈自知罪有應得、\n乘機潛逃、故該案迄猶虛斷\n、而孫",
+      "han_count": 96,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__008",
+      "side": "left",
+      "program_order": 108,
+      "program_order_in_side": 55,
+      "gold_order": 103,
+      "gold_order_in_side": 50,
+      "gold_char_pos": 5926,
+      "box_native_xyxy": [
+        333,
+        1168,
+        500,
+        1351
+      ],
+      "box_halfpage_xyxy": [
+        333,
+        1168,
+        500,
+        1351
+      ],
+      "pred_text": "永和\n爾後遂回母家、依\n父度日、詎居未久\n、復因父妻及老五、乘閒挑\n撥、致父女間惡感愈深、驅\n至由永和延律師對其親生父\n母及老五、提起返還存款數\n萬金、與給付伊終身生活費\n之訴訟、此案發生踰今甫數\n月、現該孫",
+      "han_count": 85,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__018",
+      "side": "left",
+      "program_order": 109,
+      "program_order_in_side": 56,
+      "gold_order": 104,
+      "gold_order_in_side": 51,
+      "gold_char_pos": 5975,
+      "box_native_xyxy": [
+        229,
+        1167,
+        332,
+        1351
+      ],
+      "box_halfpage_xyxy": [
+        229,
+        1167,
+        332,
+        1351
+      ],
+      "pred_text": "永和、又延律師對沈比\n德提起撤銷婚姻之\n訴、並以被告蹤跡不明、請\n求公示送達、昨日庭審理、\n原吿患病未判、庭上以尙須\n調查證據、論今改期再訊，",
+      "han_count": 58,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__left__026",
+      "side": "left",
+      "program_order": 110,
+      "program_order_in_side": 57,
+      "gold_order": 63,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 3484,
+      "box_native_xyxy": [
+        1485,
+        1464,
+        1555,
+        1852
+      ],
+      "box_halfpage_xyxy": [
+        1485,
+        1464,
+        1555,
+        1852
+      ],
+      "pred_text": "東南醫院",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__left__029",
+      "side": "left",
+      "program_order": 111,
+      "program_order_in_side": 58,
+      "gold_order": 64,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 3501,
+      "box_native_xyxy": [
+        1387,
+        1411,
+        1477,
+        1710
+      ],
+      "box_halfpage_xyxy": [
+        1387,
+        1411,
+        1477,
+        1710
+      ],
+      "pred_text": "施診每日上午八時至十時\n例診每日上午十時至十二時\n特診每日下午一時至五時\n出診（隨請隨診",
+      "han_count": 40,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__058",
+      "side": "left",
+      "program_order": 112,
+      "program_order_in_side": 59,
+      "gold_order": 65,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 3515,
+      "box_native_xyxy": [
+        1387,
+        1727,
+        1475,
+        1870
+      ],
+      "box_halfpage_xyxy": [
+        1387,
+        1727,
+        1475,
+        1870
+      ],
+      "pred_text": "號金貳角四分\n診金陸角\n診金壹元叁角\n診金七元",
+      "han_count": 20,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__031",
+      "side": "left",
+      "program_order": 113,
+      "program_order_in_side": 60,
+      "gold_order": 66,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 3573,
+      "box_native_xyxy": [
+        1297,
+        1405,
+        1356,
+        1883
+      ],
+      "box_halfpage_xyxy": [
+        1297,
+        1405,
+        1356,
+        1883
+      ],
+      "pred_text": "本院設有病室環境幽靜空氣清新適於療養\n院址法租界薩坡睿路二九九號電話八○六○八號",
+      "han_count": 37,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__left__034",
+      "side": "left",
+      "program_order": 114,
+      "program_order_in_side": 61,
+      "gold_order": 112,
+      "gold_order_in_side": 59,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1173,
+        1600,
+        1245,
+        1795
+      ],
+      "box_halfpage_xyxy": [
+        1173,
+        1600,
+        1245,
+        1795
+      ],
+      "pred_text": "上海斯业藤原製造",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__032",
+      "side": "left",
+      "program_order": 115,
+      "program_order_in_side": 62,
+      "gold_order": 97,
+      "gold_order_in_side": 44,
+      "gold_char_pos": 5533,
+      "box_native_xyxy": [
+        726,
+        1371,
+        807,
+        1494
+      ],
+      "box_halfpage_xyxy": [
+        726,
+        1371,
+        807,
+        1494
+      ],
+      "pred_text": "遷讓、至此始知受\n關、昨日傳審、所問\n雙方一過、論改期\n五月一日再審云、",
+      "han_count": 28,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__left__042",
+      "side": "left",
+      "program_order": 116,
+      "program_order_in_side": 63,
+      "gold_order": 123,
+      "gold_order_in_side": 70,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        684,
+        1380,
+        716,
+        1479
+      ],
+      "box_halfpage_xyxy": [
+        684,
+        1380,
+        716,
+        1479
+      ],
+      "pred_text": "防衛上海",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__057",
+      "side": "left",
+      "program_order": 117,
+      "program_order_in_side": 64,
+      "gold_order": 105,
+      "gold_order_in_side": 52,
+      "gold_char_pos": 6058,
+      "box_native_xyxy": [
+        639,
+        1387,
+        678,
+        1492
+      ],
+      "box_halfpage_xyxy": [
+        639,
+        1387,
+        678,
+        1492
+      ],
+      "pred_text": "法後備軍\n今晚練習",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__041",
+      "side": "left",
+      "program_order": 118,
+      "program_order_in_side": 65,
+      "gold_order": 106,
+      "gold_order_in_side": 53,
+      "gold_char_pos": 6073,
+      "box_native_xyxy": [
+        580,
+        1370,
+        632,
+        1497
+      ],
+      "box_halfpage_xyxy": [
+        580,
+        1370,
+        632,
+        1497
+      ],
+      "pred_text": "各下級軍官、向今\n晚六時、在弼履理",
+      "han_count": 14,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__060",
+      "side": "left",
+      "program_order": 119,
+      "program_order_in_side": 66,
+      "gold_order": 107,
+      "gold_order_in_side": 54,
+      "gold_char_pos": 6098,
+      "box_native_xyxy": [
+        723,
+        1507,
+        801,
+        1629
+      ],
+      "box_halfpage_xyxy": [
+        723,
+        1507,
+        801,
+        1629
+      ],
+      "pred_text": "路法國兵營內、即\n行一防衛上海之訓\n練」、其課程爲炮\n隊及工程隊之運用",
+      "han_count": 29,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__left__bot__031",
+      "side": "left",
+      "program_order": 120,
+      "program_order_in_side": 67,
+      "gold_order": 122,
+      "gold_order_in_side": 69,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        693,
+        1513,
+        719,
+        1630
+      ],
+      "box_halfpage_xyxy": [
+        693,
+        1513,
+        719,
+        1630
+      ],
+      "pred_text": "◇小消息◇",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__047",
+      "side": "left",
+      "program_order": 121,
+      "program_order_in_side": 68,
+      "gold_order": 108,
+      "gold_order_in_side": 55,
+      "gold_char_pos": 6128,
+      "box_native_xyxy": [
+        600,
+        1507,
+        687,
+        1630
+      ],
+      "box_halfpage_xyxy": [
+        600,
+        1507,
+        687,
+        1630
+      ],
+      "pred_text": "▲前市立新民小\n學教員、共同籌組\n上海模範小學、全\n部共分八學級、推\n潘期元爲校長、",
+      "han_count": 33,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3801_1939-04-27_0002to0003__left__038",
+      "side": "left",
+      "program_order": 122,
+      "program_order_in_side": 69,
+      "gold_order": 115,
+      "gold_order_in_side": 62,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        865,
+        1632,
+        1099,
+        1876
+      ],
+      "box_halfpage_xyxy": [
+        865,
+        1632,
+        1099,
+        1876
+      ],
+      "pred_text": "電覺\n精華\n堅\n力\n原",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__036",
+      "side": "left",
+      "program_order": 123,
+      "program_order_in_side": 70,
+      "gold_order": 120,
+      "gold_order_in_side": 67,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        724,
+        1641,
+        801,
+        1765
+      ],
+      "box_halfpage_xyxy": [
+        724,
+        1641,
+        801,
+        1765
+      ],
+      "pred_text": "謂眼前花開面面開\n客、自當七性、此\n保俱備捕房祖師之\n報吿、",
+      "han_count": 24,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__039",
+      "side": "left",
+      "program_order": 124,
+      "program_order_in_side": 71,
+      "gold_order": 109,
+      "gold_order_in_side": 56,
+      "gold_char_pos": 6199,
+      "box_native_xyxy": [
+        600,
+        1641,
+        716,
+        1765
+      ],
+      "box_halfpage_xyxy": [
+        600,
+        1641,
+        716,
+        1765
+      ],
+      "pred_text": "▲小月宋莊東周\n貨面楊主人蘇副貢\n、節存賽費、計四\n幣二百元、昨已派\n鄧送受訓字請縣民\n救濟自會、",
+      "han_count": 39,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__040",
+      "side": "left",
+      "program_order": 125,
+      "program_order_in_side": 72,
+      "gold_order": 110,
+      "gold_order_in_side": 57,
+      "gold_char_pos": 6224,
+      "box_native_xyxy": [
+        695,
+        1773,
+        802,
+        1899
+      ],
+      "box_halfpage_xyxy": [
+        695,
+        1773,
+        802,
+        1899
+      ],
+      "pred_text": "子雲、今日爲其生\n母刷母兩太 人七\n秩智諄、假語理破\n同羅會公覩、所有\n公洽諄俄、柔移助\n微服探計、",
+      "han_count": 39,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__046",
+      "side": "left",
+      "program_order": 126,
+      "program_order_in_side": 73,
+      "gold_order": 124,
+      "gold_order_in_side": 71,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        593,
+        1774,
+        693,
+        1897
+      ],
+      "box_halfpage_xyxy": [
+        593,
+        1774,
+        693,
+        1897
+      ],
+      "pred_text": "▲江浦中彈每到\n、聘請名士講學、\n本部期二特設入倫\n中事被長窮師執擒\n「學生之此情與此",
+      "han_count": 35,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__left__bot__035",
+      "side": "left",
+      "program_order": 127,
+      "program_order_in_side": 74,
+      "gold_order": 127,
+      "gold_order_in_side": 74,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        518,
+        1609,
+        550,
+        1672
+      ],
+      "box_halfpage_xyxy": [
+        518,
+        1609,
+        550,
+        1672
+      ],
+      "pred_text": "△并波",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3801_1939-04-27_0002to0003__left__bot__037",
+      "side": "left",
+      "program_order": 128,
+      "program_order_in_side": 75,
+      "gold_order": 126,
+      "gold_order_in_side": 73,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        505,
+        1694,
+        561,
+        1872
+      ],
+      "box_halfpage_xyxy": [
+        505,
+        1694,
+        561,
+        1872
+      ],
+      "pred_text": "(五)提刀人誤",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3801_1939-04-27_0002to0003__left__003",
+      "side": "left",
+      "program_order": 129,
+      "program_order_in_side": 76,
+      "gold_order": 111,
+      "gold_order_in_side": 58,
+      "gold_char_pos": 6460,
+      "box_native_xyxy": [
+        232,
+        1379,
+        497,
+        1877
+      ],
+      "box_halfpage_xyxy": [
+        232,
+        1379,
+        497,
+        1877
+      ],
+      "pred_text": "」冠玉笑曰：「新衣之來，須四小時也，四小時三百四十分也，謂不應作\n刺，將何以遣此長時間哉！」明珠沉思有日，嬌笑道：「汝不肯爲我講詩經\n乎？詩經之第一章曰：規規矩矩，在河之湄；窈窕淑女，君子好逑。孜孜能\n規規矩矩，則我無不從命。」冠玉曰：「可一，卽解衣了觴而曰：『登』，\n卽登牀；旣而曰：『起』，卽起與明珠爲和。此所謂頗在冠玉亦不知爲\n周公之禮耶，抑爲待罪行間之皋槍體耶。明珠以首指在耳，視其不可卽，第\n小語曰：『頃汝言將於父母前，謂已與我好合，實時不知今之德不尅而言中\n也。』冠玉曰：『是以如我將於父母前，謂彼已日業，不念不慮而言中也\n。明珠又欲覥視其腹，心則惴惴然，念：『由我觀之，樂而居爲，全我寧極\n肇禍。』然明珠一舉首，不謂猶猶方興未艾，蓋連撲中設有含枕，以請願\n客之睡眠，今以睡眠之故，乃致衾褥屛珽點點，自落枕之一端，呼曰：『\n駭哉！』冠玉曰：『此固無足異，凡庚戌點點之處，我以花芥絲掩之，大\n事化小事，小事化無事矣。』明珠知花花綠綠者，紗帶也。",
+      "han_count": 337,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    }
+  ]
+}

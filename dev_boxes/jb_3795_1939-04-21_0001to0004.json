@@ -1,0 +1,2181 @@
+{
+  "schema_version": "1.0",
+  "spread_id": "jb_3795_1939-04-21_0001to0004",
+  "split": "dev",
+  "era": "1939",
+  "issue_seq": "3795",
+  "issue_date": "1939-04-21",
+  "page_numbers": [
+    1,
+    4
+  ],
+  "page_reading_order": [
+    "left",
+    "right"
+  ],
+  "image": {
+    "native_wh": [
+      3000,
+      2126
+    ],
+    "gutter_x": 1447,
+    "halfpages": {
+      "left": {
+        "wh": [
+          1459,
+          2126
+        ],
+        "x_offset": 0
+      },
+      "right": {
+        "wh": [
+          1565,
+          2126
+        ],
+        "x_offset": 1435
+      }
+    },
+    "files": {
+      "spread": "jb_3795_1939-04-21_0001to0004__spread.jpg",
+      "left": "jb_3795_1939-04-21_0001to0004__left.png",
+      "right": "jb_3795_1939-04-21_0001to0004__right.png"
+    }
+  },
+  "metrics": {
+    "page_nls": 44.88,
+    "oracle_order_upper_bound_nls": 73.93,
+    "order_gap_pp": 29.05,
+    "char_bag_recall": 87.52,
+    "char_bag_precision": 95.55,
+    "char_bag_f1": 91.36
+  },
+  "notes": [],
+  "n_boxes": 85,
+  "boxes": [
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__016",
+      "side": "left",
+      "program_order": 1,
+      "program_order_in_side": 1,
+      "gold_order": 31,
+      "gold_order_in_side": 31,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        622,
+        480,
+        988,
+        625
+      ],
+      "box_halfpage_xyxy": [
+        622,
+        480,
+        988,
+        625
+      ],
+      "pred_text": "發行人 A.L.Teodoro\n八二四三九話電 號九九二路口漢址館\n紙報之送寄益優包總照按券立號掛准特政郵輩中\n《號四卄字 C證記登局郎工界租共公》\n《號五十九百七千三第》",
+      "han_count": 63,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__011",
+      "side": "left",
+      "program_order": 2,
+      "program_order_in_side": 2,
+      "gold_order": 33,
+      "gold_order_in_side": 33,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        244,
+        290,
+        575,
+        603
+      ],
+      "box_halfpage_xyxy": [
+        244,
+        290,
+        575,
+        603
+      ],
+      "pred_text": "上海第一家專影攝流一第\n國泰藝術相照館\n化族貴相照化濟經價定\n機良影攝光春此際\n號五五路京南址地\n號三九三〇九話電",
+      "han_count": 52,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__left__001",
+      "side": "left",
+      "program_order": 3,
+      "program_order_in_side": 3,
+      "gold_order": 1,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 190,
+      "box_native_xyxy": [
+        1170,
+        714,
+        1240,
+        1304
+      ],
+      "box_halfpage_xyxy": [
+        1170,
+        714,
+        1240,
+        1304
+      ],
+      "pred_text": "克復石龍包廈南昌",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__021",
+      "side": "left",
+      "program_order": 4,
+      "program_order_in_side": 4,
+      "gold_order": 2,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 198,
+      "box_native_xyxy": [
+        1090,
+        813,
+        1166,
+        1246
+      ],
+      "box_halfpage_xyxy": [
+        1090,
+        813,
+        1166,
+        1246
+      ],
+      "pred_text": "贛南高安發生激烈爭奪戰\n綏晉重要據點多處已收復",
+      "han_count": 22,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__005",
+      "side": "left",
+      "program_order": 5,
+      "program_order_in_side": 5,
+      "gold_order": 3,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 220,
+      "box_native_xyxy": [
+        1030,
+        678,
+        1090,
+        1215
+      ],
+      "box_halfpage_xyxy": [
+        1030,
+        678,
+        1090,
+        1215
+      ],
+      "pred_text": "（重慶廿日海通電）據此間所接消息、中國軍隊、反攻江西省之高安、異常奏\n效、已經發生激烈之爭奪戰、此外日軍最近佔領之南昌、現亦在華軍之完全包圍",
+      "han_count": 61,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__left__004",
+      "side": "left",
+      "program_order": 6,
+      "program_order_in_side": 6,
+      "gold_order": 4,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 323,
+      "box_native_xyxy": [
+        967,
+        687,
+        1025,
+        1210
+      ],
+      "box_halfpage_xyxy": [
+        967,
+        687,
+        1025,
+        1210
+      ],
+      "pred_text": "(與其廿日電)福建軍日前分路出擊、向包圍積極挺進、\n（翁顏廿日電）十九日晨、華軍反攻新會城、與日軍約千人、在城外高地激戰\n、日軍狼狽敗退入城、華軍追擊、衝入城內與日軍巷戰、",
+      "han_count": 71,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__left__005",
+      "side": "left",
+      "program_order": 7,
+      "program_order_in_side": 7,
+      "gold_order": 5,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 368,
+      "box_native_xyxy": [
+        928,
+        696,
+        974,
+        1213
+      ],
+      "box_halfpage_xyxy": [
+        928,
+        696,
+        974,
+        1213
+      ],
+      "pred_text": "（昭關廿日電）新會方面十九日晨已被華軍完全克復、另一部並已逼近江門、\n國祭寺事",
+      "han_count": 34,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__006",
+      "side": "left",
+      "program_order": 8,
+      "program_order_in_side": 8,
+      "gold_order": 7,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 590,
+      "box_native_xyxy": [
+        713,
+        680,
+        917,
+        805
+      ],
+      "box_halfpage_xyxy": [
+        713,
+        680,
+        917,
+        805
+      ],
+      "pred_text": "地圖專\n在閱讀國際新聞\n的時候、有時因地\n名的生疏、失去了\n一部分的興趣、有\n時因不明瞭所發生\n的問題的地理環境\n，感到索然無味、\n而對於現在中國際\n形勢缺乏比較徹底\n的認識、因此國際\n時事地圖成爲不可\n或少的東西、",
+      "han_count": 89,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-07-59fd42dba6c9bf",
+      "side": "left",
+      "program_order": 9,
+      "program_order_in_side": 9,
+      "gold_order": 8,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 800,
+      "box_native_xyxy": [
+        245,
+        680,
+        588,
+        806
+      ],
+      "box_halfpage_xyxy": [
+        245,
+        680,
+        588,
+        806
+      ],
+      "pred_text": "日本香港新嘉坡等\n地都畫在一起、這\n樣纔能表示進攻與\n防禦的路線而指出\n開島設防的重要性\n同時雖於在報章上\n常能見到的、像烏\n克蘭與少數民族等\n問題、也有簡單的\n地圖、作爲研究時\n事之助、然而俱靠\n地圖有時不能全部\n表示、那末不得不\n輔以簡單的說明、\n這種說明當力求明\n白易曉而避免專門\n化、總之國際時事\n地圖的目的是求增\n加讀者對於國際時\n事的興味與輔助國\n際時事的研究、",
+      "han_count": 158,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3795_1939-04-21_0001to0004__left__bot__007",
+      "side": "left",
+      "program_order": 10,
+      "program_order_in_side": 10,
+      "gold_order": 9,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 863,
+      "box_native_xyxy": [
+        874,
+        1157,
+        938,
+        1213
+      ],
+      "box_halfpage_xyxy": [
+        874,
+        1157,
+        938,
+        1213
+      ],
+      "pred_text": "地中海的海軍根據地",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__008",
+      "side": "left",
+      "program_order": 11,
+      "program_order_in_side": 11,
+      "gold_order": 10,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 921,
+      "box_native_xyxy": [
+        242,
+        1153,
+        871,
+        1223
+      ],
+      "box_halfpage_xyxy": [
+        242,
+        1153,
+        871,
+        1223
+      ],
+      "pred_text": "地中海\n直布羅陀\n與蘇弗士\n運河之東\n西兩門戶\n、雖爲英\n國所控制\n、然意大\n利得勢於\n西西里、\n至突尼斯\n之地中海\n中部之航\n路、法屬\n之根據地\n、則在南\n部法國、\n科西嘉、\n北部非洲\n海岸等西\n部地中海\n上、而英\n國的根據\n地、則自\n直布羅陀\n起經馬耳\n他耳、至\n海發、塞\n浦路斯島\n與蘇弗士\n運河橫貫\n地中海、",
+      "han_count": 115,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__007",
+      "side": "left",
+      "program_order": 12,
+      "program_order_in_side": 12,
+      "gold_order": 30,
+      "gold_order_in_side": 30,
+      "gold_char_pos": 5143,
+      "box_native_xyxy": [
+        1320,
+        1278,
+        1451,
+        1880
+      ],
+      "box_halfpage_xyxy": [
+        1320,
+        1278,
+        1451,
+        1880
+      ],
+      "pred_text": "小便黑滴血淋即止消腫道精非白潮\n迅利血淋即止消腫道精非白潮\n及一切性衰弱均可於堯助內保雖治愈包醫隨便\n腎病專家陳中一國醫師，爲補強世審，是性病需要它乎，其治法用內服外治，所以非常\n神驗，迅速。請位可查閱六月十九週廿五，七月十五至廿一，年月日星期五，十一日\n五日至十日，如新聞申報文匯大美各大報。均看見許多人的感謝他，\n腎科陳中一國醫師 診所北京路三七八號希雲大樓 電話九○三九七號",
+      "han_count": 169,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__002",
+      "side": "left",
+      "program_order": 13,
+      "program_order_in_side": 13,
+      "gold_order": 6,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 447,
+      "box_native_xyxy": [
+        611,
+        1230,
+        1085,
+        1358
+      ],
+      "box_halfpage_xyxy": [
+        611,
+        1230,
+        1085,
+        1358
+      ],
+      "pred_text": "華南華軍反攻、\n勢如破竹、石龍方\n而經激戰後、已於\n今晨爲華軍完全克\n復、沿粵漢線推進\n之華軍、現距廣州\n僅十英哩、又華軍\n於東復增城之前、\n曾由華機七架、更\n番轟炸、其後日軍\n八千名、自石瀾太\n平反攻增城、但爲\n華軍奮勇堵截、未\n能得逞、山西日軍\n進攻西安之冀圖、\n現已放棄、而側重\n於築路及交通線之\n維持、華軍在山西\n南部之爲勢、極爲\n得手、多數日軍據\n點、皆爲華軍克復\n、現日軍多退集而\n湘路之臨汾一帶、\n作爲攻擊之根據、",
+      "han_count": 169,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3795_1939-04-21_0001to0004__left__bot__020",
+      "side": "left",
+      "program_order": 14,
+      "program_order_in_side": 14,
+      "gold_order": 15,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 1249,
+      "box_native_xyxy": [
+        1195,
+        1370,
+        1289,
+        1492
+      ],
+      "box_halfpage_xyxy": [
+        1195,
+        1370,
+        1289,
+        1492
+      ],
+      "pred_text": "令明國府揚褒（重慶廿\n日電）國\n府廿日令\n、褒揚故\n中央大學",
+      "han_count": 23,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__012",
+      "side": "left",
+      "program_order": 15,
+      "program_order_in_side": 15,
+      "gold_order": 16,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 1314,
+      "box_native_xyxy": [
+        879,
+        1368,
+        1111,
+        1496
+      ],
+      "box_halfpage_xyxy": [
+        879,
+        1368,
+        1111,
+        1496
+      ],
+      "pred_text": "日偽劉大忠\n（洛陽廿日電）\n開封日軍、實施戒\n嚴、城門緊閉、僅\n南門開放、准人通\n行、對百姓出入、\n檢查極嚴、因往俱\n等於無形封閉、至\n城內物價高漲、每\n袋麵粉、數日來竟\n突漲五元、日幣\n鈔價格大跌、對折",
+      "han_count": 77,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3795_1939-04-21_0001to0004__left__bot__014",
+      "side": "left",
+      "program_order": 16,
+      "program_order_in_side": 16,
+      "gold_order": 17,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 1358,
+      "box_native_xyxy": [
+        1231,
+        1502,
+        1296,
+        1630
+      ],
+      "box_halfpage_xyxy": [
+        1231,
+        1502,
+        1296,
+        1630
+      ],
+      "pred_text": "尙可勉强使用、中\n國法幣、又獲得異\n常、",
+      "han_count": 15,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__left__009",
+      "side": "left",
+      "program_order": 17,
+      "program_order_in_side": 17,
+      "gold_order": 18,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 1402,
+      "box_native_xyxy": [
+        1017,
+        1506,
+        1220,
+        1630
+      ],
+      "box_halfpage_xyxy": [
+        1017,
+        1506,
+        1220,
+        1630
+      ],
+      "pred_text": "牯嶺未失陷\n(重慶廿日路透\n電)據華方消息、\n牯嶺仍在蔣軍手中\n、日軍以四疑諜、\n於四月十七日沿九\n江蓮花洞公路、在\n猛烈炮火掩護之下\n進攻、該處戰事則\n在進行中、",
+      "han_count": 65,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__left__010",
+      "side": "left",
+      "program_order": 18,
+      "program_order_in_side": 18,
+      "gold_order": 19,
+      "gold_order_in_side": 19,
+      "gold_char_pos": 1451,
+      "box_native_xyxy": [
+        880,
+        1508,
+        1007,
+        1631
+      ],
+      "box_halfpage_xyxy": [
+        880,
+        1508,
+        1007,
+        1631
+      ],
+      "pred_text": "桂施政計劃\n（桂林廿日電）\n桂省府頒制定廿八\n年度施政計劃摘要\n、其特別着重者、\n爲(一)多方促進",
+      "han_count": 38,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3795_1939-04-21_0001to0004__left__bot__021",
+      "side": "left",
+      "program_order": 19,
+      "program_order_in_side": 19,
+      "gold_order": 32,
+      "gold_order_in_side": 32,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        723,
+        1384,
+        869,
+        1414
+      ],
+      "box_halfpage_xyxy": [
+        723,
+        1384,
+        869,
+        1414
+      ],
+      "pred_text": "開展事戰北蘇",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__015",
+      "side": "left",
+      "program_order": 20,
+      "program_order_in_side": 20,
+      "gold_order": 21,
+      "gold_order_in_side": 21,
+      "gold_char_pos": 1593,
+      "box_native_xyxy": [
+        615,
+        1369,
+        717,
+        1630
+      ],
+      "box_halfpage_xyxy": [
+        615,
+        1369,
+        717,
+        1630
+      ],
+      "pred_text": "各縣、與日軍不斷作戰、華反攻兩淮部\n隊、迭次攻城、已將兩淮間之被閘克復\n、如來海門揚州邵伯等處、亦大舉反攻\n、現蘇北整個戰局、華軍已轉入主動地\n位、",
+      "han_count": 61,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3795_1939-04-21_0001to0004__left__bot__015",
+      "side": "left",
+      "program_order": 21,
+      "program_order_in_side": 21,
+      "gold_order": 11,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 993,
+      "box_native_xyxy": [
+        499,
+        1274,
+        551,
+        1607
+      ],
+      "box_halfpage_xyxy": [
+        499,
+        1274,
+        551,
+        1607
+      ],
+      "pred_text": "中國現决不談和",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__019",
+      "side": "left",
+      "program_order": 22,
+      "program_order_in_side": 22,
+      "gold_order": 12,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 1000,
+      "box_native_xyxy": [
+        460,
+        1325,
+        492,
+        1612
+      ],
+      "box_halfpage_xyxy": [
+        460,
+        1325,
+        492,
+        1612
+      ],
+      "pred_text": "英當局亦聲明未提議調解事",
+      "han_count": 12,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__003",
+      "side": "left",
+      "program_order": 23,
+      "program_order_in_side": 23,
+      "gold_order": 13,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 1071,
+      "box_native_xyxy": [
+        318,
+        1230,
+        458,
+        1633
+      ],
+      "box_halfpage_xyxy": [
+        318,
+        1230,
+        458,
+        1633
+      ],
+      "pred_text": "(重慶廿日海通電)此間中國報章、對於歐局、現均極表\n重視、尤其着重歐洲局勢、對於中國之影響、一般評論之中\n心、咸申明中國决不能因世界其他部份之事件、而影響其繼\n續抗戰之决心、抱定此種信念、中國决不顧問外國方面之任\n何建諾、除非此項建諾、係符合中國人民之要求及需要、此\n般輿論、均認爲蔣委員長前日之演說、亦係申明中國現時决\n不談和、",
+      "han_count": 142,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__009",
+      "side": "left",
+      "program_order": 24,
+      "program_order_in_side": 24,
+      "gold_order": 14,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 1178,
+      "box_native_xyxy": [
+        245,
+        1232,
+        314,
+        1633
+      ],
+      "box_halfpage_xyxy": [
+        245,
+        1232,
+        314,
+        1633
+      ],
+      "pred_text": "(重慶廿日海通電)英國駐華大使寇蘭、昨晚乘飛機抵達\n此間、衆料寇氏日內將與中國政府妥人、進行若干重要談話\n(倫敦廿日路透電)英當局茲聲明、日本報紙所載、英國",
+      "han_count": 67,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__left__011",
+      "side": "left",
+      "program_order": 25,
+      "program_order_in_side": 25,
+      "gold_order": 22,
+      "gold_order_in_side": 22,
+      "gold_char_pos": 1630,
+      "box_native_xyxy": [
+        1247,
+        1665,
+        1285,
+        1880
+      ],
+      "box_halfpage_xyxy": [
+        1247,
+        1665,
+        1285,
+        1880
+      ],
+      "pred_text": "本報復刊小啓",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__004",
+      "side": "left",
+      "program_order": 26,
+      "program_order_in_side": 26,
+      "gold_order": 23,
+      "gold_order_in_side": 23,
+      "gold_char_pos": 1700,
+      "box_native_xyxy": [
+        765,
+        1654,
+        1247,
+        1897
+      ],
+      "box_halfpage_xyxy": [
+        765,
+        1654,
+        1247,
+        1897
+      ],
+      "pred_text": "本報自四月一日起，\n由美商 A.T.Teodoro 君\n爲發行人，徹底改組，\n用於今日復刊。今後本\n報有三大薪向：促進東\n西兩大民主國親密揣手\n，謀太平洋上之集體安\n全，以求民治思想益臻\n實現，此其一。造成健\n全正大之輿論，取公開\n態度，爲大衆喉舌，凡\n有專著，小品，新聞，\n趣事，廓不虛心採納，\n而於解除民生疾苦，增\n進人羣福祉，尤致意焉\n，此其二。謹布區區，\n諸希明鑒。",
+      "han_count": 135,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__013",
+      "side": "left",
+      "program_order": 27,
+      "program_order_in_side": 27,
+      "gold_order": 20,
+      "gold_order_in_side": 20,
+      "gold_char_pos": 1483,
+      "box_native_xyxy": [
+        615,
+        1644,
+        753,
+        1770
+      ],
+      "box_halfpage_xyxy": [
+        615,
+        1644,
+        753,
+        1770
+      ],
+      "pred_text": "地方自治、深植當\n政基礎、（二）由\n力擴大生產、建成\n戰時自給、（三）\n加緊民團各練期練\n、完分發揮自動效",
+      "han_count": 39,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__014",
+      "side": "left",
+      "program_order": 28,
+      "program_order_in_side": 28,
+      "gold_order": 24,
+      "gold_order_in_side": 24,
+      "gold_char_pos": 1801,
+      "box_native_xyxy": [
+        445,
+        1644,
+        580,
+        1770
+      ],
+      "box_halfpage_xyxy": [
+        445,
+        1644,
+        580,
+        1770
+      ],
+      "pred_text": "(五原十九日電\n(綏遠華白衛軍、\n十六日將陶思浩車\n站、(布薩縣東)\n附近路軌及電線、\n破壞多處、綏包車\n現已不能通行、",
+      "han_count": 45,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__left__019",
+      "side": "left",
+      "program_order": 29,
+      "program_order_in_side": 29,
+      "gold_order": 25,
+      "gold_order_in_side": 25,
+      "gold_char_pos": 1822,
+      "box_native_xyxy": [
+        382,
+        1647,
+        436,
+        1770
+      ],
+      "box_halfpage_xyxy": [
+        382,
+        1647,
+        436,
+        1770
+      ],
+      "pred_text": "魯豫皖邊區\n日軍受擊擊",
+      "han_count": 10,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__010",
+      "side": "left",
+      "program_order": 30,
+      "program_order_in_side": 30,
+      "gold_order": 26,
+      "gold_order_in_side": 26,
+      "gold_char_pos": 1856,
+      "box_native_xyxy": [
+        241,
+        1643,
+        373,
+        1770
+      ],
+      "box_halfpage_xyxy": [
+        241,
+        1643,
+        373,
+        1770
+      ],
+      "pred_text": "蔣軍某部、於本月\n內在魯蠡皖邊區、\n與日軍大小十餘戰\n、日軍前後連出擊\n七次，共擊日軍五\n百餘人、日軍輾壓\n走一名。",
+      "han_count": 46,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__018",
+      "side": "left",
+      "program_order": 31,
+      "program_order_in_side": 31,
+      "gold_order": 27,
+      "gold_order_in_side": 27,
+      "gold_char_pos": 1900,
+      "box_native_xyxy": [
+        496,
+        1780,
+        751,
+        1913
+      ],
+      "box_halfpage_xyxy": [
+        496,
+        1780,
+        751,
+        1913
+      ],
+      "pred_text": "同蒲路華軍\n向臨汾抽調\n(與煤廿日電)\n同浦西側華軍、呼\n應三角地帶陸事、\n連日一敢出擊、一\n部山沿河西臨汾方\n面推進、十九日先\n面已有接觸、一部\n出昌縣山南麻惠店\n稷山新稷山間、交\n通全截斷、",
+      "han_count": 77,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__020",
+      "side": "left",
+      "program_order": 32,
+      "program_order_in_side": 32,
+      "gold_order": 29,
+      "gold_order_in_side": 29,
+      "gold_char_pos": 2031,
+      "box_native_xyxy": [
+        172,
+        251,
+        225,
+        1888
+      ],
+      "box_halfpage_xyxy": [
+        172,
+        251,
+        225,
+        1888
+      ],
+      "pred_text": "本報忠實報道新聞說人人要說的話文字淺近趣味濃厚是最平民化的刊物",
+      "han_count": 31,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__left__017",
+      "side": "left",
+      "program_order": 33,
+      "program_order_in_side": 33,
+      "gold_order": 28,
+      "gold_order_in_side": 28,
+      "gold_char_pos": 1963,
+      "box_native_xyxy": [
+        223,
+        1780,
+        487,
+        1915
+      ],
+      "box_halfpage_xyxy": [
+        223,
+        1780,
+        487,
+        1915
+      ],
+      "pred_text": "德羅談話\n羅提供保證\n（柏林廿日海通\n社通）關於馬尼烏\n亞外長賈芬古、梅\n里賓特洛甫外長、\n進行之談話、實夥\n古、曾商量質特降\n甫提供保殢、羅馬\n尼亞當不參加任何\n包爾德國之進軍、",
+      "han_count": 72,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__030",
+      "side": "right",
+      "program_order": 34,
+      "program_order_in_side": 1,
+      "gold_order": 80,
+      "gold_order_in_side": 47,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2053,
+        170,
+        2175,
+        232
+      ],
+      "box_halfpage_xyxy": [
+        618,
+        170,
+        740,
+        232
+      ],
+      "pred_text": "報晶",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__040",
+      "side": "right",
+      "program_order": 35,
+      "program_order_in_side": 2,
+      "gold_order": 85,
+      "gold_order_in_side": 52,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1658,
+        184,
+        1732,
+        212
+      ],
+      "box_halfpage_xyxy": [
+        223,
+        184,
+        297,
+        212
+      ],
+      "pred_text": "版四第",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__038",
+      "side": "right",
+      "program_order": 36,
+      "program_order_in_side": 3,
+      "gold_order": 82,
+      "gold_order_in_side": 49,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1849,
+        186,
+        1922,
+        213
+      ],
+      "box_halfpage_xyxy": [
+        414,
+        186,
+        487,
+        213
+      ],
+      "pred_text": "五期星",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3795_1939-04-21_0001to0004__right__top__027",
+      "side": "right",
+      "program_order": 37,
+      "program_order_in_side": 4,
+      "gold_order": 78,
+      "gold_order_in_side": 45,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2277,
+        186,
+        2588,
+        215
+      ],
+      "box_halfpage_xyxy": [
+        842,
+        186,
+        1153,
+        215
+      ],
+      "pred_text": "日一廿月四年八十二國民華中",
+      "han_count": 13,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__026",
+      "side": "right",
+      "program_order": 38,
+      "program_order_in_side": 5,
+      "gold_order": 72,
+      "gold_order_in_side": 39,
+      "gold_char_pos": 4871,
+      "box_native_xyxy": [
+        2664,
+        220,
+        2705,
+        1860
+      ],
+      "box_halfpage_xyxy": [
+        1229,
+        220,
+        1270,
+        1860
+      ],
+      "pred_text": "本報具有廿一年的歷史是小型報紙鼻祖銷路普遍全國刊登廣吿最有效力",
+      "han_count": 31,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__027",
+      "side": "right",
+      "program_order": 39,
+      "program_order_in_side": 6,
+      "gold_order": 34,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 2095,
+      "box_native_xyxy": [
+        2530,
+        361,
+        2605,
+        725
+      ],
+      "box_halfpage_xyxy": [
+        1095,
+        361,
+        1170,
+        725
+      ],
+      "pred_text": "今日可復業",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__036",
+      "side": "right",
+      "program_order": 40,
+      "program_order_in_side": 7,
+      "gold_order": 35,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 2100,
+      "box_native_xyxy": [
+        2483,
+        400,
+        2524,
+        765
+      ],
+      "box_halfpage_xyxy": [
+        1048,
+        400,
+        1089,
+        765
+      ],
+      "pred_text": "被捕市民昨日均已釋放",
+      "han_count": 10,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__right__001",
+      "side": "right",
+      "program_order": 41,
+      "program_order_in_side": 8,
+      "gold_order": 36,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 2110,
+      "box_native_xyxy": [
+        2457,
+        434,
+        2482,
+        752
+      ],
+      "box_halfpage_xyxy": [
+        1022,
+        434,
+        1047,
+        752
+      ],
+      "pred_text": "關於以後自由懸旗一節靜待解",
+      "han_count": 13,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__022",
+      "side": "right",
+      "program_order": 42,
+      "program_order_in_side": 9,
+      "gold_order": 37,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 2230,
+      "box_native_xyxy": [
+        2297,
+        255,
+        2456,
+        793
+      ],
+      "box_halfpage_xyxy": [
+        862,
+        255,
+        1021,
+        793
+      ],
+      "pred_text": "紛糾\n、上海市商會及法租界納稅華人會、爲勸導法租界商店復業、於昨晨\n、分別發出緊急通告云、（一）市商會、「中法邦交素稱敦睦、此次\n屬旗糾紛、係由越埔執行職務、過分所致、各罪引爲遺憾、餘電請政\n府交涉外、應請各商店、卽先復業、以堅毅眞固之態度、靜候合法合理之解决、\n」、（二）納稅會、「查關於縣旗事件、業經本會推員向法當局磋商解\n决辦法、此爲顧念中法邦交起見、尙請各商店共體時艱、卽希照常營業、以免事\n態擴大、而利進行、\n」、法租界商民、經此剛會之勸吿後、今晨可望\n全部復案云",
+      "han_count": 192,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__006",
+      "side": "right",
+      "program_order": 43,
+      "program_order_in_side": 10,
+      "gold_order": 38,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 2415,
+      "box_native_xyxy": [
+        2003,
+        250,
+        2291,
+        519
+      ],
+      "box_halfpage_xyxy": [
+        568,
+        250,
+        856,
+        519
+      ],
+      "pred_text": "交涉經過\n於即晨十時、往晤法總巡捕房警務總監\n、餘陳述商民意見外、並要求（二）所\n有被捕諸人、應請卽予釋放、（三）所\n有沒收嫻族、應由捕房送回各商店、（\n三）此後凡遇紀念節日、仍當自由懸旗\n、饒副總監當表示、待將各代表意見、\n轉陳總監後、約於下午三時答復、屆時\n各代深再往、當商得辦法(一)被捕諸\n人、准卽釋放、(二)在捕房國旗、山\n納稅會備函領回、(三)至要求市民自\n由懸旗勿加干涉、茲、因不在捕房衛力\n範圍之內、應直接向法總傾專提出請求\n法租界栖稅華人會、\n昨推代表翟振華等交\n涉干涉懸旗事件、先",
+      "han_count": 200,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__023",
+      "side": "right",
+      "program_order": 44,
+      "program_order_in_side": 11,
+      "gold_order": 42,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 2818,
+      "box_native_xyxy": [
+        2253,
+        527,
+        2297,
+        793
+      ],
+      "box_halfpage_xyxy": [
+        818,
+        527,
+        862,
+        793
+      ],
+      "pred_text": "捕房特發有命令惟遇有國慶B而懸旗者\n、則不在禁例云、",
+      "han_count": 22,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__right__007",
+      "side": "right",
+      "program_order": 45,
+      "program_order_in_side": 12,
+      "gold_order": 39,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 2516,
+      "box_native_xyxy": [
+        1957,
+        277,
+        2001,
+        519
+      ],
+      "box_halfpage_xyxy": [
+        522,
+        277,
+        566,
+        519
+      ],
+      "pred_text": "釋放經過\n市民之被捕者、共達\n四十餘人、受傷者因\n散居各處、一時無從",
+      "han_count": 28,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__043",
+      "side": "right",
+      "program_order": 46,
+      "program_order_in_side": 13,
+      "gold_order": 79,
+      "gold_order_in_side": 46,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2208,
+        541,
+        2244,
+        614
+      ],
+      "box_halfpage_xyxy": [
+        773,
+        541,
+        809,
+        614
+      ],
+      "pred_text": "河內",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__012",
+      "side": "right",
+      "program_order": 47,
+      "program_order_in_side": 14,
+      "gold_order": 43,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 2946,
+      "box_native_xyxy": [
+        1690,
+        528,
+        2199,
+        655
+      ],
+      "box_halfpage_xyxy": [
+        255,
+        528,
+        764,
+        655
+      ],
+      "pred_text": "航行已遠\n法國航空公司之\n河內至香港航空線\n、即每星期往返飛\n行各一次、由河至\n港、每星期四上午\n七時起飛、當日下午\n午十二時十五分抵\n港、由港至河、每\n星期六上午六時三\n十分起飛、當日上午九時四十五分抵\n河、（均係當地時\n間）、與歐亞航空\n公司之廣河線銜接\n、由港抵滇、當日\n可到、由滇至港、\n隔日可到、而中國\n航空公司之渝河線\n、又已通航、亦\n可與河內香港線聯\n運、所有我國往來\n國內暨國外各地經\n由香港、及河內轉\n遞之航空郵件、均\n可通達、",
+      "han_count": 177,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__007",
+      "side": "right",
+      "program_order": 48,
+      "program_order_in_side": 15,
+      "gold_order": 45,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 3064,
+      "box_native_xyxy": [
+        2091,
+        664,
+        2249,
+        792
+      ],
+      "box_halfpage_xyxy": [
+        656,
+        664,
+        814,
+        792
+      ],
+      "pred_text": "華新大使戈斯默、\n來滬已近數旬、對\n於法國在華情形有\n所陳述、爰定於明\n日下午六時三十分\n至七時三十分、假\n該會禮廳、舉行公\n宴、",
+      "han_count": 52,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__003",
+      "side": "right",
+      "program_order": 49,
+      "program_order_in_side": 16,
+      "gold_order": 46,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 3112,
+      "box_native_xyxy": [
+        1946,
+        666,
+        2084,
+        792
+      ],
+      "box_halfpage_xyxy": [
+        511,
+        666,
+        649,
+        792
+      ],
+      "pred_text": "廿日法文上海日\n報載、比國駐滬總\n領事古特生夫婦、\n以離滬在卽、特於\n昨日（十九）、在\n其署內、舉行茶會\n、招待本埠之比儒",
+      "han_count": 47,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-07-7d60c97057f0e9",
+      "side": "right",
+      "program_order": 50,
+      "program_order_in_side": 17,
+      "gold_order": 47,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 3139,
+      "box_native_xyxy": [
+        2570,
+        800,
+        2651,
+        926
+      ],
+      "box_halfpage_xyxy": [
+        1135,
+        800,
+        1216,
+        926
+      ],
+      "pred_text": "及法僑、以表吿訓\n云、\n西北金融網",
+      "han_count": 13,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__002",
+      "side": "right",
+      "program_order": 51,
+      "program_order_in_side": 18,
+      "gold_order": 51,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 3413,
+      "box_native_xyxy": [
+        2124,
+        803,
+        2579,
+        929
+      ],
+      "box_halfpage_xyxy": [
+        689,
+        803,
+        1144,
+        929
+      ],
+      "pred_text": "已完成\n中國銀行、爲調\n劑西北金融、以應\n抗戰需要、决定以\n蘭州爲中心、先轄\n設蘭州分行、特派\n鄭恩卿爲經理、已\n抵蘭籌備一切、據\n談際此非常時期、\n中央爲完成西北金\n融網之計劃、特命\n在蘭州籌設本行、\n按照中央發展西北\n計劃、第一條以蘭\n州爲中心、先行設\n立外、并在西寧、\n寶夏、天水、五原\n等處設立分支行、\n第二俟以上五處支\n行完全成立後、職\n續在平原、武威、\n張掖、酒泉四處設",
+      "han_count": 149,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3795_1939-04-21_0001to0004__right__top__010",
+      "side": "right",
+      "program_order": 52,
+      "program_order_in_side": 19,
+      "gold_order": 81,
+      "gold_order_in_side": 48,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2089,
+        818,
+        2114,
+        909
+      ],
+      "box_halfpage_xyxy": [
+        654,
+        818,
+        679,
+        909
+      ],
+      "pred_text": "稻草船戸",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__024",
+      "side": "right",
+      "program_order": 53,
+      "program_order_in_side": 20,
+      "gold_order": 55,
+      "gold_order_in_side": 22,
+      "gold_char_pos": 3567,
+      "box_native_xyxy": [
+        1947,
+        803,
+        1987,
+        925
+      ],
+      "box_halfpage_xyxy": [
+        512,
+        803,
+        552,
+        925
+      ],
+      "pred_text": "、滬市工廠林立、\n戰後人口突增、工",
+      "han_count": 13,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__014",
+      "side": "right",
+      "program_order": 54,
+      "program_order_in_side": 21,
+      "gold_order": 40,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 2619,
+      "box_native_xyxy": [
+        1686,
+        251,
+        1956,
+        517
+      ],
+      "box_halfpage_xyxy": [
+        251,
+        251,
+        521,
+        517
+      ],
+      "pred_text": "統計、惟據捕房消息、曾有越捕及華捕\n各一人受傷、被捕詔人、經納稅會交涉\n後、已於昨日下午四時許、陸續釋放、\n聞在捕房拘押時，多數均忍痛絕食、愛\n國熱情、充分流露、惟被捕諸人中有二\n名、捕房以其呼口號藉爲標語、初不尤\n釋放、經再三交涉、亦允釋放、上海市\n銀行業同業公會、對於會員銀行之遭受\n騷族干涉、一面致意慰問、一面勸其先\n行復業、各銀行感以公會獻祭之勸慰、\n亦卽照常營業、又黃金大戲院執照被吊\n銷後、聞亦發還、定卽日起照常營業云\n廿日法文日報報、據\n法報記載\n法方消息、昨日法租",
+      "han_count": 200,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__013",
+      "side": "right",
+      "program_order": 55,
+      "program_order_in_side": 22,
+      "gold_order": 48,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 3188,
+      "box_native_xyxy": [
+        1861,
+        667,
+        1941,
+        928
+      ],
+      "box_halfpage_xyxy": [
+        426,
+        667,
+        506,
+        928
+      ],
+      "pred_text": "本市各界國民精神總動員協會、於本\n年三月二十二日、正式成立後、卽電呈\n全國國民精神總動員會蔣會長、報告成\n立經過、及工作狀況、頃該會接奉全國",
+      "han_count": 61,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__019",
+      "side": "right",
+      "program_order": 56,
+      "program_order_in_side": 23,
+      "gold_order": 49,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 3269,
+      "box_native_xyxy": [
+        1673,
+        741,
+        1858,
+        931
+      ],
+      "box_halfpage_xyxy": [
+        238,
+        741,
+        423,
+        931
+      ],
+      "pred_text": "國民精神總動員會張毅書長\n岳軍復電、慰勉有加、茲照\n錄如次（上略）、國民精神\n總動員、硃䴡抗戰建國之重\n要方略、滬市淪陷已久、敵\n寇誘脅滋甚、策勸愛國之情\n神、爲抗戰之聲援、尤屬必\n要、貴會領導羣衆、組織協\n合、並利用各界固有之職業",
+      "han_count": 94,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__028",
+      "side": "right",
+      "program_order": 57,
+      "program_order_in_side": 24,
+      "gold_order": 41,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 2780,
+      "box_native_xyxy": [
+        1582,
+        248,
+        1679,
+        518
+      ],
+      "box_halfpage_xyxy": [
+        147,
+        248,
+        244,
+        518
+      ],
+      "pred_text": "發生、外間之傳說、殊不足信、聞在昨\n日因大規模隱掛國旗事件、顯有政治性\n質之表示、故當局乃飭令各居民各自收\n旗、當時並無反抗情事、關於此點、法",
+      "han_count": 60,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__021",
+      "side": "right",
+      "program_order": 58,
+      "program_order_in_side": 25,
+      "gold_order": 44,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 3013,
+      "box_native_xyxy": [
+        1595,
+        527,
+        1685,
+        656
+      ],
+      "box_halfpage_xyxy": [
+        160,
+        527,
+        250,
+        656
+      ],
+      "pred_text": "外交界動態\n法租界環龍路法\n國總會董事團及全\n體會員、以法國駐",
+      "han_count": 27,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__020",
+      "side": "right",
+      "program_order": 59,
+      "program_order_in_side": 26,
+      "gold_order": 50,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 3335,
+      "box_native_xyxy": [
+        1599,
+        665,
+        1683,
+        928
+      ],
+      "box_halfpage_xyxy": [
+        164,
+        665,
+        248,
+        928
+      ],
+      "pred_text": "會勉\n、並利用各界固有之職業\n團體、普股分途推進之持久機關、深謀\n碩劃、殊堪嘉許、應准備案、仍希稽竣\n努力、奉行不懈、是所原望、張羣叩\n巧印、",
+      "han_count": 56,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__right__005",
+      "side": "right",
+      "program_order": 60,
+      "program_order_in_side": 27,
+      "gold_order": 58,
+      "gold_order_in_side": 25,
+      "gold_char_pos": 3787,
+      "box_native_xyxy": [
+        2613,
+        943,
+        2641,
+        1086
+      ],
+      "box_halfpage_xyxy": [
+        1178,
+        943,
+        1206,
+        1086
+      ],
+      "pred_text": "任何國國民}",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__017",
+      "side": "right",
+      "program_order": 61,
+      "program_order_in_side": 28,
+      "gold_order": 59,
+      "gold_order_in_side": 26,
+      "gold_char_pos": 3829,
+      "box_native_xyxy": [
+        2489,
+        941,
+        2547,
+        1127
+      ],
+      "box_halfpage_xyxy": [
+        1054,
+        941,
+        1112,
+        1127
+      ],
+      "pred_text": "四行孤軍團長樹晉元、昨\n發出爲耶絲蘭掛國旗敬吿同\n胞書、大要如下、",
+      "han_count": 28,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__005",
+      "side": "right",
+      "program_order": 62,
+      "program_order_in_side": 29,
+      "gold_order": 60,
+      "gold_order_in_side": 27,
+      "gold_char_pos": 3912,
+      "box_native_xyxy": [
+        2206,
+        940,
+        2488,
+        1128
+      ],
+      "box_halfpage_xyxy": [
+        771,
+        940,
+        1053,
+        1128
+      ],
+      "pred_text": "昨日爲上海市農工商\n各界密切國民政府精\n神總動員運動、租界\n市民、一致順旅紀念、爰受\n法租界當局取締、發生糾紛\n、團旗爲代表一國家之尊嚴\n、任何國民、均應懸掛共國\n族之自由與權利、同胞乎、\n君等英勇果敢、愛護國家、\n擁護最高領袖之行爲、世人\n同深欽仰、余前次發表「一\n年來觀感及對時局感想」文\n曾贊：今後國人唯有本「國\n家興亡、匹夫有責之義、各\n守崗門、竭盡天職、以最高",
+      "han_count": 150,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__001",
+      "side": "right",
+      "program_order": 63,
+      "program_order_in_side": 30,
+      "gold_order": 61,
+      "gold_order_in_side": 28,
+      "gold_char_pos": 4074,
+      "box_native_xyxy": [
+        2204,
+        1146,
+        2542,
+        1336
+      ],
+      "box_halfpage_xyxy": [
+        769,
+        1146,
+        1107,
+        1336
+      ],
+      "pred_text": "領袖之主張爲主張、意志爲\n意志、而腳踏實地、努力報\n國、孤島之間胞乎、際茲一\n年開始、願人人檢討抗戰一\n年半以來所盡責任若何……\n深望孤島同胞、人人加緊報\n效祖國之責任、有錢出錢、\n有力出力、以完成全國動員\n之基礎……余今謀以至誠復\n向孤島同胞呼籲、吾人今日\n所受之苦痛、爲黎明前日間\n之黑暗、一切怨氛、當隨中\n華民族偉大業榮之勝利品掃\n蕩、切望孤島同胞、本興亡\n有責、出錢出力之錢、快幹\n、硬幹、苦幹、實幹之精神\n負責、盡責、望共勉之、",
+      "han_count": 175,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__025",
+      "side": "right",
+      "program_order": 64,
+      "program_order_in_side": 31,
+      "gold_order": 52,
+      "gold_order_in_side": 19,
+      "gold_char_pos": 3521,
+      "box_native_xyxy": [
+        2142,
+        939,
+        2202,
+        1066
+      ],
+      "box_halfpage_xyxy": [
+        707,
+        939,
+        767,
+        1066
+      ],
+      "pred_text": "立分支行、逐漸推\n行至新種、以期增\n加後方生產、充實",
+      "han_count": 21,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__018",
+      "side": "right",
+      "program_order": 65,
+      "program_order_in_side": 32,
+      "gold_order": 57,
+      "gold_order_in_side": 24,
+      "gold_char_pos": 3764,
+      "box_native_xyxy": [
+        2000,
+        1075,
+        2198,
+        1203
+      ],
+      "box_halfpage_xyxy": [
+        565,
+        1075,
+        763,
+        1203
+      ],
+      "pred_text": "前今、又有形同\n稅卡之機械出坊於\n後、致無歎以應、\n相事停案、最稻草\n來源驟減、各工廠\n受缺貨影響、對勒\n索陋規深表憤慨、\n同時草船戶亦連絡\n同業、一致反對云\n公共租界",
+      "han_count": 67,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__037",
+      "side": "right",
+      "program_order": 66,
+      "program_order_in_side": 33,
+      "gold_order": 64,
+      "gold_order_in_side": 31,
+      "gold_char_pos": 4220,
+      "box_native_xyxy": [
+        2070,
+        1217,
+        2180,
+        1341
+      ],
+      "box_halfpage_xyxy": [
+        635,
+        1217,
+        745,
+        1341
+      ],
+      "pred_text": "按：公共租界捕\n房之日籍巡捕待遇\n、原爲月薪一百廿\n元、但自下月起、\n當升級與第二等之",
+      "han_count": 35,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__011",
+      "side": "right",
+      "program_order": 67,
+      "program_order_in_side": 34,
+      "gold_order": 65,
+      "gold_order_in_side": 32,
+      "gold_char_pos": 4272,
+      "box_native_xyxy": [
+        2508,
+        1351,
+        2645,
+        1479
+      ],
+      "box_halfpage_xyxy": [
+        1073,
+        1351,
+        1210,
+        1479
+      ],
+      "pred_text": "西神、同櫳待過、\n卽每月可領薪水至\n一百七十元、又聞\n日捕此後之他級、\n亦與西捕全同、幷\n可升級爲第一等捕\n頭云、",
+      "han_count": 45,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__010",
+      "side": "right",
+      "program_order": 68,
+      "program_order_in_side": 35,
+      "gold_order": 66,
+      "gold_order_in_side": 33,
+      "gold_char_pos": 4359,
+      "box_native_xyxy": [
+        2087,
+        1349,
+        2497,
+        1478
+      ],
+      "box_halfpage_xyxy": [
+        652,
+        1349,
+        1062,
+        1478
+      ],
+      "pred_text": "江海關對外貿易\n第一季統計\n自中國政府、管\n理對外貿易、促進\n輸出消餘入超後、\n西南各關業務發達\n稅收激增、推上海\n之江海關、在特殊\n情形之下、稅收被\n截留、主權破壞壞\n、入超數字、有增\n無減、今年第一季\n貿易輸入一萬二千\n六百四十二萬零五\n百四十三元、輸出\n八千零六十五萬二\n千五百五十一元、\n入超四千五百七十\n六萬七千九百九十\n二元、",
+      "han_count": 137,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3795_1939-04-21_0001to0004__right__top__015",
+      "side": "right",
+      "program_order": 69,
+      "program_order_in_side": 36,
+      "gold_order": 53,
+      "gold_order_in_side": 20,
+      "gold_char_pos": 3553,
+      "box_native_xyxy": [
+        2022,
+        866,
+        2046,
+        1030
+      ],
+      "box_halfpage_xyxy": [
+        587,
+        866,
+        611,
+        1030
+      ],
+      "pred_text": "瞿順昌喪心病狂",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3795_1939-04-21_0001to0004__right__016",
+      "side": "right",
+      "program_order": 70,
+      "program_order_in_side": 37,
+      "gold_order": 54,
+      "gold_order_in_side": 21,
+      "gold_char_pos": 3560,
+      "box_native_xyxy": [
+        1994,
+        888,
+        2018,
+        1054
+      ],
+      "box_halfpage_xyxy": [
+        559,
+        888,
+        583,
+        1054
+      ],
+      "pred_text": "與日人朋比爲奸",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__000",
+      "side": "right",
+      "program_order": 71,
+      "program_order_in_side": 38,
+      "gold_order": 56,
+      "gold_order_in_side": 23,
+      "gold_char_pos": 3634,
+      "box_native_xyxy": [
+        1592,
+        938,
+        1992,
+        1066
+      ],
+      "box_halfpage_xyxy": [
+        157,
+        938,
+        557,
+        1066
+      ],
+      "pred_text": "業更見蓬勃、而工\n業上必需之農產品\n原料、多來自內地\n或游擊區域、致一\n股市倫馨斷居奇、\n稻草一項、亦工業\n上之不可少者、故\n運滯頗多、近忽有\n前邑廟柴業公會董\n事翟順昌（一名翟\n洽成前在南碼頭開\n設翟義興柴行）與\n日人朋比攝燬、由\n所謂小川洋行者，\n在南碼頭設立榮草\n薪炭部、假評價之\n名、勒索每草船斂\n費十元、船戶等以\n旣被「內河民船公\n會」征巨大船捐於",
+      "han_count": 144,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3795_1939-04-21_0001to0004__right__bot__016",
+      "side": "right",
+      "program_order": 72,
+      "program_order_in_side": 39,
+      "gold_order": 62,
+      "gold_order_in_side": 29,
+      "gold_char_pos": 4169,
+      "box_native_xyxy": [
+        1914,
+        1078,
+        1992,
+        1202
+      ],
+      "box_halfpage_xyxy": [
+        479,
+        1078,
+        557,
+        1202
+      ],
+      "pred_text": "日捕加薪\n與西捕同待遇二十\n日法文上海日報載\n、公共租界巡捕",
+      "han_count": 26,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__029",
+      "side": "right",
+      "program_order": 73,
+      "program_order_in_side": 40,
+      "gold_order": 63,
+      "gold_order_in_side": 30,
+      "gold_char_pos": 4205,
+      "box_native_xyxy": [
+        1849,
+        1077,
+        1918,
+        1202
+      ],
+      "box_halfpage_xyxy": [
+        414,
+        1077,
+        483,
+        1202
+      ],
+      "pred_text": "房之日薪選捕、\n將增加薪水百分之\n三十五、而與西帥",
+      "han_count": 21,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__035",
+      "side": "right",
+      "program_order": 74,
+      "program_order_in_side": 41,
+      "gold_order": 67,
+      "gold_order_in_side": 34,
+      "gold_char_pos": 4437,
+      "box_native_xyxy": [
+        2024,
+        1248,
+        2060,
+        1430
+      ],
+      "box_halfpage_xyxy": [
+        589,
+        1248,
+        625,
+        1430
+      ],
+      "pred_text": "淪陷區公產",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__015",
+      "side": "right",
+      "program_order": 75,
+      "program_order_in_side": 42,
+      "gold_order": 68,
+      "gold_order_in_side": 35,
+      "gold_char_pos": 4442,
+      "box_native_xyxy": [
+        1852,
+        1219,
+        2023,
+        1472
+      ],
+      "box_halfpage_xyxy": [
+        417,
+        1219,
+        588,
+        1472
+      ],
+      "pred_text": "傳「維新政府」有接收說\n廿日法文上海日報載、據日方\n消息、南京「維新政府」、擬「接\n收」一切前屬於國民政府之公產、\n聞此產業之標的、係爲揚子江及黃\n浦江沿岸一帶之棧房、又聞「維新\n政府」、現擬在各江岸、建築碼頭\n、以利「航運」云、",
+      "han_count": 88,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__033",
+      "side": "right",
+      "program_order": 76,
+      "program_order_in_side": 43,
+      "gold_order": 69,
+      "gold_order_in_side": 36,
+      "gold_char_pos": 4530,
+      "box_native_xyxy": [
+        1782,
+        1094,
+        1834,
+        1145
+      ],
+      "box_halfpage_xyxy": [
+        347,
+        1094,
+        399,
+        1145
+      ],
+      "pred_text": "滑稽小說",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_v3__jb_3795_1939-04-21_0001to0004__right__bot__013",
+      "side": "right",
+      "program_order": 77,
+      "program_order_in_side": 44,
+      "gold_order": 83,
+      "gold_order_in_side": 50,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1778,
+        1182,
+        1838,
+        1313
+      ],
+      "box_halfpage_xyxy": [
+        343,
+        1182,
+        403,
+        1313
+      ],
+      "pred_text": "重天",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__034",
+      "side": "right",
+      "program_order": 78,
+      "program_order_in_side": 45,
+      "gold_order": 84,
+      "gold_order_in_side": 51,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1790,
+        1366,
+        1834,
+        1463
+      ],
+      "box_halfpage_xyxy": [
+        355,
+        1366,
+        399,
+        1463
+      ],
+      "pred_text": "上半葉",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__032",
+      "side": "right",
+      "program_order": 79,
+      "program_order_in_side": 46,
+      "gold_order": 70,
+      "gold_order_in_side": 37,
+      "gold_char_pos": 4542,
+      "box_native_xyxy": [
+        1749,
+        1180,
+        1768,
+        1330
+      ],
+      "box_halfpage_xyxy": [
+        314,
+        1180,
+        333,
+        1330
+      ],
+      "pred_text": "陰兵們到了一重天",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__004",
+      "side": "right",
+      "program_order": 80,
+      "program_order_in_side": 47,
+      "gold_order": 71,
+      "gold_order_in_side": 38,
+      "gold_char_pos": 4600,
+      "box_native_xyxy": [
+        1585,
+        1076,
+        1750,
+        1478
+      ],
+      "box_halfpage_xyxy": [
+        150,
+        1076,
+        315,
+        1478
+      ],
+      "pred_text": "旁邊一個年紀大一點的，陪笑說：陰兵們到了一重天把什麼\n都已經弄得很亂了。他們的食糧，是他們從地獄裏帶來的。\n一來，吃不慣天上的東西，二來，怕天上的食物，不要被人\n放些毒藥在內，所以無論什麼吃的東西，完全從鬼國中搬來\n，連馬的馬料，也不敢吃天上之物，全是帶來的；但是食物\n帶到了天上，燃料就無處找法，囤買，也沒有地方可買，於\n是他們就把人家的桌子椅子等東西，一齊聚來燒了；但是家\n中什物，有損得很，他們人又多，因此已點不夠，所以看見\n這裏有許多老樹，就叫我們來栽掉，借他們去砍餵了。",
+      "han_count": 204,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__041",
+      "side": "right",
+      "program_order": 81,
+      "program_order_in_side": 48,
+      "gold_order": 77,
+      "gold_order_in_side": 44,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2356,
+        1515,
+        2617,
+        1558
+      ],
+      "box_halfpage_xyxy": [
+        921,
+        1515,
+        1182,
+        1558
+      ],
+      "pred_text": "品需必之期暑",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__016",
+      "side": "right",
+      "program_order": 82,
+      "program_order_in_side": 49,
+      "gold_order": 76,
+      "gold_order_in_side": 43,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2346,
+        1588,
+        2625,
+        1881
+      ],
+      "box_halfpage_xyxy": [
+        911,
+        1588,
+        1190,
+        1881
+      ],
+      "pred_text": "順風牌\n汽鮮桔水\n特大四點\n滴鮮美可蒸\n科學製口溜\n衛生造口\n品出公司公水汽華美",
+      "han_count": 34,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__031",
+      "side": "right",
+      "program_order": 83,
+      "program_order_in_side": 50,
+      "gold_order": 73,
+      "gold_order_in_side": 40,
+      "gold_char_pos": 4909,
+      "box_native_xyxy": [
+        1443,
+        248,
+        1561,
+        811
+      ],
+      "box_halfpage_xyxy": [
+        8,
+        248,
+        126,
+        811
+      ],
+      "pred_text": "四馬路里四畫\n杏花酒楼\n電話\n西五三九",
+      "han_count": 16,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__042",
+      "side": "right",
+      "program_order": 84,
+      "program_order_in_side": 51,
+      "gold_order": 74,
+      "gold_order_in_side": 41,
+      "gold_char_pos": 4962,
+      "box_native_xyxy": [
+        1443,
+        1005,
+        1501,
+        1168
+      ],
+      "box_halfpage_xyxy": [
+        8,
+        1005,
+        66,
+        1168
+      ],
+      "pred_text": "高尙\n娛樂\n好萊塢劇團\n妙演員出色\n長實功人",
+      "han_count": 18,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3795_1939-04-21_0001to0004__right__039",
+      "side": "right",
+      "program_order": 85,
+      "program_order_in_side": 52,
+      "gold_order": 75,
+      "gold_order_in_side": 42,
+      "gold_char_pos": 4999,
+      "box_native_xyxy": [
+        1443,
+        1274,
+        1558,
+        1880
+      ],
+      "box_halfpage_xyxy": [
+        8,
+        1274,
+        123,
+        1880
+      ],
+      "pred_text": "陽痿可以限日治愈早洩如能保久耐",
+      "han_count": 15,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    }
+  ]
+}

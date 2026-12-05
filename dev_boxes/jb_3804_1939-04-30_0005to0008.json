@@ -1,0 +1,3256 @@
+{
+  "schema_version": "1.0",
+  "spread_id": "jb_3804_1939-04-30_0005to0008",
+  "split": "dev",
+  "era": "1939",
+  "issue_seq": "3804",
+  "issue_date": "1939-04-30",
+  "page_numbers": [
+    5,
+    8
+  ],
+  "page_reading_order": [
+    "left",
+    "right"
+  ],
+  "image": {
+    "native_wh": [
+      3000,
+      2126
+    ],
+    "gutter_x": 1549,
+    "halfpages": {
+      "left": {
+        "wh": [
+          1561,
+          2126
+        ],
+        "x_offset": 0
+      },
+      "right": {
+        "wh": [
+          1463,
+          2126
+        ],
+        "x_offset": 1537
+      }
+    },
+    "files": {
+      "spread": "jb_3804_1939-04-30_0005to0008__spread.jpg",
+      "left": "jb_3804_1939-04-30_0005to0008__left.png",
+      "right": "jb_3804_1939-04-30_0005to0008__right.png"
+    }
+  },
+  "metrics": {
+    "page_nls": 60.32,
+    "oracle_order_upper_bound_nls": 65.25,
+    "order_gap_pp": 4.93,
+    "char_bag_recall": 89.15,
+    "char_bag_precision": 93.88,
+    "char_bag_f1": 91.45
+  },
+  "notes": [],
+  "n_boxes": 128,
+  "boxes": [
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__left__001",
+      "side": "left",
+      "program_order": 1,
+      "program_order_in_side": 1,
+      "gold_order": 67,
+      "gold_order_in_side": 67,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        927,
+        274,
+        1234,
+        303
+      ],
+      "box_halfpage_xyxy": [
+        927,
+        274,
+        1234,
+        303
+      ],
+      "pred_text": "日十三月四年八十二國民輩中",
+      "han_count": 13,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayoutv3-21-dc8327f8abe428",
+      "side": "left",
+      "program_order": 2,
+      "program_order_in_side": 2,
+      "gold_order": 72,
+      "gold_order_in_side": 72,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        679,
+        266,
+        801,
+        327
+      ],
+      "box_halfpage_xyxy": [
+        679,
+        266,
+        801,
+        327
+      ],
+      "pred_text": "報晶",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__left__top__039",
+      "side": "left",
+      "program_order": 3,
+      "program_order_in_side": 3,
+      "gold_order": 74,
+      "gold_order_in_side": 74,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        474,
+        279,
+        550,
+        306
+      ],
+      "box_halfpage_xyxy": [
+        474,
+        279,
+        550,
+        306
+      ],
+      "pred_text": "日期星",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__left__top__027",
+      "side": "left",
+      "program_order": 4,
+      "program_order_in_side": 4,
+      "gold_order": 78,
+      "gold_order_in_side": 78,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        290,
+        282,
+        363,
+        309
+      ],
+      "box_halfpage_xyxy": [
+        290,
+        282,
+        363,
+        309
+      ],
+      "pred_text": "版五第",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__049",
+      "side": "left",
+      "program_order": 5,
+      "program_order_in_side": 5,
+      "gold_order": 53,
+      "gold_order_in_side": 53,
+      "gold_char_pos": 3774,
+      "box_native_xyxy": [
+        1500,
+        379,
+        1549,
+        658
+      ],
+      "box_halfpage_xyxy": [
+        1500,
+        379,
+        1549,
+        658
+      ],
+      "pred_text": "毛興昌男女西服公司",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__003",
+      "side": "left",
+      "program_order": 6,
+      "program_order_in_side": 6,
+      "gold_order": 54,
+      "gold_order_in_side": 54,
+      "gold_char_pos": 3783,
+      "box_native_xyxy": [
+        1328,
+        356,
+        1496,
+        681
+      ],
+      "box_halfpage_xyxy": [
+        1328,
+        356,
+        1496,
+        681
+      ],
+      "pred_text": "本公司前開設江灣復旦大學附近\n自八一三戰事爆發後現遷移法租\n界霞飛路海格路王家宅一號照常\n營業茲爲顧客便利起見內專設修\n理部凡各界惠顧者請打電話通知\n『二三三七六號』無任歡迎",
+      "han_count": 80,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__left__003",
+      "side": "left",
+      "program_order": 7,
+      "program_order_in_side": 7,
+      "gold_order": 55,
+      "gold_order_in_side": 55,
+      "gold_char_pos": 3863,
+      "box_native_xyxy": [
+        1305,
+        569,
+        1329,
+        660
+      ],
+      "box_halfpage_xyxy": [
+        1305,
+        569,
+        1329,
+        660
+      ],
+      "pred_text": "毛興昌啓",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__left__top__021",
+      "side": "left",
+      "program_order": 8,
+      "program_order_in_side": 8,
+      "gold_order": 63,
+      "gold_order_in_side": 63,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1358,
+        871,
+        1492,
+        907
+      ],
+      "box_halfpage_xyxy": [
+        1358,
+        871,
+        1492,
+        907
+      ],
+      "pred_text": "水藥眼",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-21-039da7f60c206e",
+      "side": "left",
+      "program_order": 9,
+      "program_order_in_side": 9,
+      "gold_order": 61,
+      "gold_order_in_side": 61,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1316,
+        911,
+        1539,
+        1164
+      ],
+      "box_halfpage_xyxy": [
+        1316,
+        911,
+        1539,
+        1164
+      ],
+      "pred_text": "統治自疾\n一滴見功",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__050",
+      "side": "left",
+      "program_order": 10,
+      "program_order_in_side": 10,
+      "gold_order": 56,
+      "gold_order_in_side": 56,
+      "gold_char_pos": 3885,
+      "box_native_xyxy": [
+        1496,
+        1185,
+        1546,
+        1746
+      ],
+      "box_halfpage_xyxy": [
+        1496,
+        1185,
+        1546,
+        1746
+      ],
+      "pred_text": "一滴清眼藥水主治之眼病。",
+      "han_count": 11,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__045",
+      "side": "left",
+      "program_order": 11,
+      "program_order_in_side": 11,
+      "gold_order": 57,
+      "gold_order_in_side": 57,
+      "gold_char_pos": 3892,
+      "box_native_xyxy": [
+        1350,
+        1179,
+        1490,
+        1343
+      ],
+      "box_halfpage_xyxy": [
+        1350,
+        1179,
+        1490,
+        1343
+      ],
+      "pred_text": "砂眼赤眼\n羞明畏光\n顆粒密生\n雲翳外障",
+      "han_count": 16,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__046",
+      "side": "left",
+      "program_order": 12,
+      "program_order_in_side": 12,
+      "gold_order": 58,
+      "gold_order_in_side": 58,
+      "gold_char_pos": 3908,
+      "box_native_xyxy": [
+        1351,
+        1368,
+        1490,
+        1522
+      ],
+      "box_halfpage_xyxy": [
+        1351,
+        1368,
+        1490,
+        1522
+      ],
+      "pred_text": "瘙癢多脂\n迎風流淚\n視力模糊\n眼皮發紅",
+      "han_count": 16,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__038",
+      "side": "left",
+      "program_order": 13,
+      "program_order_in_side": 13,
+      "gold_order": 59,
+      "gold_order_in_side": 59,
+      "gold_char_pos": 3928,
+      "box_native_xyxy": [
+        1356,
+        1570,
+        1490,
+        1706
+      ],
+      "box_halfpage_xyxy": [
+        1356,
+        1570,
+        1490,
+        1706
+      ],
+      "pred_text": "消毒完全\n功効確實\n攜帶便利\n價值低廉\n(每瓶貳角四)",
+      "han_count": 21,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__039",
+      "side": "left",
+      "program_order": 14,
+      "program_order_in_side": 14,
+      "gold_order": 60,
+      "gold_order_in_side": 60,
+      "gold_char_pos": 3951,
+      "box_native_xyxy": [
+        1309,
+        1307,
+        1350,
+        1658
+      ],
+      "box_halfpage_xyxy": [
+        1309,
+        1307,
+        1350,
+        1658
+      ],
+      "pred_text": "三洋溼禍\n江西路口\n新華藥行發行",
+      "han_count": 14,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__left__bot__020",
+      "side": "left",
+      "program_order": 15,
+      "program_order_in_side": 15,
+      "gold_order": 62,
+      "gold_order_in_side": 62,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1344,
+        1864,
+        1509,
+        1906
+      ],
+      "box_halfpage_xyxy": [
+        1344,
+        1864,
+        1509,
+        1906
+      ],
+      "pred_text": "聖監行榮大華新\n號十路西江岸上",
+      "han_count": 14,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__left__top__004",
+      "side": "left",
+      "program_order": 16,
+      "program_order_in_side": 16,
+      "gold_order": 69,
+      "gold_order_in_side": 69,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1071,
+        702,
+        1202,
+        727
+      ],
+      "box_halfpage_xyxy": [
+        1071,
+        702,
+        1202,
+        727
+      ],
+      "pred_text": "編主野黔",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__left__top__044",
+      "side": "left",
+      "program_order": 17,
+      "program_order_in_side": 17,
+      "gold_order": 68,
+      "gold_order_in_side": 68,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1208,
+        768,
+        1226,
+        806
+      ],
+      "box_halfpage_xyxy": [
+        1208,
+        768,
+        1226,
+        806
+      ],
+      "pred_text": "老虎",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__053",
+      "side": "left",
+      "program_order": 18,
+      "program_order_in_side": 18,
+      "gold_order": 1,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 46,
+      "box_native_xyxy": [
+        1091,
+        734,
+        1209,
+        857
+      ],
+      "box_halfpage_xyxy": [
+        1091,
+        734,
+        1209,
+        857
+      ],
+      "pred_text": "柏林動物園裏逃\n出一只老虎，，在\n近郊傷害人者田稻\n。公家懸賞徵人捉\n拿老虎，一死活都\n行”。",
+      "han_count": 36,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__042",
+      "side": "left",
+      "program_order": 19,
+      "program_order_in_side": 19,
+      "gold_order": 64,
+      "gold_order_in_side": 64,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1234,
+        759,
+        1266,
+        970
+      ],
+      "box_halfpage_xyxy": [
+        1234,
+        759,
+        1266,
+        970
+      ],
+      "pred_text": "新軒渠錄 不凡",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__019",
+      "side": "left",
+      "program_order": 20,
+      "program_order_in_side": 20,
+      "gold_order": 2,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 74,
+      "box_native_xyxy": [
+        1008,
+        734,
+        1086,
+        857
+      ],
+      "box_halfpage_xyxy": [
+        1008,
+        734,
+        1086,
+        857
+      ],
+      "pred_text": "兩個猶太人讀了\n張賞恪，其中一\n個人臉色忽然轉白\n，輕聲對另兩人說",
+      "han_count": 28,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__025",
+      "side": "left",
+      "program_order": 21,
+      "program_order_in_side": 21,
+      "gold_order": 70,
+      "gold_order_in_side": 70,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        966,
+        391,
+        997,
+        525
+      ],
+      "box_halfpage_xyxy": [
+        966,
+        391,
+        997,
+        525
+      ],
+      "pred_text": "巡按御使",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__034",
+      "side": "left",
+      "program_order": 22,
+      "program_order_in_side": 22,
+      "gold_order": 71,
+      "gold_order_in_side": 71,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        970,
+        721,
+        993,
+        786
+      ],
+      "box_halfpage_xyxy": [
+        970,
+        721,
+        993,
+        786
+      ],
+      "pred_text": "(潢虎)",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__005",
+      "side": "left",
+      "program_order": 23,
+      "program_order_in_side": 23,
+      "gold_order": 6,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 216,
+      "box_native_xyxy": [
+        873,
+        336,
+        962,
+        859
+      ],
+      "box_halfpage_xyxy": [
+        873,
+        336,
+        962,
+        859
+      ],
+      "pred_text": "明朝巡按御史以七品官而掌一省監察之權，列銜僅在鴻撫之下。舉政考試之權\n，時也被巡按侵犯，蓋巡按可保送士子入也。彈詞上面往往有落難公子中狀\n元，外放七省巡按之後，七省之稱卑妄，甫以翰苑外放者却不乏其人。這一輩人\n往往以風骨凌厲，催抑身強爲事，於是爲世所覽稱，望之若神人，而矯枉過當者\n，或至不問是非曲直，專以旁鑒闢紳士爲事",
+      "han_count": 141,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__007",
+      "side": "left",
+      "program_order": 24,
+      "program_order_in_side": 24,
+      "gold_order": 7,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 359,
+      "box_native_xyxy": [
+        785,
+        339,
+        872,
+        859
+      ],
+      "box_halfpage_xyxy": [
+        785,
+        339,
+        872,
+        859
+      ],
+      "pred_text": "明朝有一位尚書，吿老歸鄉，索求不見客，所以新巡按上任拜客，已被一擋了\n鵝。可巧俱位巡按大人有點神經病，卻夜又喝醉了酒。就發兵把他第宅團團圍住\n，宅里人有勸這位尚書自殺的，牽轡有主意，沒有實行，直到天明，巡按酒醒，\n才解開而去。\n像這種事只是巡按大人表其不畏強禦之勇，所謂强者也只爲他做過尚書而已，",
+      "han_count": 128,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__008",
+      "side": "left",
+      "program_order": 25,
+      "program_order_in_side": 25,
+      "gold_order": 8,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 485,
+      "box_native_xyxy": [
+        678,
+        338,
+        783,
+        860
+      ],
+      "box_halfpage_xyxy": [
+        678,
+        338,
+        783,
+        860
+      ],
+      "pred_text": "如今觀之，未免可笑。還有藍布驗權，幾釀大禍的。\n嘉靖年間有一位巡按御史上，城門口歡迎他，發了一銃，把他嚇了一跳。他\n就下令打知縣，打銃手，又把一典史關在牢里。知府不服，跟他辯論，他就耍\n抓知府。知府不讓他抓，他就劾知府造反，發兵圍城。知府逃掉，百姓卻冤枉死\n掉不少。後來畢竟抓住了知府和他的二子。一個兒子被他活活打死，後來由巡撫\n上奏，其事始明。",
+      "han_count": 145,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__004",
+      "side": "left",
+      "program_order": 26,
+      "program_order_in_side": 26,
+      "gold_order": 9,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 659,
+      "box_native_xyxy": [
+        586,
+        337,
+        677,
+        859
+      ],
+      "box_halfpage_xyxy": [
+        586,
+        337,
+        677,
+        859
+      ],
+      "pred_text": "這一件事死的好多人，四目是職官課反/而其原却僅僅爲了一銖器。\n明朝人歡喜以危言悚動人主，其奏疏往往擬不於倫，卽如上述之事，卑輕的便\n安上了一謀反一兩字，亦止爲悚動而已，吳興董簿陽以尙書致仕，蜚是貪官，所\n以生活頗闊綽，某巡按參他的奏疏，中有警句：「東南半壁知有董簿陽而不知有\n陛下」，又道：「勢比逆賊，熈同健卓」，其實\n又何至於此呢。",
+      "han_count": 140,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__036",
+      "side": "left",
+      "program_order": 27,
+      "program_order_in_side": 27,
+      "gold_order": 10,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 714,
+      "box_native_xyxy": [
+        534,
+        367,
+        578,
+        547
+      ],
+      "box_halfpage_xyxy": [
+        534,
+        367,
+        578,
+        547
+      ],
+      "pred_text": "亞洲內幕",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__052",
+      "side": "left",
+      "program_order": 28,
+      "program_order_in_side": 28,
+      "gold_order": 13,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 759,
+      "box_native_xyxy": [
+        218,
+        339,
+        490,
+        466
+      ],
+      "box_halfpage_xyxy": [
+        218,
+        339,
+        490,
+        466
+      ],
+      "pred_text": "新加坡的最大球\n點是它的地位，它\n距離馬尼剌只有一\n千五百七十四英里\n，距離香港只有一\n千六百七十四英里\n，但距離橫濱却有\n三千三百四十五英\n里，雖然日本正在\n台灣建築重要的空\n軍根據地，可是日\n本寇隊想全力進攻\n人家，那至少要加\n足行三千英里的燃",
+      "han_count": 105,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__064",
+      "side": "left",
+      "program_order": 29,
+      "program_order_in_side": 29,
+      "gold_order": 12,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 726,
+      "box_native_xyxy": [
+        495,
+        384,
+        527,
+        591
+      ],
+      "box_halfpage_xyxy": [
+        495,
+        384,
+        527,
+        591
+      ],
+      "pred_text": "新加坡的威力",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__044",
+      "side": "left",
+      "program_order": 30,
+      "program_order_in_side": 30,
+      "gold_order": 14,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 847,
+      "box_native_xyxy": [
+        435,
+        475,
+        489,
+        598
+      ],
+      "box_halfpage_xyxy": [
+        435,
+        475,
+        489,
+        598
+      ],
+      "pred_text": "料，這謀的長路，\n已經超過了現代出\n征艦隊的限度。",
+      "han_count": 20,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__015",
+      "side": "left",
+      "program_order": 31,
+      "program_order_in_side": 31,
+      "gold_order": 15,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 885,
+      "box_native_xyxy": [
+        283,
+        475,
+        433,
+        597
+      ],
+      "box_halfpage_xyxy": [
+        283,
+        475,
+        433,
+        597
+      ],
+      "pred_text": "事實上，每軍戰\n爭的要點是在攻擊\n商業。太平洋戰爭\n只要截住日本的商\n船，加以封鎖，就\n可把日本餓死。要\n實現這一着，新加\n坡最爲理想。",
+      "han_count": 54,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__055",
+      "side": "left",
+      "program_order": 32,
+      "program_order_in_side": 32,
+      "gold_order": 16,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 915,
+      "box_native_xyxy": [
+        238,
+        475,
+        282,
+        599
+      ],
+      "box_halfpage_xyxy": [
+        238,
+        475,
+        282,
+        599
+      ],
+      "pred_text": "外加，新加坡的\n附近。絕對安全，\n馬德里一帶口足是",
+      "han_count": 20,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__035",
+      "side": "left",
+      "program_order": 33,
+      "program_order_in_side": 33,
+      "gold_order": 11,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 718,
+      "box_native_xyxy": [
+        535,
+        612,
+        576,
+        704
+      ],
+      "box_halfpage_xyxy": [
+        535,
+        612,
+        576,
+        704
+      ],
+      "pred_text": "約翰耿脫著\n亦朋譯",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__left__top__013",
+      "side": "left",
+      "program_order": 34,
+      "program_order_in_side": 34,
+      "gold_order": 75,
+      "gold_order_in_side": 75,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        499,
+        628,
+        523,
+        672
+      ],
+      "box_halfpage_xyxy": [
+        499,
+        628,
+        523,
+        672
+      ],
+      "pred_text": "(六)",
+      "han_count": 1,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__left__016",
+      "side": "left",
+      "program_order": 35,
+      "program_order_in_side": 35,
+      "gold_order": 17,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 959,
+      "box_native_xyxy": [
+        470,
+        740,
+        584,
+        861
+      ],
+      "box_halfpage_xyxy": [
+        470,
+        740,
+        584,
+        861
+      ],
+      "pred_text": "。如果把英國的軍\n事根據韓華在埃\n及，伊剌克或印度\n，那幾年的政治形\n勢實在是很嚴重的\n。而且胃裏有最完",
+      "han_count": 43,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__059",
+      "side": "left",
+      "program_order": 36,
+      "program_order_in_side": 36,
+      "gold_order": 22,
+      "gold_order_in_side": 22,
+      "gold_char_pos": 1189,
+      "box_native_xyxy": [
+        421,
+        628,
+        463,
+        817
+      ],
+      "box_halfpage_xyxy": [
+        421,
+        628,
+        463,
+        817
+      ],
+      "pred_text": "動物的叛變（八）\n還要考究美觀和文雅………",
+      "han_count": 15,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__023",
+      "side": "left",
+      "program_order": 37,
+      "program_order_in_side": 37,
+      "gold_order": 3,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 98,
+      "box_native_xyxy": [
+        1171,
+        866,
+        1227,
+        989
+      ],
+      "box_halfpage_xyxy": [
+        1171,
+        866,
+        1227,
+        989
+      ],
+      "pred_text": "：「我想，我們應\n該在被殺以前，馬\n上逃走一。",
+      "han_count": 16,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__017",
+      "side": "left",
+      "program_order": 38,
+      "program_order_in_side": 38,
+      "gold_order": 4,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 121,
+      "box_native_xyxy": [
+        1091,
+        867,
+        1168,
+        990
+      ],
+      "box_halfpage_xyxy": [
+        1091,
+        867,
+        1168,
+        990
+      ],
+      "pred_text": "另二人莫听其妙\n的問道：「但是爲\n什麼呢？我們並不\n是老虎呀」！",
+      "han_count": 24,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__030",
+      "side": "left",
+      "program_order": 39,
+      "program_order_in_side": 39,
+      "gold_order": 5,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 139,
+      "box_native_xyxy": [
+        1007,
+        867,
+        1087,
+        990
+      ],
+      "box_halfpage_xyxy": [
+        1007,
+        867,
+        1087,
+        990
+      ],
+      "pred_text": "第一個猶太人訥\n訥地說道：「我知\n道。但是你們能够\n證明這一點嗎」？",
+      "han_count": 26,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__037",
+      "side": "left",
+      "program_order": 40,
+      "program_order_in_side": 40,
+      "gold_order": 18,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 993,
+      "box_native_xyxy": [
+        940,
+        867,
+        1003,
+        990
+      ],
+      "box_halfpage_xyxy": [
+        940,
+        867,
+        1003,
+        990
+      ],
+      "pred_text": "備的飛行設備不按\n直布羅陀一樣沒有\n良好的飛機場的。",
+      "han_count": 23,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__024",
+      "side": "left",
+      "program_order": 41,
+      "program_order_in_side": 41,
+      "gold_order": 19,
+      "gold_order_in_side": 19,
+      "gold_char_pos": 1047,
+      "box_native_xyxy": [
+        692,
+        870,
+        935,
+        992
+      ],
+      "box_halfpage_xyxy": [
+        692,
+        870,
+        935,
+        992
+      ],
+      "pred_text": "集中在新加坡有不\n少妙用。它供英國\n艦隊備藏汽油與浮\n動船槳。它作了\n香港有力的後盾，\n並保衛了澳大利亞\n，科倫波及加爾各\n答。它作了英殖民\n民地中心的一個裝\n甲羊防禦槍，成爲\n從印度及西方到東\n方來的要圖。",
+      "han_count": 86,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__021",
+      "side": "left",
+      "program_order": 42,
+      "program_order_in_side": 42,
+      "gold_order": 20,
+      "gold_order_in_side": 20,
+      "gold_char_pos": 1101,
+      "box_native_xyxy": [
+        618,
+        871,
+        695,
+        992
+      ],
+      "box_halfpage_xyxy": [
+        618,
+        871,
+        695,
+        992
+      ],
+      "pred_text": "總之，它對於日\n本是一個警告。根\n據地堅決地告訴日\n本，英國在世界的",
+      "han_count": 28,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__014",
+      "side": "left",
+      "program_order": 43,
+      "program_order_in_side": 43,
+      "gold_order": 21,
+      "gold_order_in_side": 21,
+      "gold_char_pos": 1154,
+      "box_native_xyxy": [
+        1212,
+        999,
+        1270,
+        1392
+      ],
+      "box_halfpage_xyxy": [
+        1212,
+        999,
+        1270,
+        1392
+      ],
+      "pred_text": "這一節份仍舊在要\n積極經商的。說到\n這裏，使人想到勞\n伯支示師說倫的「\n世界歷史總有一天\n要在新加坡决定」\n的價句括。英國大\n概正在期待這一天\n的光臨了。",
+      "han_count": 63,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__left__022",
+      "side": "left",
+      "program_order": 44,
+      "program_order_in_side": 44,
+      "gold_order": 23,
+      "gold_order_in_side": 23,
+      "gold_char_pos": 1204,
+      "box_native_xyxy": [
+        1162,
+        1026,
+        1203,
+        1199
+      ],
+      "box_halfpage_xyxy": [
+        1162,
+        1026,
+        1203,
+        1199
+      ],
+      "pred_text": "愛國志士",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__left__bot__007",
+      "side": "left",
+      "program_order": 45,
+      "program_order_in_side": 45,
+      "gold_order": 25,
+      "gold_order_in_side": 25,
+      "gold_char_pos": 1217,
+      "box_native_xyxy": [
+        1137,
+        1038,
+        1157,
+        1177
+      ],
+      "box_halfpage_xyxy": [
+        1137,
+        1038,
+        1157,
+        1177
+      ],
+      "pred_text": "六 你是我的孫子",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__016",
+      "side": "left",
+      "program_order": 46,
+      "program_order_in_side": 46,
+      "gold_order": 26,
+      "gold_order_in_side": 26,
+      "gold_char_pos": 1248,
+      "box_native_xyxy": [
+        971,
+        1000,
+        1128,
+        1125
+      ],
+      "box_halfpage_xyxy": [
+        971,
+        1000,
+        1128,
+        1125
+      ],
+      "pred_text": "他本想望不要\n，可是他一看見那\n個輩子，就不禁覺\n得肚子飢餓起來。\n他是常常覺得肚子\n餓的！此他接了\n過來，皺起眉頭，\n將它放在嘴裏。",
+      "han_count": 53,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__left__027",
+      "side": "left",
+      "program_order": 47,
+      "program_order_in_side": 47,
+      "gold_order": 27,
+      "gold_order_in_side": 27,
+      "gold_char_pos": 1330,
+      "box_native_xyxy": [
+        632,
+        1006,
+        968,
+        1125
+      ],
+      "box_halfpage_xyxy": [
+        632,
+        1006,
+        968,
+        1125
+      ],
+      "pred_text": "「這就是啦，」\n她說道，笑了起來\n。「我這些蜜囊除\n了你從來不給，人\n吃。」她在他衣袖\n下面撫摸着他的胃\n膀。「這是補血的\n——除了你我兩個\n以外別人都吃不到\n。雖然——」她將\n她的手抬高一點\n使侍候在大廳裏的\n牡丹也聽得見，」\n我知道那個可憐丫\n頭在我睡着的時候\n常常偷來吃的。」\n「我，太太丫——",
+      "han_count": 109,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__018",
+      "side": "left",
+      "program_order": 48,
+      "program_order_in_side": 48,
+      "gold_order": 28,
+      "gold_order_in_side": 28,
+      "gold_char_pos": 1395,
+      "box_native_xyxy": [
+        1073,
+        1133,
+        1129,
+        1255
+      ],
+      "box_halfpage_xyxy": [
+        1073,
+        1133,
+        1129,
+        1255
+      ],
+      "pred_text": "門外傳進來。」我\n從來沒有偷吃過，\n太太——",
+      "han_count": 15,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__010",
+      "side": "left",
+      "program_order": 49,
+      "program_order_in_side": 49,
+      "gold_order": 29,
+      "gold_order_in_side": 29,
+      "gold_char_pos": 1452,
+      "box_native_xyxy": [
+        876,
+        1135,
+        1071,
+        1257
+      ],
+      "box_halfpage_xyxy": [
+        876,
+        1135,
+        1071,
+        1257
+      ],
+      "pred_text": "『她偷了，』老\n太太對他說道。一\n謂丫頭凡是能偷的\n東西她都要偷。我\n們簽了她十一年，\n可是她却没有一點\n良心，買來的時候\n她只有七歲大，那\n時候她已經是一個\n賊了。",
+      "han_count": 65,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__011",
+      "side": "left",
+      "program_order": 50,
+      "program_order_in_side": 50,
+      "gold_order": 30,
+      "gold_order_in_side": 30,
+      "gold_char_pos": 1493,
+      "box_native_xyxy": [
+        737,
+        1136,
+        871,
+        1258
+      ],
+      "box_halfpage_xyxy": [
+        737,
+        1136,
+        871,
+        1258
+      ],
+      "pred_text": "他並不去答她。\n他不知替牡丹辯護\n，使他的祖母說他\n不懷好意。他是曾\n經被她責備過的。\n這時候他把手縮了\n回來。",
+      "han_count": 45,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__028",
+      "side": "left",
+      "program_order": 51,
+      "program_order_in_side": 51,
+      "gold_order": 31,
+      "gold_order_in_side": 31,
+      "gold_char_pos": 1518,
+      "box_native_xyxy": [
+        658,
+        1137,
+        736,
+        1259
+      ],
+      "box_halfpage_xyxy": [
+        658,
+        1137,
+        736,
+        1259
+      ],
+      "pred_text": "「奶奶，我今天\n晚上有一篇英文作\n文要寫好它呢，」\n他說道。",
+      "han_count": 22,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__061",
+      "side": "left",
+      "program_order": 52,
+      "program_order_in_side": 52,
+      "gold_order": 32,
+      "gold_order_in_side": 32,
+      "gold_char_pos": 1540,
+      "box_native_xyxy": [
+        621,
+        1137,
+        658,
+        1261
+      ],
+      "box_halfpage_xyxy": [
+        621,
+        1137,
+        658,
+        1261
+      ],
+      "pred_text": "「啊不錯，」她\n很快的說道，「可",
+      "han_count": 10,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__062",
+      "side": "left",
+      "program_order": 53,
+      "program_order_in_side": 53,
+      "gold_order": 24,
+      "gold_order_in_side": 24,
+      "gold_char_pos": 1208,
+      "box_native_xyxy": [
+        1184,
+        1257,
+        1208,
+        1367
+      ],
+      "box_halfpage_xyxy": [
+        1184,
+        1257,
+        1208,
+        1367
+      ],
+      "pred_text": "賽珍珠女士作",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__left__bot__014",
+      "side": "left",
+      "program_order": 54,
+      "program_order_in_side": 54,
+      "gold_order": 33,
+      "gold_order_in_side": 33,
+      "gold_char_pos": 1551,
+      "box_native_xyxy": [
+        1119,
+        1266,
+        1154,
+        1389
+      ],
+      "box_halfpage_xyxy": [
+        1119,
+        1266,
+        1154,
+        1389
+      ],
+      "pred_text": "是你不能磨得太夜\n荣。——",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__063",
+      "side": "left",
+      "program_order": 55,
+      "program_order_in_side": 55,
+      "gold_order": 34,
+      "gold_order_in_side": 34,
+      "gold_char_pos": 1559,
+      "box_native_xyxy": [
+        1062,
+        1266,
+        1118,
+        1396
+      ],
+      "box_halfpage_xyxy": [
+        1062,
+        1266,
+        1118,
+        1396
+      ],
+      "pred_text": "「早些安置吧，\n奶奶。」他鞠躬說\n道。",
+      "han_count": 12,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__033",
+      "side": "left",
+      "program_order": 56,
+      "program_order_in_side": 56,
+      "gold_order": 35,
+      "gold_order_in_side": 35,
+      "gold_char_pos": 1581,
+      "box_native_xyxy": [
+        967,
+        1266,
+        1067,
+        1389
+      ],
+      "box_halfpage_xyxy": [
+        967,
+        1266,
+        1067,
+        1389
+      ],
+      "pred_text": "「不，慢說早些\n安置，」她指弄地\n說道。「你睡覺以\n前再到我窗裏來一\n趟。」",
+      "han_count": 26,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__027",
+      "side": "left",
+      "program_order": 57,
+      "program_order_in_side": 57,
+      "gold_order": 36,
+      "gold_order_in_side": 36,
+      "gold_char_pos": 1599,
+      "box_native_xyxy": [
+        914,
+        1268,
+        973,
+        1390
+      ],
+      "box_halfpage_xyxy": [
+        914,
+        1268,
+        973,
+        1390
+      ],
+      "pred_text": "「那時候你早已\n睡熟了。」他扭魯\n地說道。",
+      "han_count": 15,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__054",
+      "side": "left",
+      "program_order": 58,
+      "program_order_in_side": 58,
+      "gold_order": 37,
+      "gold_order_in_side": 37,
+      "gold_char_pos": 1618,
+      "box_native_xyxy": [
+        826,
+        1269,
+        913,
+        1390
+      ],
+      "box_halfpage_xyxy": [
+        826,
+        1269,
+        913,
+        1390
+      ],
+      "pred_text": "『不，』她熱切\n地說道，不，告訴\n我你什麼時候來，\n我就陪着等你。」",
+      "han_count": 23,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__057",
+      "side": "left",
+      "program_order": 59,
+      "program_order_in_side": 59,
+      "gold_order": 38,
+      "gold_order_in_side": 38,
+      "gold_char_pos": 1650,
+      "box_native_xyxy": [
+        746,
+        1270,
+        818,
+        1390
+      ],
+      "box_halfpage_xyxy": [
+        746,
+        1270,
+        818,
+        1390
+      ],
+      "pred_text": "道。「我怎知道\n什麽時候才能把我\n的功課做完呢？」\n他道了一口氣，",
+      "han_count": 25,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__left__bot__031",
+      "side": "left",
+      "program_order": 60,
+      "program_order_in_side": 60,
+      "gold_order": 39,
+      "gold_order_in_side": 39,
+      "gold_char_pos": 1675,
+      "box_native_xyxy": [
+        620,
+        1270,
+        741,
+        1392
+      ],
+      "box_halfpage_xyxy": [
+        620,
+        1270,
+        741,
+        1392
+      ],
+      "pred_text": "於是她的眼光落在\n雅片煙槍上面，她\n的精神搖曳起來。\n「唔，這話倒也\n是真的，」她嘆哩\n咕嚕說道。她等了",
+      "han_count": 40,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__031",
+      "side": "left",
+      "program_order": 61,
+      "program_order_in_side": 61,
+      "gold_order": 40,
+      "gold_order_in_side": 40,
+      "gold_char_pos": 1714,
+      "box_native_xyxy": [
+        1117,
+        1400,
+        1249,
+        1523
+      ],
+      "box_halfpage_xyxy": [
+        1117,
+        1400,
+        1249,
+        1523
+      ],
+      "pred_text": "」她喊道。\n『來了，』牡丹\n答道。她穿着襪鞋\n走了進米，卻老太\n太躺在桶上，並且\n將煙燈點着。一賓\n還沒有走。",
+      "han_count": 39,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__032",
+      "side": "left",
+      "program_order": 62,
+      "program_order_in_side": 62,
+      "gold_order": 41,
+      "gold_order_in_side": 41,
+      "gold_char_pos": 1755,
+      "box_native_xyxy": [
+        1060,
+        1399,
+        1118,
+        1521
+      ],
+      "box_halfpage_xyxy": [
+        1060,
+        1399,
+        1118,
+        1521
+      ],
+      "pred_text": "「我借你的書本\n都放在桌上了，」\n她對他說道。",
+      "han_count": 17,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__058",
+      "side": "left",
+      "program_order": 63,
+      "program_order_in_side": 63,
+      "gold_order": 42,
+      "gold_order_in_side": 42,
+      "gold_char_pos": 1766,
+      "box_native_xyxy": [
+        1018,
+        1400,
+        1063,
+        1523
+      ],
+      "box_halfpage_xyxy": [
+        1018,
+        1400,
+        1063,
+        1523
+      ],
+      "pred_text": "老太太的問題已\n經閉上。",
+      "han_count": 10,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__040",
+      "side": "left",
+      "program_order": 64,
+      "program_order_in_side": 64,
+      "gold_order": 43,
+      "gold_order_in_side": 43,
+      "gold_char_pos": 1791,
+      "box_native_xyxy": [
+        926,
+        1402,
+        1018,
+        1522
+      ],
+      "box_halfpage_xyxy": [
+        926,
+        1402,
+        1018,
+        1522
+      ],
+      "pred_text": "「你就不知簽」\n「一寶低說道。\n「還樣奉承她！」\n牡丹睜大了烏溜\n溜的杏眼。",
+      "han_count": 26,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__009",
+      "side": "left",
+      "program_order": 65,
+      "program_order_in_side": 65,
+      "gold_order": 44,
+      "gold_order_in_side": 44,
+      "gold_char_pos": 1865,
+      "box_native_xyxy": [
+        622,
+        1401,
+        932,
+        1524
+      ],
+      "box_halfpage_xyxy": [
+        622,
+        1401,
+        932,
+        1524
+      ],
+      "pred_text": "「我得聽人家的\n吩咐，」她說道。\n他幽緲眉，掻搔頭\n，大踏步向門邊走\n去。於是他回過頭\n來。她正在用一個\n小銀匙捲着那黏性\n的東西。可是她的\n兩眼並不看着它。\n她正在狡滑地等着\n他，當她和他的眼\n光相遇的時候，地\n將她的血紅舌頭伸\n了一伸，做個鬼臉\n。他一看見還個樣\n子就把門碰上了。",
+      "han_count": 112,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__left__top__031",
+      "side": "left",
+      "program_order": 66,
+      "program_order_in_side": 66,
+      "gold_order": 45,
+      "gold_order_in_side": 45,
+      "gold_char_pos": 1914,
+      "box_native_xyxy": [
+        308,
+        874,
+        543,
+        940
+      ],
+      "box_halfpage_xyxy": [
+        308,
+        874,
+        543,
+        940
+      ],
+      "pred_text": "袁寒雲先日生之手寫十",
+      "han_count": 10,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__065",
+      "side": "left",
+      "program_order": 67,
+      "program_order_in_side": 67,
+      "gold_order": 46,
+      "gold_order_in_side": 46,
+      "gold_char_pos": 1941,
+      "box_native_xyxy": [
+        535,
+        951,
+        605,
+        1517
+      ],
+      "box_halfpage_xyxy": [
+        535,
+        951,
+        605,
+        1517
+      ],
+      "pred_text": "雨濕簾櫳對酒氣沉吟正眼波輕掠着眼痕淺映\n已自睱深但是無言把手相對從清斟弄湯傷",
+      "han_count": 37,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__041",
+      "side": "left",
+      "program_order": 68,
+      "program_order_in_side": 68,
+      "gold_order": 47,
+      "gold_order_in_side": 47,
+      "gold_char_pos": 1980,
+      "box_native_xyxy": [
+        423,
+        947,
+        529,
+        1518
+      ],
+      "box_halfpage_xyxy": [
+        423,
+        947,
+        529,
+        1518
+      ],
+      "pred_text": "頹賴且共登臨我欲江頭留滯漸沾泥團絮此\n意難任哉明珠還异雙淚咽空襟念天涯酒醒\n何處黯今宵冷落凹徑衾愁孤負劍雯牋後夢",
+      "han_count": 54,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__013",
+      "side": "left",
+      "program_order": 69,
+      "program_order_in_side": 69,
+      "gold_order": 48,
+      "gold_order_in_side": 48,
+      "gold_char_pos": 2019,
+      "box_native_xyxy": [
+        320,
+        952,
+        418,
+        1517
+      ],
+      "box_halfpage_xyxy": [
+        320,
+        952,
+        418,
+        1517
+      ],
+      "pred_text": "卉誰尋偕聖婉過旅舍夜諮\n初五日雲岑愚公師芥塵元美燕異相僅見過\n邀聖婉止竟夕謁",
+      "han_count": 36,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__012",
+      "side": "left",
+      "program_order": 70,
+      "program_order_in_side": 70,
+      "gold_order": 49,
+      "gold_order_in_side": 49,
+      "gold_char_pos": 2045,
+      "box_native_xyxy": [
+        243,
+        956,
+        316,
+        1509
+      ],
+      "box_halfpage_xyxy": [
+        243,
+        956,
+        316,
+        1509
+      ],
+      "pred_text": "初六日雨邀元美燕翼林屋讌集素揣空歸\n寓為聖婉書屏三幀即錄八聲甘州詞",
+      "han_count": 32,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__029",
+      "side": "left",
+      "program_order": 71,
+      "program_order_in_side": 71,
+      "gold_order": 66,
+      "gold_order_in_side": 66,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        997,
+        1554,
+        1249,
+        1596
+      ],
+      "box_halfpage_xyxy": [
+        997,
+        1554,
+        1249,
+        1596
+      ],
+      "pred_text": "品需必之期暑",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__020",
+      "side": "left",
+      "program_order": 72,
+      "program_order_in_side": 72,
+      "gold_order": 65,
+      "gold_order_in_side": 65,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        989,
+        1630,
+        1259,
+        1912
+      ],
+      "box_halfpage_xyxy": [
+        989,
+        1630,
+        1259,
+        1912
+      ],
+      "pred_text": "順風牌汽鮮桔水\n四特點清科學衛生\n滴美可蒸製造口溜\n品出公司華水汽",
+      "han_count": 30,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__043",
+      "side": "left",
+      "program_order": 73,
+      "program_order_in_side": 73,
+      "gold_order": 50,
+      "gold_order_in_side": 50,
+      "gold_char_pos": 2118,
+      "box_native_xyxy": [
+        804,
+        1662,
+        928,
+        1905
+      ],
+      "box_halfpage_xyxy": [
+        804,
+        1662,
+        928,
+        1905
+      ],
+      "pred_text": "首創第一\n通宵營業\n紅星總匯\n日夜擁擠\n全班著名\n樂隊會集\n世界佳曲",
+      "han_count": 28,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__047",
+      "side": "left",
+      "program_order": 74,
+      "program_order_in_side": 74,
+      "gold_order": 51,
+      "gold_order_in_side": 51,
+      "gold_char_pos": 2149,
+      "box_native_xyxy": [
+        598,
+        1667,
+        782,
+        1773
+      ],
+      "box_halfpage_xyxy": [
+        598,
+        1667,
+        782,
+        1773
+      ],
+      "pred_text": "天天茶舞\n四時起八時止\n奉送清紅香茗",
+      "han_count": 16,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__051",
+      "side": "left",
+      "program_order": 75,
+      "program_order_in_side": 75,
+      "gold_order": 52,
+      "gold_order_in_side": 52,
+      "gold_char_pos": 2224,
+      "box_native_xyxy": [
+        165,
+        335,
+        218,
+        1867
+      ],
+      "box_halfpage_xyxy": [
+        165,
+        335,
+        218,
+        1867
+      ],
+      "pred_text": "本報忠實報道新聞說人人要說的話文字淺近趣味濃厚是最平民化的物利",
+      "han_count": 31,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__056",
+      "side": "left",
+      "program_order": 76,
+      "program_order_in_side": 76,
+      "gold_order": 73,
+      "gold_order_in_side": 73,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        606,
+        1807,
+        785,
+        1897
+      ],
+      "box_halfpage_xyxy": [
+        606,
+        1807,
+        785,
+        1897
+      ],
+      "pred_text": "地址電話\n愛多八一\n亞路三一\n馬霍路口\n虎一八三",
+      "han_count": 20,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__left__042",
+      "side": "left",
+      "program_order": 77,
+      "program_order_in_side": 77,
+      "gold_order": 76,
+      "gold_order_in_side": 76,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        437,
+        1584,
+        516,
+        1862
+      ],
+      "box_halfpage_xyxy": [
+        437,
+        1584,
+        516,
+        1862
+      ],
+      "pred_text": "標虎頭痛粉",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__left__022",
+      "side": "left",
+      "program_order": 78,
+      "program_order_in_side": 78,
+      "gold_order": 77,
+      "gold_order_in_side": 77,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        257,
+        1599,
+        429,
+        1867
+      ],
+      "box_halfpage_xyxy": [
+        257,
+        1599,
+        429,
+        1867
+      ],
+      "pred_text": "即頭驅提神風養牙散邪止痛邪腦",
+      "han_count": 14,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__right__top__025",
+      "side": "right",
+      "program_order": 79,
+      "program_order_in_side": 1,
+      "gold_order": 123,
+      "gold_order_in_side": 45,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2253,
+        276,
+        2562,
+        302
+      ],
+      "box_halfpage_xyxy": [
+        716,
+        276,
+        1025,
+        302
+      ],
+      "pred_text": "日十三月四年八十二國民華中",
+      "han_count": 13,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__029",
+      "side": "right",
+      "program_order": 80,
+      "program_order_in_side": 2,
+      "gold_order": 122,
+      "gold_order_in_side": 44,
+      "gold_char_pos": 3977,
+      "box_native_xyxy": [
+        2650,
+        312,
+        2695,
+        1820
+      ],
+      "box_halfpage_xyxy": [
+        1113,
+        312,
+        1158,
+        1820
+      ],
+      "pred_text": "本報具有二十年的歷史是小型報紙鼻祖銷路~普遍全國刊登廣吿最有效力",
+      "han_count": 31,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "p5-a2-pp-doclayoutv3-21-732133c35ac2ec",
+      "side": "right",
+      "program_order": 81,
+      "program_order_in_side": 3,
+      "gold_order": 127,
+      "gold_order_in_side": 49,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1662,
+        278,
+        1929,
+        305
+      ],
+      "box_halfpage_xyxy": [
+        125,
+        278,
+        392,
+        305
+      ],
+      "pred_text": "版八第 日期星",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__019",
+      "side": "right",
+      "program_order": 82,
+      "program_order_in_side": 4,
+      "gold_order": 124,
+      "gold_order_in_side": 46,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2428,
+        534,
+        2547,
+        560
+      ],
+      "box_halfpage_xyxy": [
+        891,
+        534,
+        1010,
+        560
+      ],
+      "pred_text": "合田老·質",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__right__top__023",
+      "side": "right",
+      "program_order": 83,
+      "program_order_in_side": 5,
+      "gold_order": 79,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 2270,
+      "box_native_xyxy": [
+        2291,
+        356,
+        2332,
+        531
+      ],
+      "box_halfpage_xyxy": [
+        754,
+        356,
+        795,
+        531
+      ],
+      "pred_text": "羅明佑著文",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__025",
+      "side": "right",
+      "program_order": 84,
+      "program_order_in_side": 6,
+      "gold_order": 80,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 2275,
+      "box_native_xyxy": [
+        2242,
+        363,
+        2283,
+        566
+      ],
+      "box_halfpage_xyxy": [
+        705,
+        363,
+        746,
+        566
+      ],
+      "pred_text": "稱譽陳雲裳",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__004",
+      "side": "right",
+      "program_order": 85,
+      "program_order_in_side": 7,
+      "gold_order": 81,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 2322,
+      "box_native_xyxy": [
+        2102,
+        333,
+        2239,
+        594
+      ],
+      "box_halfpage_xyxy": [
+        565,
+        333,
+        702,
+        594
+      ],
+      "pred_text": "羅明佑在香港創辦眞光影片公司，專\n拍英語聲片，以溝通中英文化自承。第\n一部出品「人類的呼聲」，亦卽爲陳雲\n裳由萬歸去後的第一部作品。現已摳製\n完成，將在港作公開映映。氏對於此\n片頗爲滿意，特著一文稱譽陳雲裳之成\n功，茲特轉載於下，以柵讀者：",
+      "han_count": 101,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__000",
+      "side": "right",
+      "program_order": 86,
+      "program_order_in_side": 8,
+      "gold_order": 82,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 2503,
+      "box_native_xyxy": [
+        1840,
+        331,
+        2099,
+        595
+      ],
+      "box_halfpage_xyxy": [
+        303,
+        331,
+        562,
+        595
+      ],
+      "pred_text": "「九年前余曾邀阮玲玉女士之演藝華\n處女片「故都春夢」，而阮女士果不負\n佘望，其演藝稱絕一時。近者與基督教\n同志創辦並光影片公司，有「人類的呼\n聲」英語片之製，而以陳雲裳女士任女\n主角。蓋嘗以陳女士絕世才華，胸懷抱\n負，而在粤語片埋沒其藝術爲憾事，思\n有以一展其長也，近觀陳女士在還所演\n「木蘭從軍」，果然天才橫溢，表演優\n妙，士別三日，便須刮目相看，余今歡\n迎陳女士之歸來，喜其能自拔於惡環境\n，立功「崑城」，而將大有造於中國電\n影之復生也。」\n(古林)",
+      "han_count": 183,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__024",
+      "side": "right",
+      "program_order": 87,
+      "program_order_in_side": 9,
+      "gold_order": 83,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 2564,
+      "box_native_xyxy": [
+        1792,
+        337,
+        1835,
+        584
+      ],
+      "box_halfpage_xyxy": [
+        255,
+        337,
+        298,
+        584
+      ],
+      "pred_text": "男主角無從物色",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__right__top__006",
+      "side": "right",
+      "program_order": 88,
+      "program_order_in_side": 10,
+      "gold_order": 84,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 2571,
+      "box_native_xyxy": [
+        1763,
+        388,
+        1791,
+        546
+      ],
+      "box_halfpage_xyxy": [
+        226,
+        388,
+        254,
+        546
+      ],
+      "pred_text": "文素臣開拍無期",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__022",
+      "side": "right",
+      "program_order": 89,
+      "program_order_in_side": 11,
+      "gold_order": 85,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 2614,
+      "box_native_xyxy": [
+        1575,
+        337,
+        1759,
+        463
+      ],
+      "box_halfpage_xyxy": [
+        38,
+        337,
+        222,
+        463
+      ],
+      "pred_text": "舞台上的「文素\n臣」大寶銅細，於\n是便有人擬以之撤\n上銀幕。以文素臣\n的擁有大量觀衆，\n影片的生意眼自然\n不會推板，因不論\n搬上銀幕後的形式\n與內容如何，還是",
+      "han_count": 64,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__right__top__018",
+      "side": "right",
+      "program_order": 90,
+      "program_order_in_side": 12,
+      "gold_order": 86,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 2642,
+      "box_native_xyxy": [
+        1704,
+        474,
+        1759,
+        594
+      ],
+      "box_halfpage_xyxy": [
+        167,
+        474,
+        222,
+        594
+      ],
+      "pred_text": "電影商人的「聲明\n」眼光，即爲事實",
+      "han_count": 13,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__011",
+      "side": "right",
+      "program_order": 91,
+      "program_order_in_side": 13,
+      "gold_order": 87,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 2670,
+      "box_native_xyxy": [
+        1589,
+        471,
+        1700,
+        596
+      ],
+      "box_halfpage_xyxy": [
+        52,
+        471,
+        163,
+        596
+      ],
+      "pred_text": "播製此片的公司\n，爲新創辦的合衆\n影片公司，該公司\n自已有四月，文\n素臣爲其第一部出\n品，起初在限上登",
+      "han_count": 42,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__006",
+      "side": "right",
+      "program_order": 92,
+      "program_order_in_side": 14,
+      "gold_order": 88,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 2724,
+      "box_native_xyxy": [
+        2495,
+        604,
+        2633,
+        728
+      ],
+      "box_halfpage_xyxy": [
+        958,
+        604,
+        1096,
+        728
+      ],
+      "pred_text": "了一則招聘演員的\n廣告，顯徵者賺相\n當踴躍，大多是沒\n有銀幕經驗的影迷\n，所以直到現在，\n文素臣這一角色，\n還沒物色到一個適",
+      "han_count": 51,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__033",
+      "side": "right",
+      "program_order": 93,
+      "program_order_in_side": 15,
+      "gold_order": 89,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 2775,
+      "box_native_xyxy": [
+        2496,
+        735,
+        2640,
+        862
+      ],
+      "box_halfpage_xyxy": [
+        959,
+        735,
+        1103,
+        862
+      ],
+      "pred_text": "合的人材來飾演，\n而影片的出版日期\n也因此一再拖延。\n目前除了王熙春\n金素雯兩位女主角\n，業經正式决定之\n外，男主角誰來飾",
+      "han_count": 51,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__012",
+      "side": "right",
+      "program_order": 94,
+      "program_order_in_side": 16,
+      "gold_order": 90,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 2817,
+      "box_native_xyxy": [
+        2517,
+        869,
+        2630,
+        991
+      ],
+      "box_halfpage_xyxy": [
+        980,
+        869,
+        1093,
+        991
+      ],
+      "pred_text": "構成了一個虵項問\n題，不過文案已一\n片終將開拍，說不\n定結果還是由幽鶚\n竄來扮演呢。",
+      "han_count": 35,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__right__top__014",
+      "side": "right",
+      "program_order": 95,
+      "program_order_in_side": 17,
+      "gold_order": 125,
+      "gold_order_in_side": 47,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2497,
+        923,
+        2516,
+        974
+      ],
+      "box_halfpage_xyxy": [
+        960,
+        923,
+        979,
+        974
+      ],
+      "pred_text": "【刀岡】",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__028",
+      "side": "right",
+      "program_order": 96,
+      "program_order_in_side": 18,
+      "gold_order": 93,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 2863,
+      "box_native_xyxy": [
+        2312,
+        606,
+        2409,
+        728
+      ],
+      "box_halfpage_xyxy": [
+        775,
+        606,
+        872,
+        728
+      ],
+      "pred_text": "儼月嫵二小姐爲\n銀國裏最歡喜交外\n國朋友的一人，她\n的香闈裏常有碧眼\n兒的蹤跡。",
+      "han_count": 34,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__010",
+      "side": "right",
+      "program_order": 97,
+      "program_order_in_side": 19,
+      "gold_order": 94,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 2918,
+      "box_native_xyxy": [
+        2133,
+        604,
+        2310,
+        728
+      ],
+      "box_halfpage_xyxy": [
+        596,
+        604,
+        773,
+        728
+      ],
+      "pred_text": "五年前嚴小姐\n曾每天沉淪於回力\n球賭場裏，賭興好\n得不得了，因此一\n的回力球選手，她\n認識的很多。其中\n有一個葡萄牙籍的\n青年球員沙某，同\n她更爲相近，而且",
+      "han_count": 64,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__027",
+      "side": "right",
+      "program_order": 98,
+      "program_order_in_side": 20,
+      "gold_order": 91,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 2836,
+      "box_native_xyxy": [
+        2447,
+        662,
+        2487,
+        946
+      ],
+      "box_halfpage_xyxy": [
+        910,
+        662,
+        950,
+        946
+      ],
+      "pred_text": "嚴月嫻的一件往事",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__020",
+      "side": "right",
+      "program_order": 99,
+      "program_order_in_side": 21,
+      "gold_order": 92,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 2844,
+      "box_native_xyxy": [
+        2415,
+        718,
+        2442,
+        909
+      ],
+      "box_halfpage_xyxy": [
+        878,
+        718,
+        905,
+        909
+      ],
+      "pred_text": "與力球選手作弊",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__034",
+      "side": "right",
+      "program_order": 100,
+      "program_order_in_side": 22,
+      "gold_order": 95,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 2952,
+      "box_native_xyxy": [
+        2351,
+        739,
+        2407,
+        862
+      ],
+      "box_halfpage_xyxy": [
+        814,
+        739,
+        870,
+        862
+      ],
+      "pred_text": "超過了友誼範圍之\n外親熱之不得",
+      "han_count": 14,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__023",
+      "side": "right",
+      "program_order": 101,
+      "program_order_in_side": 23,
+      "gold_order": 96,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 2999,
+      "box_native_xyxy": [
+        2171,
+        739,
+        2348,
+        862
+      ],
+      "box_halfpage_xyxy": [
+        634,
+        739,
+        811,
+        862
+      ],
+      "pred_text": "回力球場去過的\n人都知道弊端百出\n，而去賭的人，大\n多輸了回來的多，\n馨小姐自然不非例\n外，假使就她損失\n在賭球上的数目作\n一個統計，的確大\n有可觀。",
+      "han_count": 61,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__right__top__018",
+      "side": "right",
+      "program_order": 102,
+      "program_order_in_side": 24,
+      "gold_order": 97,
+      "gold_order_in_side": 19,
+      "gold_char_pos": 3032,
+      "box_native_xyxy": [
+        2134,
+        742,
+        2171,
+        861
+      ],
+      "box_halfpage_xyxy": [
+        597,
+        742,
+        634,
+        861
+      ],
+      "pred_text": "當時沙某看她輪\n得太厲害了，秘密",
+      "han_count": 14,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__015",
+      "side": "right",
+      "program_order": 103,
+      "program_order_in_side": 25,
+      "gold_order": 98,
+      "gold_order_in_side": 20,
+      "gold_char_pos": 3099,
+      "box_native_xyxy": [
+        2168,
+        870,
+        2405,
+        994
+      ],
+      "box_halfpage_xyxy": [
+        631,
+        870,
+        868,
+        994
+      ],
+      "pred_text": "告訴她許多巧訣，\n並且叫她贏了之後\n不要再賭了。果然\n第二天峨小姐連買\n中了兩個冷門，把\n輸去的錢贏回了大\n半，誰知她瞎心無\n脈，仰求沙某天天\n告訴她一些秘密，\n而且，仍舊狂賭如\n常，給她贏了不少\n的數目。",
+      "han_count": 83,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__032",
+      "side": "right",
+      "program_order": 104,
+      "program_order_in_side": 26,
+      "gold_order": 99,
+      "gold_order_in_side": 21,
+      "gold_char_pos": 3122,
+      "box_native_xyxy": [
+        2131,
+        872,
+        2169,
+        995
+      ],
+      "box_halfpage_xyxy": [
+        594,
+        872,
+        632,
+        995
+      ],
+      "pred_text": "這段事實漸漸給\n場主知道了，馬上",
+      "han_count": 14,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__009",
+      "side": "right",
+      "program_order": 105,
+      "program_order_in_side": 27,
+      "gold_order": 100,
+      "gold_order_in_side": 22,
+      "gold_char_pos": 3159,
+      "box_native_xyxy": [
+        2530,
+        1001,
+        2633,
+        1125
+      ],
+      "box_halfpage_xyxy": [
+        993,
+        1001,
+        1096,
+        1125
+      ],
+      "pred_text": "警告沙某，並停止\n伯比察報B，以示\n警戒。而嶽小姐的\n寶號頭秘密也失了\n效力。（標）",
+      "han_count": 31,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__right__top__020",
+      "side": "right",
+      "program_order": 106,
+      "program_order_in_side": 28,
+      "gold_order": 101,
+      "gold_order_in_side": 23,
+      "gold_char_pos": 3181,
+      "box_native_xyxy": [
+        2428,
+        1066,
+        2522,
+        1126
+      ],
+      "box_halfpage_xyxy": [
+        891,
+        1066,
+        985,
+        1126
+      ],
+      "pred_text": "新光大\n戰院之木\n關從軍預\n定映至八\n十五天爲",
+      "han_count": 19,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_pl__jb_3804_1939-04-30_0005to0008__right__top__020",
+      "side": "right",
+      "program_order": 107,
+      "program_order_in_side": 29,
+      "gold_order": 102,
+      "gold_order_in_side": 24,
+      "gold_char_pos": 3197,
+      "box_native_xyxy": [
+        2317,
+        1008,
+        2409,
+        1125
+      ],
+      "box_halfpage_xyxy": [
+        780,
+        1008,
+        872,
+        1125
+      ],
+      "pred_text": "「王先生吃飯難」\n一星期，然後開映\n「林沖雪夜燬仇記\n」。",
+      "han_count": 20,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__right__top__024",
+      "side": "right",
+      "program_order": 108,
+      "program_order_in_side": 30,
+      "gold_order": 126,
+      "gold_order_in_side": 48,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2293,
+        1036,
+        2311,
+        1099
+      ],
+      "box_halfpage_xyxy": [
+        756,
+        1036,
+        774,
+        1099
+      ],
+      "pred_text": "★\n★",
+      "han_count": 0,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__014",
+      "side": "right",
+      "program_order": 109,
+      "program_order_in_side": 31,
+      "gold_order": 103,
+      "gold_order_in_side": 25,
+      "gold_char_pos": 3233,
+      "box_native_xyxy": [
+        2135,
+        1005,
+        2288,
+        1127
+      ],
+      "box_halfpage_xyxy": [
+        598,
+        1005,
+        751,
+        1127
+      ],
+      "pred_text": "鶉菴擬以投票方\n式徵求影迷意見，\n而决定「王寶釧」\n一片女主角之舉，\n將成泡影，據悉此\n片主角業經內定由\n張翠紅飾演。",
+      "han_count": 47,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__007",
+      "side": "right",
+      "program_order": 110,
+      "program_order_in_side": 32,
+      "gold_order": 104,
+      "gold_order_in_side": 26,
+      "gold_char_pos": 3274,
+      "box_native_xyxy": [
+        2493,
+        1136,
+        2616,
+        1258
+      ],
+      "box_halfpage_xyxy": [
+        956,
+        1136,
+        1079,
+        1258
+      ],
+      "pred_text": "鄭小秋每晚必至\n八仙橋青年會，已\n不常穿西裝，身體\n則日見增胖，固已\n一導油身份矣。",
+      "han_count": 34,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__018",
+      "side": "right",
+      "program_order": 111,
+      "program_order_in_side": 33,
+      "gold_order": 105,
+      "gold_order_in_side": 27,
+      "gold_char_pos": 3301,
+      "box_native_xyxy": [
+        2376,
+        1137,
+        2472,
+        1259
+      ],
+      "box_halfpage_xyxy": [
+        839,
+        1137,
+        935,
+        1259
+      ],
+      "pred_text": "國華新片「孤島\n春天」，已改名\n爲「春／狂想曲」\n，由周璇主演。",
+      "han_count": 21,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__026",
+      "side": "right",
+      "program_order": 112,
+      "program_order_in_side": 34,
+      "gold_order": 106,
+      "gold_order_in_side": 28,
+      "gold_char_pos": 3335,
+      "box_native_xyxy": [
+        2255,
+        1138,
+        2368,
+        1259
+      ],
+      "box_halfpage_xyxy": [
+        718,
+        1138,
+        831,
+        1259
+      ],
+      "pred_text": "香港南華影業公\n司特派王興翼，毛\n躍翔來讚聘請「美\n人計」之導演及定\n製服裝。",
+      "han_count": 31,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__008",
+      "side": "right",
+      "program_order": 113,
+      "program_order_in_side": 35,
+      "gold_order": 107,
+      "gold_order_in_side": 29,
+      "gold_char_pos": 3358,
+      "box_native_xyxy": [
+        2135,
+        1139,
+        2238,
+        1260
+      ],
+      "box_halfpage_xyxy": [
+        598,
+        1139,
+        701,
+        1260
+      ],
+      "pred_text": "國泰之賣花女自\n十九晚開映至今，\n已屆十天，爲今年\n外片中映期最良之\n一片。（林火）",
+      "han_count": 33,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__016",
+      "side": "right",
+      "program_order": 114,
+      "program_order_in_side": 36,
+      "gold_order": 108,
+      "gold_order_in_side": 30,
+      "gold_char_pos": 3405,
+      "box_native_xyxy": [
+        1903,
+        1043,
+        2100,
+        1165
+      ],
+      "box_halfpage_xyxy": [
+        366,
+        1043,
+        563,
+        1165
+      ],
+      "pred_text": "降火消積\n清血潤腸\n平肝利氣\n開胃提神\n衛生署成藥許\n可證第八一六號",
+      "han_count": 29,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-21-731a34591f2268",
+      "side": "right",
+      "program_order": 115,
+      "program_order_in_side": 37,
+      "gold_order": 109,
+      "gold_order_in_side": 31,
+      "gold_char_pos": 3414,
+      "box_native_xyxy": [
+        1874,
+        642,
+        1923,
+        1249
+      ],
+      "box_halfpage_xyxy": [
+        337,
+        642,
+        386,
+        1249
+      ],
+      "pred_text": "",
+      "han_count": 0,
+      "is_empty": true,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-21-709a4b4f263a58",
+      "side": "right",
+      "program_order": 116,
+      "program_order_in_side": 38,
+      "gold_order": 128,
+      "gold_order_in_side": 50,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1624,
+        666,
+        1811,
+        700
+      ],
+      "box_halfpage_xyxy": [
+        87,
+        666,
+        274,
+        700
+      ],
+      "pred_text": "品出行生廣國中",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__021",
+      "side": "right",
+      "program_order": 117,
+      "program_order_in_side": 39,
+      "gold_order": 110,
+      "gold_order_in_side": 32,
+      "gold_char_pos": 3465,
+      "box_native_xyxy": [
+        1750,
+        1023,
+        1813,
+        1152
+      ],
+      "box_halfpage_xyxy": [
+        213,
+        1023,
+        276,
+        1152
+      ],
+      "pred_text": "送禮自用\n并皆曼妙",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__005",
+      "side": "right",
+      "program_order": 118,
+      "program_order_in_side": 40,
+      "gold_order": 111,
+      "gold_order_in_side": 33,
+      "gold_char_pos": 3482,
+      "box_native_xyxy": [
+        2393,
+        1309,
+        2500,
+        1456
+      ],
+      "box_halfpage_xyxy": [
+        856,
+        1309,
+        963,
+        1456
+      ],
+      "pred_text": "新出各種\n國產春裝\n衣料",
+      "han_count": 10,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__003",
+      "side": "right",
+      "program_order": 119,
+      "program_order_in_side": 41,
+      "gold_order": 112,
+      "gold_order_in_side": 34,
+      "gold_char_pos": 3492,
+      "box_native_xyxy": [
+        2388,
+        1479,
+        2499,
+        1906
+      ],
+      "box_halfpage_xyxy": [
+        851,
+        1479,
+        962,
+        1906
+      ],
+      "pred_text": "本莊自設織造工廠新出各種\n國產春裝衣料花色齊備應有\n盡有定價常年低廉一律足尺\n加三歡迎各界參觀比較",
+      "han_count": 46,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__right__025",
+      "side": "right",
+      "program_order": 120,
+      "program_order_in_side": 42,
+      "gold_order": 113,
+      "gold_order_in_side": 35,
+      "gold_char_pos": 3587,
+      "box_native_xyxy": [
+        2105,
+        1470,
+        2157,
+        1669
+      ],
+      "box_halfpage_xyxy": [
+        568,
+        1470,
+        620,
+        1669
+      ],
+      "pred_text": "罐頭食品",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__right__026",
+      "side": "right",
+      "program_order": 121,
+      "program_order_in_side": 43,
+      "gold_order": 114,
+      "gold_order_in_side": 36,
+      "gold_char_pos": 3591,
+      "box_native_xyxy": [
+        2066,
+        1479,
+        2092,
+        1671
+      ],
+      "box_halfpage_xyxy": [
+        529,
+        1479,
+        555,
+        1671
+      ],
+      "pred_text": "滬光大戲院隔壁",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "qt_v3__jb_3804_1939-04-30_0005to0008__right__bot__014",
+      "side": "right",
+      "program_order": 122,
+      "program_order_in_side": 44,
+      "gold_order": 115,
+      "gold_order_in_side": 37,
+      "gold_char_pos": 3609,
+      "box_native_xyxy": [
+        2062,
+        1764,
+        2344,
+        1906
+      ],
+      "box_halfpage_xyxy": [
+        525,
+        1764,
+        807,
+        1906
+      ],
+      "pred_text": "凡購糖果\n滿法幣一\n元以上者\n得贈送電\n影明星狄\n安娜寶萍\n照片一幀",
+      "han_count": 28,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_3804_1939-04-30_0005to0008__right__017",
+      "side": "right",
+      "program_order": 123,
+      "program_order_in_side": 45,
+      "gold_order": 116,
+      "gold_order_in_side": 38,
+      "gold_char_pos": 3644,
+      "box_native_xyxy": [
+        1973,
+        1472,
+        2004,
+        1901
+      ],
+      "box_halfpage_xyxy": [
+        436,
+        1472,
+        467,
+        1901
+      ],
+      "pred_text": "●各大公司均有出仕●零臺批售●均極歡迎●",
+      "han_count": 16,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-21-ab89b6c0614aaa",
+      "side": "right",
+      "program_order": 124,
+      "program_order_in_side": 46,
+      "gold_order": 117,
+      "gold_order_in_side": 39,
+      "gold_char_pos": 3673,
+      "box_native_xyxy": [
+        1864,
+        1276,
+        1964,
+        1912
+      ],
+      "box_halfpage_xyxy": [
+        327,
+        1276,
+        427,
+        1912
+      ],
+      "pred_text": "偉光水出最新式24號厚鉛桶\n堅固美固可用十年\n爲鉛桶界之新紀元",
+      "han_count": 27,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__right__028",
+      "side": "right",
+      "program_order": 125,
+      "program_order_in_side": 47,
+      "gold_order": 118,
+      "gold_order_in_side": 40,
+      "gold_char_pos": 3689,
+      "box_native_xyxy": [
+        1804,
+        1503,
+        1862,
+        1871
+      ],
+      "box_halfpage_xyxy": [
+        267,
+        1503,
+        325,
+        1871
+      ],
+      "pred_text": "出品精良耐用保熱",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__right__029",
+      "side": "right",
+      "program_order": 126,
+      "program_order_in_side": 48,
+      "gold_order": 119,
+      "gold_order_in_side": 41,
+      "gold_char_pos": 3701,
+      "box_native_xyxy": [
+        1717,
+        1479,
+        1763,
+        1726
+      ],
+      "box_halfpage_xyxy": [
+        180,
+        1479,
+        226,
+        1726
+      ],
+      "pred_text": "金鼎牌熱水瓶",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_3804_1939-04-30_0005to0008__right__030",
+      "side": "right",
+      "program_order": 127,
+      "program_order_in_side": 49,
+      "gold_order": 120,
+      "gold_order_in_side": 42,
+      "gold_char_pos": 3707,
+      "box_native_xyxy": [
+        1712,
+        1753,
+        1769,
+        1899
+      ],
+      "box_halfpage_xyxy": [
+        175,
+        1753,
+        232,
+        1899
+      ],
+      "pred_text": "過了廿四小時之後\n仍舊保持原有熱力",
+      "han_count": 16,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-21-b7d3289ccdeb79",
+      "side": "right",
+      "program_order": 128,
+      "program_order_in_side": 50,
+      "gold_order": 121,
+      "gold_order_in_side": 43,
+      "gold_char_pos": 3749,
+      "box_native_xyxy": [
+        1604,
+        1276,
+        1678,
+        1912
+      ],
+      "box_halfpage_xyxy": [
+        67,
+        1276,
+        141,
+        1912
+      ],
+      "pred_text": "廠造廠（電話八三一六一號總批發所\n公共租界北京路盆\n澡弄四首\n電話九一一五汽號",
+      "han_count": 35,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    }
+  ]
+}

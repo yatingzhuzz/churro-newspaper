@@ -161,3 +161,17 @@ Reported baseline numbers come from the official evaluator; the NLS here is an a
 - Week 2 (Oct 26–Nov 1): first renderer (`render_v0.py`, kept inside `notebooks/CHURRO_experiments_week1.ipynb`),
   order-free metrics, Experiment A (page size vs. recognition) and B (are synthetic pages as hard as real ones).
 - Week 3 (Nov 2–8): config-driven renderer, error analysis, probe loop (this version).
+
+## Blocks at enlarged size vs. whole-page size (`block_resolution.py`)
+
+Asks how much of the gain from cutting a spread into blocks comes from larger characters. Every block of the
+22 dev spreads (boxes and order from the pipeline's JSONs in `dev_boxes`) is read by the original CHURRO at
+three sizes: enlarged 2x (the pipeline's setting), native, and shrunk to the size it has when the whole spread is
+read at once. That last size is measured from the number of image tokens the server uses for the whole spread.
+Outputs are joined in the pipeline's block order and scored against the page gold.
+
+    python prepare_data.py real --split dev
+    python block_resolution.py --pages data/real/dev --boxes dev_boxes --limit 2   # try first
+    python block_resolution.py --pages data/real/dev --boxes dev_boxes
+
+Colab: `notebooks/CHURRO_block_resolution.ipynb`. Results go to `results/block_resolution/summary.md`.

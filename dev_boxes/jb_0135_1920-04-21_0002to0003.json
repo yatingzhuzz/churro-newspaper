@@ -1,0 +1,1334 @@
+{
+  "schema_version": "1.0",
+  "spread_id": "jb_0135_1920-04-21_0002to0003",
+  "split": "dev",
+  "era": "1920",
+  "issue_seq": "0135",
+  "issue_date": "1920-04-21",
+  "page_numbers": [
+    2,
+    3
+  ],
+  "page_reading_order": [
+    "right",
+    "left"
+  ],
+  "image": {
+    "native_wh": [
+      2000,
+      1421
+    ],
+    "gutter_x": 996,
+    "halfpages": {
+      "left": {
+        "wh": [
+          1008,
+          1421
+        ],
+        "x_offset": 0
+      },
+      "right": {
+        "wh": [
+          1016,
+          1421
+        ],
+        "x_offset": 984
+      }
+    },
+    "files": {
+      "spread": "jb_0135_1920-04-21_0002to0003__spread.jpg",
+      "left": "jb_0135_1920-04-21_0002to0003__left.png",
+      "right": "jb_0135_1920-04-21_0002to0003__right.png"
+    }
+  },
+  "metrics": {
+    "page_nls": 89.09,
+    "oracle_order_upper_bound_nls": 88.95,
+    "order_gap_pp": -0.14,
+    "char_bag_recall": 94.11,
+    "char_bag_precision": 94.99,
+    "char_bag_f1": 94.55
+  },
+  "notes": [
+    "oracle_order_upper_bound_nls (88.95) is 0.14 points BELOW page_nls (89.09): order_gap_pp = -0.14. The program order is already essentially correct on this spread; the tiny negative gap comes from how the oracle re-orders blocks and should not be read as the program beating the correct order.",
+    "Right side, program_order_in_side 2 (a small masthead box) misreads the printed issue date; never spotlight that box."
+  ],
+  "n_boxes": 51,
+  "boxes": [
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__018",
+      "side": "right",
+      "program_order": 1,
+      "program_order_in_side": 1,
+      "gold_order": 19,
+      "gold_order_in_side": 19,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1696,
+        144,
+        1751,
+        165
+      ],
+      "box_halfpage_xyxy": [
+        712,
+        144,
+        767,
+        165
+      ],
+      "pred_text": "月二第",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__016",
+      "side": "right",
+      "program_order": 2,
+      "program_order_in_side": 2,
+      "gold_order": 23,
+      "gold_order_in_side": 23,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1473,
+        145,
+        1636,
+        166
+      ],
+      "box_halfpage_xyxy": [
+        489,
+        145,
+        652,
+        166
+      ],
+      "pred_text": "民國廿一年四月一日",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_0135_1920-04-21_0002to0003__right__001",
+      "side": "right",
+      "program_order": 3,
+      "program_order_in_side": 3,
+      "gold_order": 24,
+      "gold_order_in_side": 24,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1344,
+        141,
+        1427,
+        172
+      ],
+      "box_halfpage_xyxy": [
+        360,
+        141,
+        443,
+        172
+      ],
+      "pred_text": "報晶",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__022",
+      "side": "right",
+      "program_order": 4,
+      "program_order_in_side": 4,
+      "gold_order": 25,
+      "gold_order_in_side": 25,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1057,
+        142,
+        1286,
+        164
+      ],
+      "box_halfpage_xyxy": [
+        73,
+        142,
+        302,
+        164
+      ],
+      "pred_text": "三期星 日三初月三年申庚",
+      "han_count": 11,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__028",
+      "side": "right",
+      "program_order": 5,
+      "program_order_in_side": 5,
+      "gold_order": 1,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 25,
+      "box_native_xyxy": [
+        1695,
+        228,
+        1736,
+        483
+      ],
+      "box_halfpage_xyxy": [
+        711,
+        228,
+        752,
+        483
+      ],
+      "pred_text": "學生罷學之樂觀",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__019",
+      "side": "right",
+      "program_order": 6,
+      "program_order_in_side": 6,
+      "gold_order": 22,
+      "gold_order_in_side": 22,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1692,
+        506,
+        1727,
+        523
+      ],
+      "box_halfpage_xyxy": [
+        708,
+        506,
+        743,
+        523
+      ],
+      "pred_text": "(翁丹)",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__015",
+      "side": "right",
+      "program_order": 7,
+      "program_order_in_side": 7,
+      "gold_order": 2,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 450,
+      "box_native_xyxy": [
+        1141,
+        182,
+        1691,
+        534
+      ],
+      "box_halfpage_xyxy": [
+        157,
+        182,
+        707,
+        534
+      ],
+      "pred_text": "昨日有個自稱胡涂老子的，下顔敝處、嘆口氣說道、「在下生在今日的中\n國、自己不能做個學生、已是不幸、却偏偏的做了個學生的家長、眞是不\n幸中的大不幸了、現在生活程度、比從前加了幾倍、我們商人的進階比\n從前絲毫不能加增、眞有要不吝嗇而不能的苦處、獨對於兒子的學費、\n每年要將白花花的洋錢、硬錚錚的鈔票、念着將、上百的拿出去、爲甚麽\n呢、因爲現在的社會、把一張學堂裏的畢業文憑、眞看得有價值、沒得\n他、就謀不到事體、所以學堂裏說要廢經書、我也不去管他、要改白話文\n字、我也不去問他只要我兒子安安穩穩的將一張文憑騙到手、將來在\n一家洋行內做個小鬼、那就有了微艱了、那知我兒子到學堂以後、不講\n讀書、單講愛國、照我的眞理想看起來、一個人先要愛身、才可講到愛家\n、能愛愛家、才可講到愛國、他們做學生的一種專制性情、那裏有我們商\n家在眼裏、那裏有我們家長在眼裏呢、鬧出亂子來、被逮捕了、下監獄了\n、敎我們家裏人心中萬分捨不得、自不必說、單是放棄着這黃金不來的\n青年、跑跑喊喊、再不去求與他終身有益的學問、能個說他知道愛身嗎、\n我賽過抽筋剝皮拿出來的錢、供應他去做學生、他却不買點眞實學問、\n到買個假愛國來、我家長心裏萬分難受、他至不理會、連我做家長的都\n不愛、更說不到家裏別的人了、他們不愛身不愛家的人、還要說是愛國、\n難道不是騙我們家長麼、我們一家幾口的用度、每月也不過幾十塊錢、\n便夠開銷、我兒子除學費之外、還有甚麽義務捐、開會的費、旅行的費\n、仍要我們做家長的抽筋剝皮去擔任、他們果然眞是大才、就應該將他\n學堂裏和家裏的用度、自己擔任過去、我們做家長的、算是被他們做學\n生的解放了、怎不感謝他們、我想上萬的學生、就沒有一個能如此的、他\n們尙沒有本領間家政、偏說有本領去問國政、敎我怎樣能相信呢、且學\n生上課與能課、政府也好像不在乎的、若要借重我們商家一同罷市、恐\n怕今年不同去年、他們燒我們商家的貨、他們學堂、却自己化錢去買寇\n邸、與從前清朝專制的官吏、還有甚麽分別、商人與學生、自然沒有感\n情、那裏再受他們的驅呰、商人既不表同情、政府仍舊像是沒聽見、又如\n何下台呢、平時不上課、到一學期終了、又那裏來的分數呢、沒得分數、\n又那裏能得文憑呢、我們商家習慣、收了人家的貨價、卻須到期交貨、現\n在旣不止課、當然將學費退還、那知貨旣不賣、僧又不退、我們做家長\n的、眞是吃虧、況且自從罷課之後、好像天天禮拜、新世界大世界裏的學\n生、那個不要家長出行樂費、偏偏梅蘭芳又在此地、學生高興、家長就\n要預備三兩塊洋錢、眞是家長的大大的晦氣了、素仰丹翁是個滑稽的大\n家能代我們做家長的想出個開心的地方、敎我們不致憂憤而死、就是\n救命的恩人了、",
+      "han_count": 953,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__006",
+      "side": "right",
+      "program_order": 8,
+      "program_order_in_side": 8,
+      "gold_order": 3,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 1058,
+      "box_native_xyxy": [
+        1042,
+        180,
+        1141,
+        534
+      ],
+      "box_halfpage_xyxy": [
+        58,
+        180,
+        157,
+        534
+      ],
+      "pred_text": "丹翁說，哈哈、你這位老者、頭腦眞嫌太舊了、家裏有個家長、器雜着、不\n過比國裏有個總統一樣，學生在國裏，就是國民，總統不當違反民意、國\n民在家裏，就是學生、家長如何能違學生的意思呢，你說令郎不能擔任\n家政、就不應參與國政、此說尤爲不對、爲甚麼呢、天下的事、都要學\n過才會、譬如專學國文、洋文當然不懂、專學洋文、國文亦當然不高、現\n在中國、就不是法政一類的學堂、大約國家學經濟學都列入教科的、旣",
+      "han_count": 164,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__000",
+      "side": "right",
+      "program_order": 9,
+      "program_order_in_side": 9,
+      "gold_order": 4,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 1518,
+      "box_native_xyxy": [
+        1398,
+        544,
+        1745,
+        900
+      ],
+      "box_halfpage_xyxy": [
+        414,
+        544,
+        761,
+        900
+      ],
+      "pred_text": "用這種教科敎他們，他們自然學會。但是經濟一門，如金融幣制、銀行公\n債等學問，皆爲國家而設，與私人的經濟，毫不相干，家政畢只有從前\n下田砍子著過一本書，本是爲敎女子用的，那研究一家經濟的話，也說\n的不詳，況且這一類的書現在又有劣貨的嫌疑，令郎等旣未學過，說到\n國政自然刮刮叫，說到宗政，自然鴉鳥爲了你這位老者，只知飯碗問\n題，却無國家思想，我也不敢笑你是冷血，但你現在總算尚未覺悟，你的\n人格，不如令郎多了了，你說商人未必表同情，我看正是商人不如學生\n的去處，要說是爲某學校保留瑤娜的事，商人纔把熱心打消，瑤娜本是\n原料，不該焚毀，已綻多數名人刺繡，你們商界再不了，還幾個商人資\n格聘總而言之，個人的事小，國家的事大，令郎失學，也不算囘事，一個\n國家，有許多愛國的學生，在地球上，是何等的榮光呢，要不在全體能深\n之時，單是你令郎一個人不肯上課，那玲長必然斥退，你預繳的學費，\n照章也不退還，現在罷課的這種愛國法子，大約總是學生自動的，校長\n不將他們除名，自然是敬重他們愛國的人格，風潮稍平，仍舊大家上課，\n不過眼前幾日，你出點落空的學費，難道不能忍痛嗎，聽說各學堂已有\n傳單通知家長，此次罷課絲毫不扣分數，且卒業免考，現在已有動機，\n只要你做家長的預備學費，不要中止，到了年頭，你的佔還完了，你令郎\n也就無災無難，將文憑賺到手了，只可惜沒有一年預繳兩年或三年學費\n的變通辦法，不能慰你們家長的希望，早早的將文憑交給令郎罷了，上\n課罷課，值得關心嗎？令郎在遊戲塲中和看梅蘭芳的費用，就算你預貸\n他卒業的一分賀儀，你還不該高興嗎，\n這個剃塗老子，果然歡欣鼓舞的去了，",
+      "han_count": 585,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__010",
+      "side": "right",
+      "program_order": 10,
+      "program_order_in_side": 10,
+      "gold_order": 6,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 1777,
+      "box_native_xyxy": [
+        1239,
+        539,
+        1327,
+        720
+      ],
+      "box_halfpage_xyxy": [
+        255,
+        539,
+        343,
+        720
+      ],
+      "pred_text": "讀小時報、有足下與不佞論梅一節、\n經承獎贊、汗流至踵，率意酬稿、憇\n寒報主人之責、若謂之文、則廁壁寺\n脇、莫非文也、惟足下所懷疑者、不\n得不爲一釋之耳。\n問、用爲可旨、附曰、每災不危次二",
+      "han_count": 74,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__026",
+      "side": "right",
+      "program_order": 11,
+      "program_order_in_side": 11,
+      "gold_order": 5,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 1738,
+      "box_native_xyxy": [
+        1333,
+        543,
+        1382,
+        904
+      ],
+      "box_halfpage_xyxy": [
+        349,
+        543,
+        398,
+        904
+      ],
+      "pred_text": "答馬二先生問雲云",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__011",
+      "side": "right",
+      "program_order": 12,
+      "program_order_in_side": 12,
+      "gold_order": 7,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 1843,
+      "box_native_xyxy": [
+        1155,
+        547,
+        1247,
+        719
+      ],
+      "box_halfpage_xyxy": [
+        171,
+        547,
+        263,
+        719
+      ],
+      "pred_text": "同、謂偽何指、對曰、梅喉不能歌二\n黃、旣慙於西皮、又以似是而非之\n新劇炫人、媕媕舞錮、識者知爲武\n劇之大刀花、無論何劇、皆以妖媚\n惑人、不問劇情之當否、是歎外行\n爲自盲、非偽而何、",
+      "han_count": 72,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__005",
+      "side": "right",
+      "program_order": 13,
+      "program_order_in_side": 13,
+      "gold_order": 8,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 1901,
+      "box_native_xyxy": [
+        1041,
+        540,
+        1153,
+        719
+      ],
+      "box_halfpage_xyxy": [
+        57,
+        540,
+        169,
+        719
+      ],
+      "pred_text": "問、引獨慨夫至罪之由也一節、謂旣\n知非梅之罪、奚爲又從而僞之、對\n曰、足下未全讀不俊之作耶，明明\n謂昔貶之、幾思之、前罪其僞、今\n乃諒之、引昔證今、非自相矛盾也\n、且梅雖可諒、而作僞豈可諒耶丅\n問、某老俗貧無所歸、蘭芳不植也歟",
+      "han_count": 92,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__013",
+      "side": "right",
+      "program_order": 14,
+      "program_order_in_side": 14,
+      "gold_order": 9,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 1988,
+      "box_native_xyxy": [
+        1264,
+        726,
+        1326,
+        905
+      ],
+      "box_halfpage_xyxy": [
+        280,
+        726,
+        342,
+        905
+      ],
+      "pred_text": "語、無關於藝、對曰、此引李六之\n言、以證梅惡人誠心教導、且敘其\n劇者、皆引此爲戒、其學藝可知矣\n問、不應引德霖翠儂玉琴夙箕四老",
+      "han_count": 52,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__027",
+      "side": "right",
+      "program_order": 15,
+      "program_order_in_side": 15,
+      "gold_order": 10,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 2026,
+      "box_native_xyxy": [
+        1218,
+        734,
+        1263,
+        903
+      ],
+      "box_halfpage_xyxy": [
+        234,
+        734,
+        279,
+        903
+      ],
+      "pred_text": "伶爲比、對曰、此數伶尙能登台、\n琴假猶在姪年、未老也、况比其歇\n、比其舞、非比其年、非比其貌、",
+      "han_count": 36,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__004",
+      "side": "right",
+      "program_order": 16,
+      "program_order_in_side": 16,
+      "gold_order": 11,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 2118,
+      "box_native_xyxy": [
+        1043,
+        733,
+        1216,
+        903
+      ],
+      "box_halfpage_xyxy": [
+        59,
+        733,
+        232,
+        903
+      ],
+      "pred_text": "四、田王之狀云云、對曰、足下誤矣、\n不佞所謂狀者、活爵之辭、狀人之\n行止動作、卽俗謂身段做派也、足\n下以色狀同論、則非不佞之原意\n矣、不佞之引老侶美優爲比、正所\n以襯托梅也、足下所懷疑者、皆未\n能詳讀不佞之言、所問俱非不佞\n之本意、足下如不厭鄙瑣之辭、再\n取望梅者言一㸔、便無須不佞作\n含辭矣、寒雲拜啓、",
+      "han_count": 124,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__021",
+      "side": "right",
+      "program_order": 17,
+      "program_order_in_side": 17,
+      "gold_order": 20,
+      "gold_order_in_side": 20,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1711,
+        947,
+        1745,
+        1013
+      ],
+      "box_halfpage_xyxy": [
+        727,
+        947,
+        761,
+        1013
+      ],
+      "pred_text": "說三話\n海",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__020",
+      "side": "right",
+      "program_order": 18,
+      "program_order_in_side": 18,
+      "gold_order": 21,
+      "gold_order_in_side": 21,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1716,
+        1036,
+        1735,
+        1083
+      ],
+      "box_halfpage_xyxy": [
+        732,
+        1036,
+        751,
+        1083
+      ],
+      "pred_text": "一夢海閣",
+      "han_count": 4,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__007",
+      "side": "right",
+      "program_order": 19,
+      "program_order_in_side": 19,
+      "gold_order": 12,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 2279,
+      "box_native_xyxy": [
+        1484,
+        911,
+        1707,
+        1088
+      ],
+      "box_halfpage_xyxy": [
+        500,
+        911,
+        723,
+        1088
+      ],
+      "pred_text": "比日小極、恆閉閣枯坐、託云養疴、\n聊逸文僨其實病不爲害也、顧近來\n段削下筆皴良病爲輩生平文品非\n高而睥睨一世、有煩王兗州所謂我\n腕有鬼而目有神者（目神眼高、腕\n鬼則手劣也）其視人人、旣鮮常意、\n已偶有作、亦增筋汗、故不如其已、\n一也、精神不屬、時或誤筆、期限\n迫促、轉成率爾、又憶有名公子之\n倫、捃得其後、敗名非虛、鬭笑爲俤\n二也、茲忽得一策、姑揀一二熟\n題、拾人牙慧、詆衆曉曉、雖不得譽、\n或冀少訪議耳、韓退之曰、大慚大好\n、小慚小好、慚之大小、我兼有之矣",
+      "han_count": 184,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__008",
+      "side": "right",
+      "program_order": 20,
+      "program_order_in_side": 20,
+      "gold_order": 13,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 2431,
+      "box_native_xyxy": [
+        1304,
+        911,
+        1482,
+        1089
+      ],
+      "box_halfpage_xyxy": [
+        320,
+        911,
+        498,
+        1089
+      ],
+      "pred_text": "題之熟者、莫過於說梅矣，三五日來\n混上報紙，幾無一無梅者，梅來而梁\n國視應、爲之改度、則吾文雖卑、或\n者附驥尾而彪乎、嗟乎、西抹東塗、\n阿婆老矣、託宋契於後生、附庸雲於\n優孟、又可以自悲也、汪容甫曰、桑\n筆備書俾優同黃、哀樂異趣、俛仰由\n人、惟以榮期二樂幸而爲男、差無床\n簷之尿耳、以言二藥、我與梅同、此\n外復何所異、則說梅之作、卽作孝標\n自序觀可也、",
+      "han_count": 141,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__012",
+      "side": "right",
+      "program_order": 21,
+      "program_order_in_side": 21,
+      "gold_order": 14,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 2554,
+      "box_native_xyxy": [
+        1236,
+        911,
+        1302,
+        1090
+      ],
+      "box_halfpage_xyxy": [
+        252,
+        911,
+        318,
+        1090
+      ],
+      "pred_text": "我識梅以遜清宦統庚戌、才十許齡\n耳、而慧出其側、顧其時初寓歇於文\n明園．戲份自八弔至二十弔、（二十\n弔者、當制錢二千文、惜非臻元名品",
+      "han_count": 55,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__001",
+      "side": "right",
+      "program_order": 22,
+      "program_order_in_side": 22,
+      "gold_order": 15,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 2674,
+      "box_native_xyxy": [
+        1431,
+        1094,
+        1746,
+        1275
+      ],
+      "box_halfpage_xyxy": [
+        447,
+        1094,
+        762,
+        1275
+      ],
+      "pred_text": "、不足當丹翁一盼也。）戲目率爲祭\n江彩球數勸、戲碼極前、都中論尙杉\n劇無數及之者，惟其人恂恂無習氣、\n好學、頗耽翰墨、則公論也、一開稍習\n畫、特我未見之、雜報載其畫滯陽送\n別圖、及題畫一絕、當時曾和其酬玉\n二十首、然亦未審是否親筆、辛亥\n出都前數月、梅已劣能自振、慚與\n金麻鳳卿配二進宮、特其時金王名\n盛、年輩略前、其與配歲、尙含提溜\n後進之意、非如今日之鳳卿、依梅作\n計比矣梅得名與民國紀元俱、故梅\n實民國之偉人也、茲已勝譽中外、雖\n間有非議、斷不能掩、幸蓮兒之爲運\n闊一至此哉、嘗論觀劇心理、評戲旣\n爲藝術、而選色又屬審美、梅藝得名\n士劇本佐之、已足空前、而審美又膚\n凡人天性、風靡一世、固無足怪、視\n梅花所謂「可憐爾我不如他」此噗又\n當爲吾人所同也、",
+      "han_count": 268,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__002",
+      "side": "right",
+      "program_order": 23,
+      "program_order_in_side": 23,
+      "gold_order": 16,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 2938,
+      "box_native_xyxy": [
+        1240,
+        1096,
+        1428,
+        1274
+      ],
+      "box_halfpage_xyxy": [
+        256,
+        1096,
+        444,
+        1274
+      ],
+      "pred_text": "開易五識梅、以羅瘦公之介、數造諸\n而後得之、名士不值錢不如名伶、於\n此可見、我於此大可做之、特生平僻\n性、不添熱竈、梅初次來、聲譽尙不\n如今、汪蘭泉編梅陵集、我曾以一序\n一詞投之、幷以小影一枚附寄、而報\n端亦時見我說梅之作、亡友殿子、尤\n盛道梅、有詩、我亦集放翁詩作三絕\n句答之、三三次來雖聲光復炳、而在\n我視之已爲甚囂塵上、絕口不談矣、\n然梅劇在上海演者，則始終未一寓\n目也、",
+      "han_count": 155,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__003",
+      "side": "right",
+      "program_order": 24,
+      "program_order_in_side": 24,
+      "gold_order": 17,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 3024,
+      "box_native_xyxy": [
+        1041,
+        909,
+        1180,
+        1089
+      ],
+      "box_halfpage_xyxy": [
+        57,
+        909,
+        196,
+        1089
+      ],
+      "pred_text": "象形泉母考西周上面背鑄金字畫邊。\n綠鑄朱斑兼碧暈瑤光寶氣世無備\n周漆金西周大泉、高約四寸、橫約五\n寸、厚分許、文曰西周、而皆鑄金、\n頂有小鑽、下有圓孔、上圓下三足、\n作圓形、斑鑄厚潤、且藍綠朱白四\n色、斑爛猩猩、無與倫比、按周鑄火\n泉、謂之泉母、蓋以之權子也、此項",
+      "han_count": 107,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__023",
+      "side": "right",
+      "program_order": 25,
+      "program_order_in_side": 25,
+      "gold_order": 26,
+      "gold_order_in_side": 26,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1183,
+        958,
+        1221,
+        1270
+      ],
+      "box_halfpage_xyxy": [
+        199,
+        958,
+        237,
+        1270
+      ],
+      "pred_text": "譯齊雜詩（十）",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__right__029",
+      "side": "right",
+      "program_order": 26,
+      "program_order_in_side": 26,
+      "gold_order": 18,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 3134,
+      "box_native_xyxy": [
+        1100,
+        1095,
+        1174,
+        1274
+      ],
+      "box_halfpage_xyxy": [
+        116,
+        1095,
+        190,
+        1274
+      ],
+      "pred_text": "有鑄、正符作權之用、古泉字作小\n、又與此合、且周之無鎬、有西周之\n稱、此作西周、當是製於歷鎬者、小\n準錢有東西周、西周篆文與北同、當",
+      "han_count": 53,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__018",
+      "side": "left",
+      "program_order": 27,
+      "program_order_in_side": 1,
+      "gold_order": 27,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 3195,
+      "box_native_xyxy": [
+        516,
+        138,
+        924,
+        159
+      ],
+      "box_halfpage_xyxy": [
+        516,
+        138,
+        924,
+        159
+      ],
+      "pred_text": "三版民國四年九月廿一日\n會社定期日",
+      "han_count": 16,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__024",
+      "side": "left",
+      "program_order": 28,
+      "program_order_in_side": 2,
+      "gold_order": 49,
+      "gold_order_in_side": 23,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        325,
+        135,
+        470,
+        156
+      ],
+      "box_halfpage_xyxy": [
+        325,
+        135,
+        470,
+        156
+      ],
+      "pred_text": "日三初月三年申庚",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__002",
+      "side": "left",
+      "program_order": 29,
+      "program_order_in_side": 3,
+      "gold_order": 28,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 3456,
+      "box_native_xyxy": [
+        445,
+        173,
+        847,
+        351
+      ],
+      "box_halfpage_xyxy": [
+        445,
+        173,
+        847,
+        351
+      ],
+      "pred_text": "第八凹，喂撮合威壓平民\n張三丰笑道、你這人好生性急，兄弟\n的話、還不曾說得完呢，因爲這件事\n實在要倚仗關翁，所以才斗膽過來\n來煩，蘭軒扭頭問道，這又奇了、兄\n弟面前那幾個小婢，都是大人會探\n見過的，總該沒有人可以入選、張三\n丰笑道、愈說愈遠了、我只問蘭翁若\n裏、可有一個侯隱沒有、蘭軒想了想\n、說道、哦、俟標麼、他本是個捕快頭\n兒、兄弟到任、將他提拔起來、做了\n警捕隊隊長、這人也還伶俐、大人問\n他則甚、張三丰拍手笑道、這就一點\n兒不錯了、他的家眷，就住在兄弟\n宅後，他有個妹子、姿色很好，兄弟\n與其着別人前去接洽、不如從自來\n求蘭翁、蘭翁以本官之威權、作兄弟\n之撮合，那是沒有不成功的道理、俞\n蘭軒聽到這裏、方才明白、不由將張\n三丰望了望、笑着說道、大人真是算\n無遺策、兄弟佩服極了、說完這話\n、便高高的提着喉嚨、喊了一聲，來\n呀，當時便跑人幾個家人、垂手站\n着、蘭軒又道、你們替我出去、傳我\n的話、叫那俠標上來、張大人有話同",
+      "han_count": 337,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__003",
+      "side": "left",
+      "program_order": 30,
+      "program_order_in_side": 4,
+      "gold_order": 29,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 3736,
+      "box_native_xyxy": [
+        435,
+        356,
+        928,
+        536
+      ],
+      "box_halfpage_xyxy": [
+        435,
+        356,
+        928,
+        536
+      ],
+      "pred_text": "他講……那幾個家人，答應了幾個是\n，如飛的便下去了，此處蘭軒又陪着\n張三丰說着閒話，不多一會，果然那\n侯標已從廓下，惻惻的走入花廳、\n向本官請平安，隨即又向着張三丰\n請安，張三丰堆下滿臉笑容，正待開\n口，又覺得不很好意思，便向蘭軒努\n了努嘴，說就請關翁同他講一講罷。\n蘭軒便笑着將適才的話、告訴了侯\n標一遍，只見侯標將臉苦得一苦，重\n行向蘭軒打了一個扦兒，壁直直的\n站着說道，承張大人恩典，要妹子\n前去伏侍，這是再好不過的了，但有\n一件，我那妹子，自幼兒沒了爹媽，\n性情是縱容慣了，輕易不肯聽我們\n哥嫂的話，平時察看他的口氣，都想\n將來嫁給一個少年，……說到此又怔\n了怔，忙改口說道、像張大人這般年\n紀，原算不得過老，況且他老人家頗\n養得好，在小的們單去，原也像二三\n十歲的光景，不幸大人的公館，又離\n小的家庭不遠，保不住妹子不曾偷\n瞧過大人、萬一的此時擅自允許\n了老爺，妹子再不識好歹，不肯過來\n伏侍大人那時候小的們難以分說，\n不是一重罪，加上兩重罪嗎，所以甯\n可在這個當兒爲難，免得後來多費\n唇舌，至於錢數多寡張大人多賞小\n的，是小的的造化、便是不賞小的、\n小的也斷斷不敢爭論呢、未完",
+      "han_count": 411,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__010",
+      "side": "left",
+      "program_order": 31,
+      "program_order_in_side": 5,
+      "gold_order": 30,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 4084,
+      "box_native_xyxy": [
+        222,
+        169,
+        393,
+        346
+      ],
+      "box_halfpage_xyxy": [
+        222,
+        169,
+        393,
+        346
+      ],
+      "pred_text": "第四章 莽風塵書劍辭家\n虎臣起身道、我們到外邊吃飯去罷、\n湘秋道、也好，靈芝笑道、慢着、貝途\n是難得來的、你也要動身了、今天\n就在這裏吃頓便飯、不過沒什麼吃\n的、現在大暑天裏、外邊館子也不潔\n凈、倒是在這裏吃的好，說着叫過阿\n銀來、低低的說了幾句，阿銀便走出\n去、分付去了、湘秋倒也不好攔他、\n虎臣是不會說話的、更不管這些、轉\n自口裏吟哦着，在外衣袋裏、掏出一",
+      "han_count": 147,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__026",
+      "side": "left",
+      "program_order": 32,
+      "program_order_in_side": 6,
+      "gold_order": 50,
+      "gold_order_in_side": 24,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        393,
+        229,
+        433,
+        528
+      ],
+      "box_halfpage_xyxy": [
+        393,
+        229,
+        433,
+        528
+      ],
+      "pred_text": "陽狂檻錄 (一) (五)\n鶴雛",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__006",
+      "side": "left",
+      "program_order": 33,
+      "program_order_in_side": 7,
+      "gold_order": 31,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 4215,
+      "box_native_xyxy": [
+        219,
+        353,
+        386,
+        531
+      ],
+      "box_halfpage_xyxy": [
+        219,
+        353,
+        386,
+        531
+      ],
+      "pred_text": "個套藍哥窩的鼻烟壺來、倒了些烟、\n放在鼻子邊、聞了幾下、笑道、有趣\n有趣、湘秋、你的詠福、果然不錯、要\n是我做了你、也决不願意到杭州去\n了、湘秋笑道、不用說了、你是决不\n會像我一樣的、你終天價捧着一部\n豐塵印譜、幾而唐鏡、一個癸父朋、\n便是你的清麗、我也不來羨慕你、你\n也犯不上來學我呀、說得大家一笑\n、不一會、菜已罷好，騾芝過來斟了",
+      "han_count": 135,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__001",
+      "side": "left",
+      "program_order": 34,
+      "program_order_in_side": 8,
+      "gold_order": 32,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 4399,
+      "box_native_xyxy": [
+        590,
+        542,
+        922,
+        721
+      ],
+      "box_halfpage_xyxy": [
+        590,
+        542,
+        922,
+        721
+      ],
+      "pred_text": "盃酒、請他們坐下，自已也就打\n坐下了，虎臣舉起盃子、接連喝\n了三五盃，嫌這盃子太小、叫換過一\n個玻璃盃來、像喝皮酒似的、咕嘟嘟\n又乾了一盃、方才放下盃子、說道、\n爽快、湘秋、你要走了、你這一到杭\n州、不驕得又要怎樣的關法、我預備\n着聽你的把戲罷、但是我告訴你、你\n到杭州有三個人、你不可以不去認\n誰認識他、湘秋笑道、是那一個呢、\n你且說來、虎臣道第一個人、就是我\n方才說的那黃昏和尚、你道那人是\n誰、就是三年前鼎鼎大名的張緊霜、\n這位先生奇才博學、無所不能、做的\n好一手六朝文、詩詞歌賦、無一不佳\n、寫的好一筆魏碑、畫品在石濤黃鶴\n之上、又能篆刻、那幾方漢印、我也\n要退避三舍、却還精於音律、引商刻\n羽、超超无著、可以算得一個全才了\n、現在專意內典、做了和尚、這個人\n你是不可不認識的、說罷、又乾了一",
+      "han_count": 285,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__000",
+      "side": "left",
+      "program_order": 35,
+      "program_order_in_side": 9,
+      "gold_order": 33,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 4715,
+      "box_native_xyxy": [
+        596,
+        726,
+        917,
+        904
+      ],
+      "box_halfpage_xyxy": [
+        596,
+        726,
+        917,
+        904
+      ],
+      "pred_text": "大盃，湘秋笑道、這位先生、我是久\n聞大名、筆墨見過不少了、却還沒會\n面過、這回就請你介紹何如、虎臣道\n、你聽我說呢、那第二個却是一位老\n前輩、是竹西人氏、現在僑寓杭州、\n此公姓趙名家貽、號鸞翁的便是、湘\n秋聽了點點頭道、曉得曉得、原來此\n公、現在也在杭州麼、我却是十年前\n在京師會過、那時承他不棄、也還看\n得我起、列諸忘年之交、如今倒有好\n些時不和他通訊了、虎臣道、說起那\n趙鸞翁先生、我倒又記起他的故事\n來了、這位先生是少年名士、二十多\n歲上便鄉會聯挾、硬要殿試了、他寫\n的一筆顏魯公、放到白摺殿卷上去\n却有點蟠屈曲折、不對路數、他老先\n生倒也不以爲意、等到殿試那天、一\n般的揮毫疾書、交卷出來、却每字總\n要溢出格外、別人聽見了、總以爲是\n他要知了一聲的了、（未完）",
+      "han_count": 274,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__015",
+      "side": "left",
+      "program_order": 36,
+      "program_order_in_side": 10,
+      "gold_order": 34,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 4891,
+      "box_native_xyxy": [
+        470,
+        549,
+        528,
+        718
+      ],
+      "box_halfpage_xyxy": [
+        470,
+        549,
+        528,
+        718
+      ],
+      "pred_text": "日者覿鯛天蟾、頹卿出瑪、一客曰\n「此二狀子出台矣、蓋以錢有逢二\n必默之說也、余喜其言、戲爲賦",
+      "han_count": 38,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__020",
+      "side": "left",
+      "program_order": 37,
+      "program_order_in_side": 11,
+      "gold_order": 48,
+      "gold_order_in_side": 22,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        535,
+        588,
+        576,
+        896
+      ],
+      "box_halfpage_xyxy": [
+        535,
+        588,
+        576,
+        896
+      ],
+      "pred_text": "逢二必獸賦并序\n(先生馬三)",
+      "han_count": 11,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__013",
+      "side": "left",
+      "program_order": 38,
+      "program_order_in_side": 12,
+      "gold_order": 35,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 4933,
+      "box_native_xyxy": [
+        376,
+        539,
+        467,
+        717
+      ],
+      "box_halfpage_xyxy": [
+        376,
+        539,
+        467,
+        717
+      ],
+      "pred_text": "惟仲春之二月兮、實天時之太愆、降\n不慈於人間兮、賦可掬之難容、豈聰\n明之不容有兩兮、必遏其次、夫何\n眷彼伯氏兮、靈秀獨鍾、仲尼明聖兮\n、不聞有兄、薛蟠號霸兮、千載難逢、",
+      "han_count": 68,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__005",
+      "side": "left",
+      "program_order": 39,
+      "program_order_in_side": 13,
+      "gold_order": 36,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 5021,
+      "box_native_xyxy": [
+        380,
+        723,
+        526,
+        899
+      ],
+      "box_halfpage_xyxy": [
+        380,
+        723,
+        526,
+        899
+      ],
+      "pred_text": "』或以二之爲言、非有次第、同時並\n列、厥數爲二、』不觀夫喪家出殯兮、\n方相方弼、巍然而驅兮、使人戰慄、\n俗或論之曰默兮、實則中空而紙其\n質、此特偶像之雅號兮、惟生人乃不\n可必、』噫吁嘻、由前之說、則武侯重\n光爲反常、由後之說、則伯夷叔齊皆\n不才、吾何爲而羨夫馬純上兮、自馳\n曰二、將冀天之降福兮、必取乎默、",
+      "han_count": 121,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__019",
+      "side": "left",
+      "program_order": 40,
+      "program_order_in_side": 14,
+      "gold_order": 37,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 5090,
+      "box_native_xyxy": [
+        333,
+        576,
+        368,
+        746
+      ],
+      "box_halfpage_xyxy": [
+        333,
+        576,
+        368,
+        746
+      ],
+      "pred_text": "梅蘭芳之研究 (四)",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__025",
+      "side": "left",
+      "program_order": 41,
+      "program_order_in_side": 15,
+      "gold_order": 51,
+      "gold_order_in_side": 25,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        329,
+        821,
+        368,
+        854
+      ],
+      "box_halfpage_xyxy": [
+        329,
+        821,
+        368,
+        854
+      ],
+      "pred_text": "(醫小)",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__007",
+      "side": "left",
+      "program_order": 42,
+      "program_order_in_side": 16,
+      "gold_order": 38,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 5147,
+      "box_native_xyxy": [
+        215,
+        537,
+        326,
+        715
+      ],
+      "box_halfpage_xyxy": [
+        215,
+        537,
+        326,
+        715
+      ],
+      "pred_text": "說到改良舊戲、這裏頭要分爲兩層、\n一規則、二情節、旣指皮黃爲舊戲、\n似乎於皮黃戲的規則、是不能貶改\n的、既然要更改、那就不得謂之爲皮\n黃、梅蘭芳所排的這些戲、說他是皮\n黃、可是於皮黃規則、破壞了不少、\n說他是自創一格、可是還在那裏唱",
+      "han_count": 96,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__009",
+      "side": "left",
+      "program_order": 43,
+      "program_order_in_side": 17,
+      "gold_order": 39,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 5244,
+      "box_native_xyxy": [
+        212,
+        722,
+        321,
+        898
+      ],
+      "box_halfpage_xyxy": [
+        212,
+        722,
+        321,
+        898
+      ],
+      "pred_text": "西皮二黃、這種辦法，最能朦世、所\n以歟迎他的很多、什麼緣故呢、舊戲\n裏，一句有一句之啞調、一字有一\n字之念法、旁至排場身段說白傳神、\n各有家數、都成規則、略爲錯誤、人\n人得而指摘、這些新排的戲、他就錯\n了場子、忘了詞句、人家也不知道、",
+      "han_count": 94,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__004",
+      "side": "left",
+      "program_order": 44,
+      "program_order_in_side": 18,
+      "gold_order": 40,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 5365,
+      "box_native_xyxy": [
+        742,
+        909,
+        914,
+        1086
+      ],
+      "box_halfpage_xyxy": [
+        742,
+        909,
+        914,
+        1086
+      ],
+      "pred_text": "違背了皮黃的規則、還可以說我這\n是改良、現在這個時代、什麼都要有\n新思想、這些趨時的人、固然是樣樣\n都是新的好、那些過時的人、恐怕人\n家說他是老腐敗、心裏不大以爲然、\n還不敢說不好、於是乎這位梅老板、\n總算朦世朦出去了、至於情節上、現\n在有人說、舊戲裏的情節、多與現\n代的思潮不合、都要改良、這唱戲本\n是演古、不過是在歷史上取材料、要\n說戲裏的情節舊了、不合時宜、請問",
+      "han_count": 153,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__008",
+      "side": "left",
+      "program_order": 45,
+      "program_order_in_side": 19,
+      "gold_order": 41,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 5506,
+      "box_native_xyxy": [
+        741,
+        1092,
+        913,
+        1275
+      ],
+      "box_halfpage_xyxy": [
+        741,
+        1092,
+        913,
+        1275
+      ],
+      "pred_text": "一部二十四史上的形跡，能合乎現\n代思潮的狠少，難道說史書也要改\n良嗎，不過是把那些滯於荒謬、炒\n學浮穢、同取材於小說那些無理取\n關的、改改罷了、梅蘭芳的新戲、固\n然是說不到那有益世道、改良社會\n上去、諸如天女瑤娥龐姑林黛玉、晴\n雯這一流人物、只怕還不如舊戲裏\n的、王春娥王寶川、是有點主義的、\n更不配說那改良兩個字、",
+      "han_count": 133,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__021",
+      "side": "left",
+      "program_order": 46,
+      "program_order_in_side": 20,
+      "gold_order": 42,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 5575,
+      "box_native_xyxy": [
+        676,
+        909,
+        714,
+        1084
+      ],
+      "box_halfpage_xyxy": [
+        676,
+        909,
+        714,
+        1084
+      ],
+      "pred_text": "春江花事(絕老)",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__011",
+      "side": "left",
+      "program_order": 47,
+      "program_order_in_side": 21,
+      "gold_order": 43,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 5621,
+      "box_native_xyxy": [
+        510,
+        906,
+        668,
+        1082
+      ],
+      "box_halfpage_xyxy": [
+        510,
+        906,
+        668,
+        1082
+      ],
+      "pred_text": "▲大新街久安里二弄的人口、向無\n電燈、近又有許多木箱、置在兩旁、\n只容一部人力車進出、黑漆漆的、非\n常冷靜、雖有看弄巡捕、狠難得去巡\n還，昨夕（二十號）十點半鐘，商一弄\n的林月臨、有一個阿八姐，來探望親\n人、經過二弄，闖出一團，搶去金押\n髮一支、價值三十八元、雖經相囑追\n尋、匪已遠逃、不知去向、寄語一般\n婦女、大家小心爲是、（癡",
+      "han_count": 130,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__012",
+      "side": "left",
+      "program_order": 48,
+      "program_order_in_side": 22,
+      "gold_order": 44,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 5903,
+      "box_native_xyxy": [
+        208,
+        902,
+        507,
+        1080
+      ],
+      "box_halfpage_xyxy": [
+        208,
+        902,
+        507,
+        1080
+      ],
+      "pred_text": "▲同春坊客串蠙的妹子客串紅、唱\n上天台、一氣呵成，眞不容易，就是\n他的拉胡琴的呌四寶、也是個能手\n、古人所說的、「工力悉數」一句話、\n是他們天造地設一個賭語、新近有\n個蘇登丞相、替客串紅點大蠟燭、這\n是窩子裏的常事、不過這裏頭有些\n小曲折、說出來也很好頑、客串紅\n本同姊夫周三、狠接近的，外間盛傳\n、周三曾經一箭射過雙鴨、此說雖沒\n有證據、却暗含着呂東萊所說的「理\n之所必無、情之所或有」的兩句話、\n那一晚薩登丞相提議點大蠟燭、老\n鶉歔正顏厲色道、大人不比尋常人、\n我們不敢說說、阿媛曾經人道、但是\n始終旣有一回、不能脫瞭如指掌、還\n是個一知半解的門外漢哩、本要一\n千二百塊代價、現在只要八百塊足\n矣、薩登丞相一諾無辭、就一手交錢",
+      "han_count": 260,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__016",
+      "side": "left",
+      "program_order": 49,
+      "program_order_in_side": 23,
+      "gold_order": 45,
+      "gold_order_in_side": 19,
+      "gold_char_pos": 6004,
+      "box_native_xyxy": [
+        609,
+        1091,
+        720,
+        1271
+      ],
+      "box_halfpage_xyxy": [
+        609,
+        1091,
+        720,
+        1271
+      ],
+      "pred_text": "一手交貨、成就了遠注買賣、回頭\n有人說出八百塊錢去挨城門、有些\n不上算、滿登災相說、他們不說實話\n、是當我瘟生、他們肯把實在情形吿\n訴我、畢竟我是個老白相、一比沒有\n吃虧、討這種便宜的人、一時恐怕賺\n得第二個龍、",
+      "han_count": 88,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__017",
+      "side": "left",
+      "program_order": 50,
+      "program_order_in_side": 24,
+      "gold_order": 46,
+      "gold_order_in_side": 20,
+      "gold_char_pos": 6151,
+      "box_native_xyxy": [
+        382,
+        1088,
+        605,
+        1268
+      ],
+      "box_halfpage_xyxy": [
+        382,
+        1088,
+        605,
+        1268
+      ],
+      "pred_text": "▲馬帘里王寶寶、就是從前的叔蘭、\n同一個客人叫蘇二的要好、有一晚、\n蘇二的妻子、跑到王寶寶生意上、却\n巧王寶寶同蘇二、到丹桂第一台間\n賭宵夜館吃東西去了、沒有帶着、那\n蘇妻就呆呆的立在大新街上候着、\n其時已經二句多鐘、等到將近三點、\n蘇二同王寶寶雙雙攜手的來了、蘇\n妻這一酸、比較吃梅子還利害些、大\n哭大跳、甚至於口口聲聲說、要死在\n他丈夫面前、絶了許多人的勸解、才\n逼着男人同走、其實何苦、越是這樣\n鬧醋勁、越把蘇一同王寶寶的情愛\n固結起來、",
+      "han_count": 185,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_0135_1920-04-21_0002to0003__left__014",
+      "side": "left",
+      "program_order": 51,
+      "program_order_in_side": 25,
+      "gold_order": 47,
+      "gold_order_in_side": 21,
+      "gold_char_pos": 6297,
+      "box_native_xyxy": [
+        206,
+        1086,
+        380,
+        1265
+      ],
+      "box_halfpage_xyxy": [
+        206,
+        1086,
+        380,
+        1265
+      ],
+      "pred_text": "▲天香別墅老五、現在是改名靜姝\n了、他從前有個吃海關飯的客人姓\n張、同他狠要好、七鑽八窩、被姓張\n欠了一酒八和、七輛案差、一黃一寓\n廿三塊、老五當時也不放在心上、不\n料姓張的、忽然討了花如玉老四閨\n去、租一所小房子在皮門路、老五知\n道了大惱、這幾天、步步餬討這一漁\n欵子、如果姓張的再不拿出來、一方\n面寫外國信給洋人、一方面登報索\n討、要出盡姓張的醜哩、",
+      "han_count": 147,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    }
+  ]
+}

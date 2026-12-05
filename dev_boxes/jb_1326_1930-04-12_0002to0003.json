@@ -1,0 +1,1383 @@
+{
+  "schema_version": "1.0",
+  "spread_id": "jb_1326_1930-04-12_0002to0003",
+  "split": "dev",
+  "era": "1930",
+  "issue_seq": "1326",
+  "issue_date": "1930-04-12",
+  "page_numbers": [
+    2,
+    3
+  ],
+  "page_reading_order": [
+    "right",
+    "left"
+  ],
+  "image": {
+    "native_wh": [
+      3000,
+      2127
+    ],
+    "gutter_x": 1524,
+    "halfpages": {
+      "left": {
+        "wh": [
+          1536,
+          2127
+        ],
+        "x_offset": 0
+      },
+      "right": {
+        "wh": [
+          1488,
+          2127
+        ],
+        "x_offset": 1512
+      }
+    },
+    "files": {
+      "spread": "jb_1326_1930-04-12_0002to0003__spread.jpg",
+      "left": "jb_1326_1930-04-12_0002to0003__left.png",
+      "right": "jb_1326_1930-04-12_0002to0003__right.png"
+    }
+  },
+  "metrics": {
+    "page_nls": 33.24,
+    "oracle_order_upper_bound_nls": 61.17,
+    "order_gap_pp": 27.93,
+    "char_bag_recall": 87.6,
+    "char_bag_precision": 92.04,
+    "char_bag_f1": 89.77
+  },
+  "notes": [
+    "Left side, program_order_in_side 26: pred_text is a HALLUCINATION (fluent modern-era administrative text that does not appear on the 1930 page). It is kept verbatim for honesty; exclude it from any visual."
+  ],
+  "n_boxes": 53,
+  "boxes": [
+    {
+      "box_id": "hp_v3__jb_1326_1930-04-12_0002to0003__right__000",
+      "side": "right",
+      "program_order": 1,
+      "program_order_in_side": 1,
+      "gold_order": 25,
+      "gold_order_in_side": 25,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2589,
+        408,
+        2647,
+        544
+      ],
+      "box_halfpage_xyxy": [
+        1077,
+        408,
+        1135,
+        544
+      ],
+      "pred_text": "雄婦人",
+      "han_count": 3,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__003",
+      "side": "right",
+      "program_order": 2,
+      "program_order_in_side": 2,
+      "gold_order": 1,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 129,
+      "box_native_xyxy": [
+        2026,
+        326,
+        2588,
+        575
+      ],
+      "box_halfpage_xyxy": [
+        514,
+        326,
+        1076,
+        575
+      ],
+      "pred_text": "泰西文字、分男女兩性甚嚴、某\n夫人精通華語、一日、言及牝狗\n、忽忘牝字、竟呼爲「女人狗」、\n聞者大詫、某文豪留學法蘭西、\n欲市母雞、僅記鷄蛋之名、乃往\n肆求「蛋之娘」而終得之、白黨\n帥將鄂口白君、近得美國郵寄\n報紙、偶揭梅蘭芳象、大書「中\n國仰袖之雄婦人」、吾情遽聞此\n雄婦人二字、故覺新穎、惟巾幗\n男子、鬚眉婦人、種種嘉名、得\n無微爲免廢而設、雖然、觀美報署\n此頭銜之旨趣、未始不涉調諢、\n其實吾國所謂美人、婦人之名\n也、而美國又近似合衆婦人之\n國矣、以彼兩性而一性之國、無\n惑疑梅爲一性而兩性之人戲賦\n浣溪紗小詞、不啻代梅報瓊云、\n生小風情比國花正須兩性美人。\n論美人全可按中華。無分緣陰\n能結子何需玉樹不宜家衛之娘\n卽蛋之姪",
+      "han_count": 255,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__005",
+      "side": "right",
+      "program_order": 3,
+      "program_order_in_side": 3,
+      "gold_order": 10,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 979,
+      "box_native_xyxy": [
+        2543,
+        593,
+        2668,
+        868
+      ],
+      "box_halfpage_xyxy": [
+        1031,
+        593,
+        1156,
+        868
+      ],
+      "pred_text": "口上海會計師公會、現有會員一百\n十四五人、擬做律師公會辦法、購地\n造屋爲新會所、先由同業募集萬元、\n推出江萬平潘序倫徐永祚等十委員\n、着手籌募、至少每人捐三十元（獅",
+      "han_count": 70,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__004",
+      "side": "right",
+      "program_order": 4,
+      "program_order_in_side": 4,
+      "gold_order": 11,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 1033,
+      "box_native_xyxy": [
+        2544,
+        872,
+        2664,
+        1147
+      ],
+      "box_halfpage_xyxy": [
+        1032,
+        872,
+        1152,
+        1147
+      ],
+      "pred_text": "□九日晨、特區法院訊問北京路紛\n擾案、有北京大戲院俄羅斯少年招\n待十餘人到堂作證、共乘一汽車往、\n捕房律師因驗屍時屆、請令證人到\n驗屍塲、於是蜂擁向麥倫路去、（江）",
+      "han_count": 68,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__018",
+      "side": "right",
+      "program_order": 5,
+      "program_order_in_side": 5,
+      "gold_order": 12,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 1077,
+      "box_native_xyxy": [
+        2468,
+        593,
+        2536,
+        1116
+      ],
+      "box_halfpage_xyxy": [
+        956,
+        593,
+        1024,
+        1116
+      ],
+      "pred_text": "汪精衛在港駁在滬駁",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_1326_1930-04-12_0002to0003__right__005",
+      "side": "right",
+      "program_order": 6,
+      "program_order_in_side": 6,
+      "gold_order": 13,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 1165,
+      "box_native_xyxy": [
+        2164,
+        593,
+        2471,
+        864
+      ],
+      "box_halfpage_xyxy": [
+        652,
+        593,
+        959,
+        864
+      ],
+      "pred_text": "汪精衛一與一動、近日頗爲人所注\n意、汪精衛毆胡適之論約法一文、早\n見於上海之某日報、而申報尙自香\n港發電、以南華報所載爲憑、汪精衛\n又有一電、謂近見中外各報、往往有\n電傳弟黨務政治等主張、茲特鄭重\n聲明、凡電報書函及論說等、均須有\n弟署名、弟始負責、報紙所載、每多\n非實、敝報警察爲荷云云、又署「齊\n字」、齊之翻目爲八號、而九日之某報\n已登載此電、申報電港訪員、亦電\n吿港報有此電、然則精衛在港乎、在\n滬乎、中宣部否認蔣汪接洽之說、謂",
+      "han_count": 179,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "qt_v3__jb_1326_1930-04-12_0002to0003__right__top__003",
+      "side": "right",
+      "program_order": 7,
+      "program_order_in_side": 7,
+      "gold_order": 14,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 1300,
+      "box_native_xyxy": [
+        2378,
+        902,
+        2464,
+        1148
+      ],
+      "box_halfpage_xyxy": [
+        866,
+        902,
+        952,
+        1148
+      ],
+      "pred_text": "揣測之詞、而汪與某記者談話、\n外間有經手右任之周旋、與蔣\n■萬國商團之彭司杯比賽後□",
+      "han_count": 35,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__020",
+      "side": "right",
+      "program_order": 8,
+      "program_order_in_side": 8,
+      "gold_order": 15,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 1373,
+      "box_native_xyxy": [
+        2015,
+        584,
+        2161,
+        861
+      ],
+      "box_halfpage_xyxy": [
+        503,
+        584,
+        649,
+        861
+      ],
+      "pred_text": "□八十五歲老翁樊樊山、現居北平、\n以傳作義涿州之役、守城不降、贈以\n時日、新收涿鹿七千人。百日燕南立\n大勳。十六年奪千百戰。英雄我愛伊\n將軍。親筆寫以贈之、傳擬答以駢體\n文云。",
+      "han_count": 71,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__010",
+      "side": "right",
+      "program_order": 9,
+      "program_order_in_side": 9,
+      "gold_order": 2,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 336,
+      "box_native_xyxy": [
+        1833,
+        299,
+        1936,
+        863
+      ],
+      "box_halfpage_xyxy": [
+        321,
+        299,
+        424,
+        863
+      ],
+      "pred_text": "自無線電發達以來、長\n波電已爲雷物、短波電\n保一拋物線之式、一電\n台所發電、在相當區域\n之內、他電台皆能一律\n接收、聞上海無線電管\n理局、在新闢設有稽查\n電台、晝夜查各電台之\n工作、無端銷耗電力、爲\n局令之所禁、前一月、蕪\n湖電台一發電生、在暇\n時與安慶電台分發電生",
+      "han_count": 109,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__017",
+      "side": "right",
+      "program_order": 10,
+      "program_order_in_side": 10,
+      "gold_order": 3,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 415,
+      "box_native_xyxy": [
+        1828,
+        869,
+        1903,
+        1143
+      ],
+      "box_halfpage_xyxy": [
+        316,
+        869,
+        391,
+        1143
+      ],
+      "pred_text": "久、經稽查電合收去、所言皆爲男女\n情話、如言「密斯溫許久不見与幾時\n請假可以相會」等等、又拍出一○○",
+      "han_count": 40,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__019",
+      "side": "right",
+      "program_order": 11,
+      "program_order_in_side": 11,
+      "gold_order": 5,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 595,
+      "box_native_xyxy": [
+        1761,
+        301,
+        1830,
+        668
+      ],
+      "box_halfpage_xyxy": [
+        249,
+        301,
+        318,
+        668
+      ],
+      "pred_text": "張載陽為編劇家",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__011",
+      "side": "right",
+      "program_order": 12,
+      "program_order_in_side": 12,
+      "gold_order": 6,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 644,
+      "box_native_xyxy": [
+        1587,
+        291,
+        1761,
+        500
+      ],
+      "box_halfpage_xyxy": [
+        75,
+        291,
+        249,
+        500
+      ],
+      "pred_text": "浙江張載賜將軍自卸甲歸\n田後、偶或往來於滬杭之\n間、各刊印善書、以廣流傳\n組織一樁關於法租界、所\n刊善書、如洞冥記爲小說\n體、所載多神仙故事、若訓\n女寶箴、如古之閨門女訓",
+      "han_count": 71,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__006",
+      "side": "right",
+      "program_order": 13,
+      "program_order_in_side": 13,
+      "gold_order": 7,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 707,
+      "box_native_xyxy": [
+        1582,
+        507,
+        1760,
+        715
+      ],
+      "box_halfpage_xyxy": [
+        70,
+        507,
+        248,
+        715
+      ],
+      "pred_text": "之類、而均取材於降乩諸\n仙之訓諭、有孟母仙姑、岳\n母仙姑、曾文正公夫人歐\n陽仙姑等訓婦女等詞、頗\n聞其刊印善書之資、不下\n萬金、曾爲同志等募集而\n來也、福將軍則除於刊印",
+      "han_count": 70,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__007",
+      "side": "right",
+      "program_order": 14,
+      "program_order_in_side": 14,
+      "gold_order": 8,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 793,
+      "box_native_xyxy": [
+        1577,
+        719,
+        1818,
+        928
+      ],
+      "box_halfpage_xyxy": [
+        65,
+        719,
+        306,
+        928
+      ],
+      "pred_text": "善書以外、更能編新劇、開\n其所編新劇、已不下數十\n齣、蓋以數日工夫、卽能編\n成一劇、非常敏捷、而其材\n料、則取諸於古傳奇院本、\n將其歌唱之詞、悉行刪去、\n而易之以通曉明瞭之白話\n、裝束亦不必從古、依照現\n在裝束而爲之、惟其劇本、\n必合於忠孝節義、勸人爲",
+      "han_count": 101,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__002",
+      "side": "right",
+      "program_order": 15,
+      "program_order_in_side": 15,
+      "gold_order": 9,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 890,
+      "box_native_xyxy": [
+        1581,
+        933,
+        1815,
+        1140
+      ],
+      "box_halfpage_xyxy": [
+        69,
+        933,
+        303,
+        1140
+      ],
+      "pred_text": "善之旨、蓋杭州有一天世\n界遊戲塲者、張載陽將軍\n爲其大股東、兼董事之職、\n張將軍每編成一劇、則令\n大世界之新劇部演之、而\n張將軍則自爲導演、故遇\n來杭州大世界之新劇部、\n恒有新編之白話劇、爲觀\n衆所歡迎者、皆張載陽將\n軍之功也、",
+      "han_count": 94,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_1326_1930-04-12_0002to0003__right__006",
+      "side": "right",
+      "program_order": 16,
+      "program_order_in_side": 16,
+      "gold_order": 16,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 1409,
+      "box_native_xyxy": [
+        2582,
+        1183,
+        2650,
+        1627
+      ],
+      "box_halfpage_xyxy": [
+        1070,
+        1183,
+        1138,
+        1627
+      ],
+      "pred_text": "美報之梅蘭芳象",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_v3__jb_1326_1930-04-12_0002to0003__right__011",
+      "side": "right",
+      "program_order": 17,
+      "program_order_in_side": 17,
+      "gold_order": 26,
+      "gold_order_in_side": 26,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        2586,
+        1661,
+        2639,
+        1682
+      ],
+      "box_halfpage_xyxy": [
+        1074,
+        1661,
+        1127,
+        1682
+      ],
+      "pred_text": "(倪天)",
+      "han_count": 2,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__008",
+      "side": "right",
+      "program_order": 18,
+      "program_order_in_side": 18,
+      "gold_order": 18,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 1484,
+      "box_native_xyxy": [
+        2508,
+        1157,
+        2581,
+        1717
+      ],
+      "box_halfpage_xyxy": [
+        996,
+        1157,
+        1069,
+        1717
+      ],
+      "pred_text": "梅蘭芳一行、在美演劇、美國報紙、\n以好奇之語批評、偶亦有皮冥陽秋、\n昨有人寄美報兩紙、一在梅之戲裝\n命布發見以來所未經見者耳、\n中父君來函、附四月一日天津大公\n報一紙、內載「今日的新聞梅蘭芳抵",
+      "han_count": 81,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-05-84d742d8cc795c",
+      "side": "right",
+      "program_order": 19,
+      "program_order_in_side": 19,
+      "gold_order": 17,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 1480,
+      "box_native_xyxy": [
+        2075,
+        1150,
+        2353,
+        1269
+      ],
+      "box_halfpage_xyxy": [
+        563,
+        1150,
+        841,
+        1269
+      ],
+      "pred_text": "象片上，書\n中國傾袖之\n維婦人（如\n圖）一書中\n國之傾袖婦\n人、是一男\n俗（如圖）\n可見美國人\n於梅之藝術\n、無所節會、\n唯異其男扮\n女裝、爲哥",
+      "han_count": 52,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__014",
+      "side": "right",
+      "program_order": 20,
+      "program_order_in_side": 20,
+      "gold_order": 19,
+      "gold_order_in_side": 19,
+      "gold_char_pos": 1586,
+      "box_native_xyxy": [
+        2592,
+        1728,
+        2640,
+        2001
+      ],
+      "box_halfpage_xyxy": [
+        1080,
+        1728,
+        1128,
+        2001
+      ],
+      "pred_text": "謂梅尙在芝加哥出演、迷離撰朔、亦\n堪發一噓者、",
+      "han_count": 19,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__016",
+      "side": "right",
+      "program_order": 21,
+      "program_order_in_side": 21,
+      "gold_order": 20,
+      "gold_order_in_side": 20,
+      "gold_char_pos": 1655,
+      "box_native_xyxy": [
+        2351,
+        1724,
+        2588,
+        1997
+      ],
+      "box_halfpage_xyxy": [
+        839,
+        1724,
+        1076,
+        1997
+      ],
+      "pred_text": "■光華火油公司協理顧子言君、勸\n任爲福建財政廳長兼財部特派員、\n昨已乘輪履新、（華）\n■上海拉胡琴先生之團體金石聯益\n會某派、控趙祖慰律師、聲請交還帳\n簿一案、十一日開審、趙控公會請求\n追儉公費案、則審期尚未排定、（方）\n洋莊皮黃",
+      "han_count": 93,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__015",
+      "side": "right",
+      "program_order": 22,
+      "program_order_in_side": 22,
+      "gold_order": 21,
+      "gold_order_in_side": 21,
+      "gold_char_pos": 1750,
+      "box_native_xyxy": [
+        2067,
+        1710,
+        2344,
+        1991
+      ],
+      "box_halfpage_xyxy": [
+        555,
+        1710,
+        832,
+        1991
+      ],
+      "pred_text": "不佞在十年前、於梅時有指摘、以其\n爲中國舊有之普通戲劇也，故不揣\n固陋而月旦之、昨讀丹谿「梅蘭芳遊\n美成功」大文、謂不佞將有五月抗城\n落花、西望長安之說、其實則吾愚敢\n、慚愧呀慚愧、蓋美國人雖能俯略東\n方之藝術、而不佞却不懂洋莊之皮\n黃、六合之外、存而不論，吾於洋莊\n皮黃亦然、書之古董、銷洋莊者、只\n可以外人好惡爲從途，丹谿以爲何\n如、雖然、外人果好之乎、是亦一疑\n問也、（隱公）",
+      "han_count": 155,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__001",
+      "side": "right",
+      "program_order": 23,
+      "program_order_in_side": 23,
+      "gold_order": 4,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 519,
+      "box_native_xyxy": [
+        1855,
+        1150,
+        2069,
+        1424
+      ],
+      "box_halfpage_xyxy": [
+        343,
+        1150,
+        557,
+        1424
+      ],
+      "pred_text": "○○○八凡無數、八八者、通用電碼\n之「接吻」義、如OK之爲知道了、一\n○○○○○八八者、卽千萬歲之接\n吻也」後經總局向蕪湖安徽兩局查\n明、兩駿電牛皆罰去二日薪水、唯聞\n人言、中國全國電台、只崇明電台有\n女職員二人、故上述之兩生、皆爲男\n職員、其中一人、係代女友拍電、一\n說兩生均係遊戲、非有所爲、電台中",
+      "han_count": 114,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_1326_1930-04-12_0002to0003__right__016",
+      "side": "right",
+      "program_order": 24,
+      "program_order_in_side": 24,
+      "gold_order": 22,
+      "gold_order_in_side": 22,
+      "gold_char_pos": 1867,
+      "box_native_xyxy": [
+        1992,
+        1508,
+        2055,
+        1880
+      ],
+      "box_halfpage_xyxy": [
+        480,
+        1508,
+        543,
+        1880
+      ],
+      "pred_text": "記自西伯利亞踈者",
+      "han_count": 8,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__012",
+      "side": "right",
+      "program_order": 25,
+      "program_order_in_side": 25,
+      "gold_order": 23,
+      "gold_order_in_side": 23,
+      "gold_char_pos": 1950,
+      "box_native_xyxy": [
+        1850,
+        1434,
+        1990,
+        1983
+      ],
+      "box_halfpage_xyxy": [
+        338,
+        1434,
+        478,
+        1983
+      ],
+      "pred_text": "自西伯利亞鐵路通行後、由歐洲至中國、爲程値十有四百、遇迅疾時、從\n巴黎至北京、不過十二日、而在西伯利亞鐵路中、則占去九日、除他日流\n行中德飛航以外、在陸地上、可謂歐亞間是捷之途矣、有友自柏林歸國、\n循此路而行、盛稱其便捷、而旅費亦極廉、自德至俄境爲二等車、經蘇俄\n至中國爲三等車、合計不過四百馬克、在金價未漲時、僅合華幣一百數十\n元耳、惟行旅所苦者、則經蘇俄時、搜檢之嚴、無出其右、不但脫帶去煙、",
+      "han_count": 168,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__right__009",
+      "side": "right",
+      "program_order": 26,
+      "program_order_in_side": 26,
+      "gold_order": 24,
+      "gold_order_in_side": 24,
+      "gold_char_pos": 2145,
+      "box_native_xyxy": [
+        1573,
+        1594,
+        1849,
+        1981
+      ],
+      "box_halfpage_xyxy": [
+        61,
+        1594,
+        337,
+        1981
+      ],
+      "pred_text": "□且將卸裾解機、凡衣縫中每一裝積、皆須審覈、\n蓋防旅客之携有盧布也、因蘇俄境內之盧布與\n國外不同、蘇俄境內、每一美金易盧布一枚、而\n國外則每一美金可易盧布六枚、而盧布雖曰金\n盧布、仍爲紙幣、隨處可藏、於是搜查遂不得不\n嚴、其搜檢之處、則在車站上、故無論頭二三等\n之客、一律待遇、某君此次歸國、同車者有吾國\n小販賣商人之華僑、均乘二等車者、而俄人對於\n此輩、搜檢更嚴、如獲得違禁之物、不但充公、並\n且扣留其人、此外德人之入俄境者亦其衆、俄入\n亦甚注意、惟對於出境之搜檢、較之入境、則寬\n待多矣、",
+      "han_count": 205,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayout-plus-l-05-24cdbfffe37cf3",
+      "side": "left",
+      "program_order": 27,
+      "program_order_in_side": 1,
+      "gold_order": 47,
+      "gold_order_in_side": 21,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1283,
+        285,
+        1362,
+        845
+      ],
+      "box_halfpage_xyxy": [
+        1283,
+        285,
+        1362,
+        845
+      ],
+      "pred_text": "最粗濫院中之左遷者",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__015",
+      "side": "left",
+      "program_order": 28,
+      "program_order_in_side": 2,
+      "gold_order": 27,
+      "gold_order_in_side": 1,
+      "gold_char_pos": 2298,
+      "box_native_xyxy": [
+        1162,
+        288,
+        1298,
+        565
+      ],
+      "box_halfpage_xyxy": [
+        1162,
+        288,
+        1298,
+        565
+      ],
+      "pred_text": "臨時法院改組特區地方法院後、內\n部人員，轉動甚夥、其中如爲馮勳推\n事、初在鄭任法官、盧興原長臨時法\n院時、薦名往聘爲編書記官、未幾卽\n遷升候補推事、爲具忻騏才、此次竟",
+      "han_count": 70,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__018",
+      "side": "left",
+      "program_order": 29,
+      "program_order_in_side": 3,
+      "gold_order": 28,
+      "gold_order_in_side": 2,
+      "gold_char_pos": 2376,
+      "box_native_xyxy": [
+        1163,
+        569,
+        1283,
+        845
+      ],
+      "box_halfpage_xyxy": [
+        1163,
+        569,
+        1283,
+        845
+      ],
+      "pred_text": "未蟬聯、但越二日、改派葛爲特區地\n方法院檢察處主任書記官、葛初不\n顧、擬緝辦、經朋輩殷勸泐駕、葛始\n到差、自古賢明之士、每多左遷、官\n海浮沉、白雲蒼狗、葛復何所怨哉、",
+      "han_count": 67,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_1326_1930-04-12_0002to0003__left__001",
+      "side": "left",
+      "program_order": 30,
+      "program_order_in_side": 4,
+      "gold_order": 48,
+      "gold_order_in_side": 22,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        1087,
+        339,
+        1151,
+        692
+      ],
+      "box_halfpage_xyxy": [
+        1087,
+        339,
+        1151,
+        692
+      ],
+      "pred_text": "胡然而天之離昏",
+      "han_count": 7,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__003",
+      "side": "left",
+      "program_order": 31,
+      "program_order_in_side": 5,
+      "gold_order": 29,
+      "gold_order_in_side": 3,
+      "gold_char_pos": 2572,
+      "box_native_xyxy": [
+        678,
+        283,
+        1086,
+        836
+      ],
+      "box_halfpage_xyxy": [
+        678,
+        283,
+        1086,
+        836
+      ],
+      "pred_text": "胡會林、行十一、爲向請胡裴師侍郎幼士、原鴻皖籍、自其祖遷浙蕭山、遂\n家焉、胡居滬久之至方成倫者之妹文仙女士爲室、結褀經十五載、生子女\n七人、長男已十四歲季子居杭調情綦篤、胡憤控御術、與其兄胡九胡十、當\n以馳驅爲樂、江灣引翔港諸馬場、每見其擷鞍顧盼、得錦標以歸下而胡之\n技尤精、胡素不喜遊冶、狎妓舞博、但非所好、偶尋歡娛、必與方共，羣雌\n相値、視若無觀、以是膺兩綽號、一爲郎德山、蓋言胡不作他想之意也、一\n爲東方之范倫鐵諾、蓋胡雖非傅粉何郎、而態度溫存、足邀異性垂睞、故\n獲此榮銜也、胡方結晶品既繁、而去夏方復有如、胡不欲其妻受坐草之累\n、商墮之、方亦首肯、慾意七月間、竟以一賣藝女、使魚水之歡、風波頓起、\n初、胡與君入郎德山棧、郎弟藝海外、歸至滬、携三女、工舞蹈、婉艶出衆\n、長女名密娜者、益嫺盛人魄、抵滬後、央胡鼓吹、故常奏藝時、胡輒挈方\n偕賭、無何、胡漸獨往、方以其質換無寡人疾、亦不之疑、久之覺與密娜戀\n郁旋逐女、渡海遠避胡不忍捨、拋棄家室從之、迨論嫁婆、郎不顧胡媵\n其收貲要胡離原妻、始允其請、並約胡作齊費、供半子職、以郎乏嗣、唯中\n郎有妾耳、事聞於方、一痛纔絕、今胡已委託魏文翰律師代表向方離背、\n方之代友人、爲何世枚韓師、曾開庭一次、法官獨令和解、不知展屢之歡、\n能否重酬荷好也、",
+      "han_count": 454,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__022",
+      "side": "left",
+      "program_order": 32,
+      "program_order_in_side": 6,
+      "gold_order": 50,
+      "gold_order_in_side": 24,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        599,
+        288,
+        673,
+        834
+      ],
+      "box_halfpage_xyxy": [
+        599,
+        288,
+        673,
+        834
+      ],
+      "pred_text": "排慕蓮在徽州村官司 (蟬寒)",
+      "han_count": 11,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__012",
+      "side": "left",
+      "program_order": 33,
+      "program_order_in_side": 7,
+      "gold_order": 31,
+      "gold_order_in_side": 5,
+      "gold_char_pos": 3092,
+      "box_native_xyxy": [
+        541,
+        561,
+        598,
+        833
+      ],
+      "box_halfpage_xyxy": [
+        541,
+        561,
+        598,
+        833
+      ],
+      "pred_text": "拘押、亦未執行、姚派洪珮言爲代理\n人在徽訴追、因屯溪匪燹、案卷焚失",
+      "han_count": 28,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__004",
+      "side": "left",
+      "program_order": 34,
+      "program_order_in_side": 8,
+      "gold_order": 32,
+      "gold_order_in_side": 6,
+      "gold_char_pos": 3156,
+      "box_native_xyxy": [
+        1145,
+        855,
+        1351,
+        1132
+      ],
+      "box_halfpage_xyxy": [
+        1145,
+        855,
+        1351,
+        1132
+      ],
+      "pred_text": "、則又至滬補呈、故燒羅沙証字号、\n而分文未得、會去載、吳維如偶至滬\n、爲燒所獲、尋押所中六月、燒所延\n姚永勝律師以煙如在显季中年最幼\n、無力備還、任其口頭訂約、郡之田、\n距此後又杳無消息、姚律師乃具呈\n法院、請得執行懲役、交由姚之代理\n□達珠篩之好身手□",
+      "han_count": 103,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__007",
+      "side": "left",
+      "program_order": 35,
+      "program_order_in_side": 9,
+      "gold_order": 34,
+      "gold_order_in_side": 8,
+      "gold_char_pos": 3353,
+      "box_native_xyxy": [
+        1199,
+        1135,
+        1343,
+        1692
+      ],
+      "box_halfpage_xyxy": [
+        1199,
+        1135,
+        1343,
+        1692
+      ],
+      "pred_text": "恨僕命淂墮严康往事回憶空斷腸\n□漢口市面、近繞上海\n尤爲熱鬧、後城禺路綫\n花樓一帶、夜市恒至深\n夜、伎寮亦極發達、其中\n有韻應者、工吟詠、近作\n截句一端、爲錄如上、",
+      "han_count": 66,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__019",
+      "side": "left",
+      "program_order": 36,
+      "program_order_in_side": 10,
+      "gold_order": 33,
+      "gold_order_in_side": 7,
+      "gold_char_pos": 3240,
+      "box_native_xyxy": [
+        1052,
+        1150,
+        1155,
+        1408
+      ],
+      "box_halfpage_xyxy": [
+        1052,
+        1150,
+        1155,
+        1408
+      ],
+      "pred_text": "人洪珮言在徽起訴，請求將吳渝\n所有休寗南鄉溪頭村安裕堂之房\n屋地產扣押、交易所之流寄至今\n未已、亦商界之怪現狀也。",
+      "han_count": 50,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__016",
+      "side": "left",
+      "program_order": 37,
+      "program_order_in_side": 11,
+      "gold_order": 35,
+      "gold_order_in_side": 9,
+      "gold_char_pos": 3428,
+      "box_native_xyxy": [
+        1056,
+        1415,
+        1195,
+        1689
+      ],
+      "box_halfpage_xyxy": [
+        1056,
+        1415,
+        1195,
+        1689
+      ],
+      "pred_text": "口所謂何事夫人呑君老\n五、近在補祿里慧娟書\n萬、前數日、邀人張律師酌於白克路\n社邸並同往立道飯店狂舞、風采仍\n前、軼）\n□宣景琳女士、與太原公子脫離、已",
+      "han_count": 62,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_1326_1930-04-12_0002to0003__left__004",
+      "side": "left",
+      "program_order": 38,
+      "program_order_in_side": 12,
+      "gold_order": 49,
+      "gold_order_in_side": 23,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        985,
+        1224,
+        1044,
+        1560
+      ],
+      "box_halfpage_xyxy": [
+        985,
+        1224,
+        1044,
+        1560
+      ],
+      "pred_text": "碧安楽亙果然",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__001",
+      "side": "left",
+      "program_order": 39,
+      "program_order_in_side": 13,
+      "gold_order": 42,
+      "gold_order_in_side": 16,
+      "gold_char_pos": 4176,
+      "box_native_xyxy": [
+        759,
+        1143,
+        980,
+        1401
+      ],
+      "box_halfpage_xyxy": [
+        759,
+        1143,
+        980,
+        1401
+      ],
+      "pred_text": "去載八月、小花園文案琴背寓之\n三姨、一名吳瑜寶、延爲肇基律師\n登報聲明自由、嫁與客何月祖者、\n三姨之母吳現氏、因其女係押在\n本家楊三梢處、向楊索女不得、在\n臨時法院起訴、原判楊無罪、及至\n本年一月上訴、楊忽以略誘人曰\n罪、處徒刑六個月、除訴另由民事\n起訴、三姨嫁時已有孕數月、前",
+      "han_count": 116,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__002",
+      "side": "left",
+      "program_order": 40,
+      "program_order_in_side": 14,
+      "gold_order": 43,
+      "gold_order_in_side": 17,
+      "gold_char_pos": 4289,
+      "box_native_xyxy": [
+        757,
+        1409,
+        979,
+        1681
+      ],
+      "box_halfpage_xyxy": [
+        757,
+        1409,
+        979,
+        1681
+      ],
+      "pred_text": "月分姉後、根楊代已受過、參加此案\n、八日在特區法院開審時、三姨抱一\n彌月之嬰兒到堂、吳與氏聲請（）\n仙女回家、（二）飭楊代向何客索身\n價洋三千元（三、堂費律費四百餘元\n、由楊負担、三姨則聲言不願偕母歸\n、當退庭時、抱持三姨、促令還家、咆\n哮驅擾、經官令法警押出法庭、三姨\n始得隨代理律師乘汽車揚揚而去、",
+      "han_count": 122,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__006",
+      "side": "left",
+      "program_order": 41,
+      "program_order_in_side": 15,
+      "gold_order": 40,
+      "gold_order_in_side": 14,
+      "gold_char_pos": 3960,
+      "box_native_xyxy": [
+        749,
+        1691,
+        1336,
+        1969
+      ],
+      "box_halfpage_xyxy": [
+        749,
+        1691,
+        1336,
+        1969
+      ],
+      "pred_text": "梅妃出浴圖\n昔有名花梅老九者、（非梅蘭芳爲妓\n女所稱之梅老九）貌似歐女、故有洋\n囡囡之名、常與碧眼黄羅畫遊、迟則\n倦息家居、偶在遠旗中沐浴、春水戲\n鶯、至樂也、九識二蠟娜之妾孫二娘\n、一有螟蛉子、亦少年好事、前戴日、\n九在東方浴、方拂拭雪肩之際、少年\n鑽穴隙相窺、臨玻窗入室、欲爲兆代\n勞淨體、九大怒、驅之出、少年謂自\n係美意、乃被擋斥、惱而毆九、九披\n浴衣遁、一時覩者雲集、爭責少年非\n禮、然一幅梅妃出浴圖、紛傳於東方\n世界矣、（小英所\n有數月、詎於前日、兩人忽偕至北京\n影戲院觀片、極爲親暱、（綏）\n■賽春樓小老虎、面忽生痍、說者言\n虎變應有班文、而虎不悅、延朱保良\n女醫診治、粉而遂成」紳（影）\n口時屆清明、中山大道兩旁栽植法\n國梧桐樹、不下數萬本、極爲整齊、\n據提倡國貨人云、此項舶品、猾屬第\n一次進口、（怡）",
+      "han_count": 283,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "p5-a2-pp-doclayoutv3-05-37bb8da7a8de55",
+      "side": "left",
+      "program_order": 42,
+      "program_order_in_side": 16,
+      "gold_order": 39,
+      "gold_order_in_side": 13,
+      "gold_char_pos": 3935,
+      "box_native_xyxy": [
+        692,
+        846,
+        760,
+        1395
+      ],
+      "box_halfpage_xyxy": [
+        692,
+        846,
+        760,
+        1395
+      ],
+      "pred_text": "星月同輝之約法\n(紹昭)",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__005",
+      "side": "left",
+      "program_order": 43,
+      "program_order_in_side": 17,
+      "gold_order": 41,
+      "gold_order_in_side": 15,
+      "gold_char_pos": 4024,
+      "box_native_xyxy": [
+        535,
+        839,
+        687,
+        1393
+      ],
+      "box_halfpage_xyxy": [
+        535,
+        839,
+        687,
+        1393
+      ],
+      "pred_text": "公共租界電車公司買辦\n胡子興君、數歲前、譜北\n里一姝、名麗娟老五、五\n氏徐、小字秀珍、與胡咸\n情不惡、旋卽適胡、居同\n孚路大中里、生子女各\n一、至去夏間、胡要五與\n大婦其住於愛文義路景\n福里、唯五不與大婦相\n洽、遂另貸宅他處、近胡\n以節費起見、復欲五歸\n老宅、五乃延袁漢雲律\n婦同居、須有三條件、一\n充分保障大婦不得虐待\n、二代信所負借款、三先\n提出贍養基金費及子女\n將來救養費若干、尙不\n知胡得函後如何答覆、",
+      "han_count": 166,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_1326_1930-04-12_0002to0003__left__012",
+      "side": "left",
+      "program_order": 44,
+      "program_order_in_side": 18,
+      "gold_order": 44,
+      "gold_order_in_side": 18,
+      "gold_char_pos": 4541,
+      "box_native_xyxy": [
+        671,
+        1466,
+        735,
+        1820
+      ],
+      "box_halfpage_xyxy": [
+        671,
+        1466,
+        735,
+        1820
+      ],
+      "pred_text": "智慧珠光焰海",
+      "han_count": 6,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__020",
+      "side": "left",
+      "program_order": 45,
+      "program_order_in_side": 19,
+      "gold_order": 30,
+      "gold_order_in_side": 4,
+      "gold_char_pos": 3029,
+      "box_native_xyxy": [
+        269,
+        288,
+        604,
+        555
+      ],
+      "box_halfpage_xyxy": [
+        269,
+        288,
+        604,
+        555
+      ],
+      "pred_text": "等徽人吳寶如川如浩如翼如鏡如燦\n如六昆仲、在交易所風起雲涌之時、\n取九江路曲江里一室、辦一中國股\n公司、營業稱二時之冠、數年後、\n恐倒闭、影響甚大、說者謂吳氏昆仲\n每多賤以夫則待考、民十七冬、嘉\n興巨紳姚慕連君與吳等交易、吳曾\n向姚請得萬金、而以證券交易所股\n票四千元嬌逸銀行鈔票九千餘元浙\n路債票二百餘元鄂路債券百餘元作\n抵、其後償還若干、尙欠七千六百餘\n元、迄未理楚、姚控吳等於法院、判\n次奧廉償還、至執行時、吳等暫歸黃\n田行巖間、移文徽州法院、請將吳等",
+      "han_count": 195,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__011",
+      "side": "left",
+      "program_order": 46,
+      "program_order_in_side": 20,
+      "gold_order": 45,
+      "gold_order_in_side": 19,
+      "gold_char_pos": 4568,
+      "box_native_xyxy": [
+        579,
+        1405,
+        670,
+        1945
+      ],
+      "box_halfpage_xyxy": [
+        579,
+        1405,
+        670,
+        1945
+      ],
+      "pred_text": "紅珠老七、元字麗青、喜小說家言、十好讀李涵秋之廣陵潮、是書曾述\n伎、名紅珠、七慕其爲人、遂易今軸、近添「三嬌、長身玉立、如羲游臨風\n扭枝離露、七初欲以廣陵湖中妙珠之名名三、\n繼恐人謁耶書",
+      "han_count": 77,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_v3__jb_1326_1930-04-12_0002to0003__left__009",
+      "side": "left",
+      "program_order": 47,
+      "program_order_in_side": 21,
+      "gold_order": 51,
+      "gold_order_in_side": 25,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        461,
+        587,
+        529,
+        900
+      ],
+      "box_halfpage_xyxy": [
+        461,
+        587,
+        529,
+        900
+      ],
+      "pred_text": "壯滙探春記",
+      "han_count": 5,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__010",
+      "side": "left",
+      "program_order": 48,
+      "program_order_in_side": 22,
+      "gold_order": 36,
+      "gold_order_in_side": 10,
+      "gold_char_pos": 3598,
+      "box_native_xyxy": [
+        265,
+        559,
+        461,
+        767
+      ],
+      "box_halfpage_xyxy": [
+        265,
+        559,
+        461,
+        767
+      ],
+      "pred_text": "通來執僕傾觴、競尙洋酒、\n如勃蘭地威司格之類、已\n與花雕竹葉齊美、近又有\n金納氏巴德桶血酒者、推\n銷至滬、厥色黝黑、厥味少\n苦、似皮酒而較强、參甜水\n而回甘、西名斯篤、\n斯篤者壯也、中國素有壯",
+      "han_count": 77,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__008",
+      "side": "left",
+      "program_order": 49,
+      "program_order_in_side": 23,
+      "gold_order": 37,
+      "gold_order_in_side": 11,
+      "gold_char_pos": 3639,
+      "box_native_xyxy": [
+        263,
+        771,
+        454,
+        977
+      ],
+      "box_halfpage_xyxy": [
+        263,
+        771,
+        454,
+        977
+      ],
+      "pred_text": "麵之說、此可名壯酒、聞一\n瓶補力、伯仲牛乳、入夜暢\n飲、尤增興趣、南洋華僑多\n嗜之、年銷四十萬打、來滬\n推銷者、爲戈少佐 Major\nR.E.Goddard戈亦著作家\n卽將歸國、欲一覘海上花\n事、友人林振彬君燕之於",
+      "han_count": 72,
+      "is_empty": false,
+      "exact_match_in_gold": true
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__009",
+      "side": "left",
+      "program_order": 50,
+      "program_order_in_side": 24,
+      "gold_order": 38,
+      "gold_order_in_side": 12,
+      "gold_char_pos": 3751,
+      "box_native_xyxy": [
+        258,
+        982,
+        520,
+        1393
+      ],
+      "box_halfpage_xyxy": [
+        258,
+        982,
+        520,
+        1393
+      ],
+      "pred_text": "探春處、座有正廣和之馬\n君史君、源和之甘君費君\n葛君等、皆歐西籍、似均不\n常涉足花叢者、正廣和館\n貓牌壯酒、源和銷狼牌壯\n酒、以是兩家營業甚競爭、\n是夕卽以壯酒飲客、香似\n桂元而味如橄欖、傍花生\n爲西賓徽局六十餘人、北\n里名姝、網羅殆遍、坐客案\n興飆舉、壯酒數打、鯨歟頗\n費、主人偃績沽、以時委而\n止、主人林君以小謹脂盒\n香皂牙膏分贈諸伎、一時\n爲聲燕語、喧諸畫閣間、若\n花羣芳大媛之小報談、花\n罰珍之倡門批評、飛聊魂\n辨、俱足動聽、而富春樓老\n六之腰上槍、小喬紅之筆\n逗一曲、尤使人注意叫絶\n、少佐且謂將宜傳此盛\n况至英倫報紙焉、",
+      "han_count": 216,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__013",
+      "side": "left",
+      "program_order": 51,
+      "program_order_in_side": 25,
+      "gold_order": 46,
+      "gold_order_in_side": 20,
+      "gold_char_pos": 4736,
+      "box_native_xyxy": [
+        257,
+        1393,
+        338,
+        1947
+      ],
+      "box_halfpage_xyxy": [
+        257,
+        1393,
+        338,
+        1947
+      ],
+      "pred_text": "化身藏人而其欲企書中之人、悠然遐想、大有\n論變古人之意世風不變、彝古之習、滌除殆盡、不圖曲院尙復有此輩也\n成曰、七三亦可謂爲李涵秋之知音、如高齊雲等之於人間地獄說部也、",
+      "han_count": 74,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__014",
+      "side": "left",
+      "program_order": 52,
+      "program_order_in_side": 26,
+      "gold_order": 52,
+      "gold_order_in_side": 26,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        189,
+        1148,
+        242,
+        1512
+      ],
+      "box_halfpage_xyxy": [
+        189,
+        1148,
+        242,
+        1512
+      ],
+      "pred_text": "三、對象：凡年滿十六歲，具有初中以上文化程度，有志於從事農業生產，並具備一定勞動技能的青年，均可報名參加。\n四、報名：報名者應持本人的身份證、畢業證、勞動技能證等證明文件，向縣（市）勞動人事局或縣（市）農業局報名。\n五、考試：考試分兩部分，一是文化素質測試，二是勞動技能測試。",
+      "han_count": 114,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    },
+    {
+      "box_id": "hp_pl__jb_1326_1930-04-12_0002to0003__left__021",
+      "side": "left",
+      "program_order": 53,
+      "program_order_in_side": 27,
+      "gold_order": 53,
+      "gold_order_in_side": 27,
+      "gold_char_pos": null,
+      "box_native_xyxy": [
+        173,
+        1528,
+        235,
+        1694
+      ],
+      "box_halfpage_xyxy": [
+        173,
+        1528,
+        235,
+        1694
+      ],
+      "pred_text": "上飛多宗業種種可斷",
+      "han_count": 9,
+      "is_empty": false,
+      "exact_match_in_gold": false
+    }
+  ]
+}
