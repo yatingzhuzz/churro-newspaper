@@ -14,6 +14,10 @@ Design (one thing changes: the size of the crop the model sees):
               This scale is measured, not assumed: the script sends each whole spread once with
               max_tokens=1 and reads how many image tokens the server used for it.
   * Block outputs are joined in the pipeline's order and scored against the page gold.
+  * The whole spread is also read in one pass (baseline settings) and scored the same way, so
+    three numbers line up:  whole spread  ->  blocks at whole-page size  ->  blocks enlarged 2x.
+    The first step is the effect of splitting at the same character size; the second is the
+    effect of character size.
 
 Reading the result:
   score(page) far below score(2.0)  -> character size explains most of the gain from splitting
@@ -125,6 +129,7 @@ def main():
     ap.add_argument("--max_tokens", type=int, default=4096)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--limit", type=int, default=0, help="only the first N spreads (0 = all)")
+    ap.add_argument("--whole_max_tokens", type=int, default=20000, help="0 = skip the whole-spread reading")
     ap.add_argument("--out", default="results/block_resolution")
     a = ap.parse_args()
     raw = os.path.join(a.out, "raw")
@@ -166,6 +171,20 @@ def main():
     print("whole-page scale per spread: min %.2f  mean %.2f  max %.2f"
           % (min(page_scale.values()), statistics.mean(page_scale.values()), max(page_scale.values())))
 
+    # ---- 1b. read each whole spread in one pass, as the baseline does (long outputs; cached)
+    def run_whole(item):
+        d, path = item
+        fp = os.path.join(raw, d["spread_id"] + "__whole.json")
+        if os.path.exists(fp):
+            return
+        text, _ = call(a.server, a.model, whole_page_transport(Image.open(path)), a.whole_max_tokens)
+        json.dump({"text": text}, open(fp, "w", encoding="utf-8"), ensure_ascii=False)
+
+    if a.whole_max_tokens:
+        print(f"{len(spreads)} whole-spread requests")
+        with ThreadPoolExecutor(min(a.workers, 4)) as ex:
+            list(ex.map(run_whole, spreads))
+
     # ---- 2. read every block at every scale (cached; rerunning skips finished requests)
     jobs = [(d["spread_id"], path, b, sc) for d, path in spreads for b in d["boxes"] for sc in a.scales]
 
@@ -203,6 +222,13 @@ def main():
                 if r["image_tokens"] > 0:
                     check[sc].append(r["image_tokens"] * PATCH * PATCH / (w * h))
         variants["pipeline_json"] = {b["box_id"]: E.normalize(b["pred_text"]) for b in d["boxes"]}
+        if a.whole_max_tokens:
+            wt = E.flat_text(json.load(open(os.path.join(raw, d["spread_id"] + "__whole.json"), encoding="utf-8"))["text"])
+            rec, prec = bag(wt, gold)
+            rows.append({"spread": d["spread_id"], "era": d.get("era", ""), "scale": "whole",
+                         "page_scale": round(page_scale[d["spread_id"]], 3),
+                         "nls": round(100 * E.nls(wt, gold), 2), "nls_gold_order": float("nan"),
+                         "char_recall": round(100 * rec, 2), "char_precision": round(100 * prec, 2)})
         for sc, texts in variants.items():
             pred = " ".join(texts[b["box_id"]] for b in by_prog if texts[b["box_id"]])
             pred_gold_order = " ".join(texts[b["box_id"]] for b in by_gold if texts[b["box_id"]])
@@ -222,14 +248,15 @@ def main():
         v = [r[key] for r in rows if r["scale"] == sc and (era is None or r["era"] == era)]
         return statistics.mean(v) if v else float("nan")
 
-    order = a.scales + ["pipeline_json"]
+    order = (["whole"] if a.whole_max_tokens else []) + a.scales[::-1] + ["pipeline_json"]
     lines = [f"# Blocks read at different sizes ({len(spreads)} dev spreads, original CHURRO)", "",
              "| Block size | NLS, pipeline order | NLS, correct order | Characters found | Characters correct |",
              "|---|---|---|---|---|"]
-    name = {"2.0": "enlarged 2x (pipeline setting)", "1.0": "native size", "page": "shrunk to whole-page size",
+    name = {"whole": "whole spread in one pass (no blocks)", "2.0": "enlarged 2x (pipeline setting)", "1.0": "native size", "page": "shrunk to whole-page size",
             "pipeline_json": "reference: text stored in the pipeline's JSON (fine-tuned reader)"}
     for sc in order:
-        lines.append(f"| {name.get(sc, sc + 'x')} | {mean(sc, 'nls'):.1f} | {mean(sc, 'nls_gold_order'):.1f} | "
+        lines.append(f"| {name.get(sc, sc + 'x')} | {mean(sc, 'nls'):.1f} | "
+                     + ("n/a" if sc == "whole" else f"{mean(sc, 'nls_gold_order'):.1f}") + " | "
                      f"{mean(sc, 'char_recall'):.1f}% | {mean(sc, 'char_precision'):.1f}% |")
     eras = sorted({r["era"] for r in rows if r["era"]})
     if eras:
