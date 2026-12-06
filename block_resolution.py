@@ -44,6 +44,7 @@ import os
 import random
 import re
 import statistics
+import sys
 import time
 import urllib.request
 from collections import Counter
@@ -80,22 +81,34 @@ def call(server, model, img, max_tokens, mm_kwargs=None, timeout=1800):
         body["mm_processor_kwargs"] = mm_kwargs
     req = urllib.request.Request(server.rstrip("/") + "/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json"})
-    for attempt in range(4):
+    for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 d = json.load(r)
             break
         except Exception as e:       # the server can fail under memory pressure; wait and try again
             detail = e.read().decode("utf-8", "replace")[:300] if hasattr(e, "read") else ""
-            print(f"  request failed ({e}) {detail} -- try {attempt + 1} of 4", flush=True)
-            if attempt == 3:
-                log = "/content/vllm.log"
-                if os.path.exists(log):
-                    print("---- last lines of the server log ----\n" + open(log, errors="replace").read()[-2500:], flush=True)
+            print(f"  request failed ({e}) {detail} -- try {attempt + 1} of 3", flush=True)
+            if attempt == 2:
                 raise
-            time.sleep(20 * (attempt + 1))
+            time.sleep(float(os.environ.get("RETRY_WAIT", 15)) * (attempt + 1))
     ch = d["choices"][0]
     return ch["message"]["content"] or "", d.get("usage", {}).get("prompt_tokens", 0), ch.get("finish_reason", "")
+
+
+def dump(obj, fp):
+    """Write to a temporary name first so an interrupted run never leaves half a file."""
+    with open(fp + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False)
+    os.replace(fp + ".tmp", fp)
+
+
+def server_alive(server):
+    try:
+        urllib.request.urlopen(server.rstrip("/") + "/models", timeout=20)
+        return True
+    except Exception:
+        return False
 
 
 def whole_page_transport(img: Image.Image, max_side=2500) -> Image.Image:
@@ -180,26 +193,10 @@ def main():
             _, ptok, _ = call(a.server, a.model, sent, 1)       # default processor limits, as in the baseline
             seen = max(1, ptok - overhead) * PATCH * PATCH   # pixels the model actually worked with
             s = min(1.0, math.sqrt(seen / (img.width * img.height)))
-            json.dump({"native_wh": img.size, "sent_wh": sent.size, "image_tokens": ptok - overhead, "scale": s},
-                      open(fp, "w"))
+            dump({"native_wh": img.size, "sent_wh": sent.size, "image_tokens": ptok - overhead, "scale": s}, fp)
         page_scale[d["spread_id"]] = json.load(open(fp))["scale"]
     print("whole-page scale per spread: min %.2f  mean %.2f  max %.2f"
           % (min(page_scale.values()), statistics.mean(page_scale.values()), max(page_scale.values())))
-
-    # ---- 1b. read each whole spread in one pass, as the baseline does (long outputs; cached)
-    def run_whole(item):
-        d, path = item
-        fp = os.path.join(raw, d["spread_id"] + "__whole.json")
-        if os.path.exists(fp):
-            return
-        text, _, fin = call(a.server, a.model, whole_page_transport(Image.open(path)), a.whole_max_tokens)
-        json.dump({"text": text, "finish": fin}, open(fp, "w", encoding="utf-8"), ensure_ascii=False)
-
-    if a.whole_max_tokens:
-        print(f"{len(spreads)} whole-spread requests")
-        with ThreadPoolExecutor(min(a.workers, 2)) as ex:   # whole spreads are large: more at once can exhaust GPU memory
-            for i, _ in enumerate(ex.map(run_whole, spreads), 1):
-                print(f"  whole spread {i}/{len(spreads)} done", flush=True)
 
     # ---- 2. read every block at every scale (cached; rerunning skips finished requests)
     jobs = [(d["spread_id"], path, b, sc) for d, path in spreads for b in d["boxes"] for sc in a.scales]
@@ -216,18 +213,53 @@ def main():
         crop = scaled(Image.open(path).crop((x0, y0, x1, y1)), s)
         text, ptok, fin = call(a.server, a.model, crop, a.max_tokens,
                                {"min_pixels": MIN_PIXELS, "max_pixels": MAX_PIXELS})
-        json.dump({"text": text, "finish": fin, "scale": s, "sent_wh": crop.size, "image_tokens": ptok - overhead},
-                  open(fp, "w", encoding="utf-8"), ensure_ascii=False)
+        dump({"text": text, "finish": fin, "scale": s, "sent_wh": crop.size, "image_tokens": ptok - overhead}, fp)
 
-    print(f"{len(jobs)} block requests")
+    failed = []
+
+    def tolerant(fn):
+        """One bad request must not stop the run. If the server itself is gone, stop with exit code 3
+        (finished requests are on disk; start the server again and rerun)."""
+        def g(item):
+            try:
+                fn(item)
+            except Exception as e:
+                if not server_alive(a.server):
+                    print("!! the CHURRO server is not answering; stopping. Restart it and rerun.", flush=True)
+                    log = "/content/vllm.log"
+                    if os.path.exists(log):
+                        print("---- last lines of the server log ----\n"
+                              + open(log, errors="replace").read()[-2000:], flush=True)
+                    os._exit(3)
+                failed.append(str(e))
+        return g
+
+    print(f"{len(jobs)} block requests", flush=True)
     with ThreadPoolExecutor(a.workers) as ex:
-        for i, _ in enumerate(ex.map(run, jobs), 1):
+        for i, _ in enumerate(ex.map(tolerant(run), jobs), 1):
             if i % 50 == 0 or i == len(jobs):
                 print(f"  {i}/{len(jobs)} done", flush=True)
+
+    # ---- 2b. read each whole spread in one pass, as the baseline does (long outputs; cached).
+    #          After the blocks, so the main table does not depend on it.
+    def run_whole(item):
+        d, path = item
+        fp = os.path.join(raw, d["spread_id"] + "__whole.json")
+        if os.path.exists(fp):
+            return
+        text, _, fin = call(a.server, a.model, whole_page_transport(Image.open(path)), a.whole_max_tokens)
+        dump({"text": text, "finish": fin}, fp)
+
+    if a.whole_max_tokens:
+        print(f"{len(spreads)} whole-spread requests", flush=True)
+        with ThreadPoolExecutor(min(a.workers, 2)) as ex:   # whole spreads are large: more at once can exhaust GPU memory
+            for i, _ in enumerate(ex.map(tolerant(run_whole), spreads), 1):
+                print(f"  whole spread {i}/{len(spreads)} done", flush=True)
 
     # ---- 3. score
     rows, check = [], {sc: [] for sc in a.scales}
     limit_hits = {sc: [0, 0] for sc in a.scales}
+    missing_blocks, missing_whole = 0, 0
     for d, path in spreads:
         gold = E.flat_text(open(path[:-4] + ".xml", encoding="utf-8").read())
         by_prog = sorted(d["boxes"], key=lambda b: b["program_order"])
@@ -238,6 +270,10 @@ def main():
                 fp = os.path.join(raw, f"{b['box_id']}__{sc}.json")
                 if sc == "page" and not os.path.exists(fp):
                     fp = os.path.join(raw, f"{b['box_id']}__1.0.json")
+                if not os.path.exists(fp):
+                    missing_blocks += 1
+                    variants[sc][b["box_id"]] = ""
+                    continue
                 r = json.load(open(fp, encoding="utf-8"))
                 limit_hits[sc][0] += r.get("finish") == "length"
                 limit_hits[sc][1] += 1
@@ -246,8 +282,11 @@ def main():
                 if r["image_tokens"] > 0:
                     check[sc].append(r["image_tokens"] * PATCH * PATCH / (w * h))
         variants["pipeline_json"] = {b["box_id"]: E.normalize(b["pred_text"]) for b in d["boxes"]}
-        if a.whole_max_tokens:
-            wt = E.flat_text(json.load(open(os.path.join(raw, d["spread_id"] + "__whole.json"), encoding="utf-8"))["text"])
+        wfp = os.path.join(raw, d["spread_id"] + "__whole.json")
+        if a.whole_max_tokens and not os.path.exists(wfp):
+            missing_whole += 1
+        elif a.whole_max_tokens:
+            wt = E.flat_text(json.load(open(wfp, encoding="utf-8"))["text"])
             rec, prec = bag(wt, gold)
             rows.append({"spread": d["spread_id"], "era": d.get("era", ""), "scale": "whole",
                          "page_scale": round(page_scale[d["spread_id"]], 3),
@@ -311,8 +350,14 @@ def main():
     for sc in by_size:
         h, n = limit_hits[sc]
         lines.append(f"- {name.get(sc, sc)}: {h} of {n}")
+    if missing_blocks or missing_whole:
+        lines = [f"**INCOMPLETE: {missing_blocks} block readings and {missing_whole} whole-spread readings are missing.** "
+                 "Missing blocks count as empty text; the whole-spread row averages only the spreads that were read. "
+                 "Rerun to fill them in.", ""] + lines
     open(os.path.join(a.out, "summary.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("\n".join(lines))
+    if missing_blocks or missing_whole:
+        sys.exit(5)
 
 
 if __name__ == "__main__":
