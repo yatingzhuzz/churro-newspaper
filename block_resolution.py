@@ -44,6 +44,7 @@ import os
 import random
 import re
 import statistics
+import time
 import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -79,8 +80,20 @@ def call(server, model, img, max_tokens, mm_kwargs=None, timeout=1800):
         body["mm_processor_kwargs"] = mm_kwargs
     req = urllib.request.Request(server.rstrip("/") + "/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        d = json.load(r)
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                d = json.load(r)
+            break
+        except Exception as e:       # the server can fail under memory pressure; wait and try again
+            detail = e.read().decode("utf-8", "replace")[:300] if hasattr(e, "read") else ""
+            print(f"  request failed ({e}) {detail} -- try {attempt + 1} of 4", flush=True)
+            if attempt == 3:
+                log = "/content/vllm.log"
+                if os.path.exists(log):
+                    print("---- last lines of the server log ----\n" + open(log, errors="replace").read()[-2500:], flush=True)
+                raise
+            time.sleep(20 * (attempt + 1))
     ch = d["choices"][0]
     return ch["message"]["content"] or "", d.get("usage", {}).get("prompt_tokens", 0), ch.get("finish_reason", "")
 
@@ -184,7 +197,7 @@ def main():
 
     if a.whole_max_tokens:
         print(f"{len(spreads)} whole-spread requests")
-        with ThreadPoolExecutor(min(a.workers, 8)) as ex:
+        with ThreadPoolExecutor(min(a.workers, 2)) as ex:   # whole spreads are large: more at once can exhaust GPU memory
             for i, _ in enumerate(ex.map(run_whole, spreads), 1):
                 print(f"  whole spread {i}/{len(spreads)} done", flush=True)
 
