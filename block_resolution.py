@@ -10,6 +10,7 @@ Design (one thing changes: the size of the crop the model sees):
   * Each block is read at several scales of its native crop:
         2.0   the pipeline's setting (crop enlarged twofold)
         1.0   native pixels
+        0.5   half of native (a point on the size curve below whole-page size)
         page  the size the block has when the WHOLE spread is given to the model.
               This scale is measured, not assumed: the script sends each whole spread once with
               max_tokens=1 and reads how many image tokens the server used for it.
@@ -80,7 +81,8 @@ def call(server, model, img, max_tokens, mm_kwargs=None, timeout=1800):
                                  {"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         d = json.load(r)
-    return d["choices"][0]["message"]["content"] or "", d.get("usage", {}).get("prompt_tokens", 0)
+    ch = d["choices"][0]
+    return ch["message"]["content"] or "", d.get("usage", {}).get("prompt_tokens", 0), ch.get("finish_reason", "")
 
 
 def whole_page_transport(img: Image.Image, max_side=2500) -> Image.Image:
@@ -123,11 +125,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pages", required=True)
     ap.add_argument("--boxes", required=True)
-    ap.add_argument("--scales", nargs="*", default=["2.0", "1.0", "page"])
+    ap.add_argument("--scales", nargs="*", default=["2.0", "1.0", "page", "0.5"])
     ap.add_argument("--server", default="http://localhost:8000/v1")
     ap.add_argument("--model", default="churro")
-    ap.add_argument("--max_tokens", type=int, default=4096)
-    ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--max_tokens", type=int, default=1536, help="per block; a block rarely needs more than a few hundred")
+    ap.add_argument("--workers", type=int, default=16)
     ap.add_argument("--limit", type=int, default=0, help="only the first N spreads (0 = all)")
     ap.add_argument("--whole_max_tokens", type=int, default=20000, help="0 = skip the whole-spread reading")
     ap.add_argument("--out", default="results/block_resolution")
@@ -153,7 +155,7 @@ def main():
 
     # ---- 1. measure how large the whole spread is when the model reads it whole
     #         (text tokens of the prompt are measured with a 28x28 image and subtracted)
-    _, base = call(a.server, a.model, Image.new("RGB", (PATCH * 2, PATCH * 2), "white"), 1,
+    _, base, _ = call(a.server, a.model, Image.new("RGB", (PATCH * 2, PATCH * 2), "white"), 1,
                    {"min_pixels": MIN_PIXELS})
     overhead = base - 4
     page_scale = {}
@@ -162,7 +164,7 @@ def main():
         if not os.path.exists(fp):
             img = Image.open(path)
             sent = whole_page_transport(img)
-            _, ptok = call(a.server, a.model, sent, 1)       # default processor limits, as in the baseline
+            _, ptok, _ = call(a.server, a.model, sent, 1)       # default processor limits, as in the baseline
             seen = max(1, ptok - overhead) * PATCH * PATCH   # pixels the model actually worked with
             s = min(1.0, math.sqrt(seen / (img.width * img.height)))
             json.dump({"native_wh": img.size, "sent_wh": sent.size, "image_tokens": ptok - overhead, "scale": s},
@@ -177,13 +179,14 @@ def main():
         fp = os.path.join(raw, d["spread_id"] + "__whole.json")
         if os.path.exists(fp):
             return
-        text, _ = call(a.server, a.model, whole_page_transport(Image.open(path)), a.whole_max_tokens)
-        json.dump({"text": text}, open(fp, "w", encoding="utf-8"), ensure_ascii=False)
+        text, _, fin = call(a.server, a.model, whole_page_transport(Image.open(path)), a.whole_max_tokens)
+        json.dump({"text": text, "finish": fin}, open(fp, "w", encoding="utf-8"), ensure_ascii=False)
 
     if a.whole_max_tokens:
         print(f"{len(spreads)} whole-spread requests")
-        with ThreadPoolExecutor(min(a.workers, 4)) as ex:
-            list(ex.map(run_whole, spreads))
+        with ThreadPoolExecutor(min(a.workers, 8)) as ex:
+            for i, _ in enumerate(ex.map(run_whole, spreads), 1):
+                print(f"  whole spread {i}/{len(spreads)} done", flush=True)
 
     # ---- 2. read every block at every scale (cached; rerunning skips finished requests)
     jobs = [(d["spread_id"], path, b, sc) for d, path in spreads for b in d["boxes"] for sc in a.scales]
@@ -194,21 +197,24 @@ def main():
         if os.path.exists(fp):
             return
         s = page_scale[sid] if sc == "page" else float(sc)
+        if sc == "page" and abs(s - 1.0) < 0.03 and "1.0" in a.scales:
+            return          # same picture as the native crop: reuse that result when scoring
         x0, y0, x1, y1 = [int(round(v)) for v in b["box_native_xyxy"]]
         crop = scaled(Image.open(path).crop((x0, y0, x1, y1)), s)
-        text, ptok = call(a.server, a.model, crop, a.max_tokens,
-                          {"min_pixels": MIN_PIXELS, "max_pixels": MAX_PIXELS})
-        json.dump({"text": text, "scale": s, "sent_wh": crop.size, "image_tokens": ptok - overhead},
+        text, ptok, fin = call(a.server, a.model, crop, a.max_tokens,
+                               {"min_pixels": MIN_PIXELS, "max_pixels": MAX_PIXELS})
+        json.dump({"text": text, "finish": fin, "scale": s, "sent_wh": crop.size, "image_tokens": ptok - overhead},
                   open(fp, "w", encoding="utf-8"), ensure_ascii=False)
 
     print(f"{len(jobs)} block requests")
     with ThreadPoolExecutor(a.workers) as ex:
         for i, _ in enumerate(ex.map(run, jobs), 1):
-            if i % 200 == 0 or i == len(jobs):
-                print(f"  {i}/{len(jobs)} done")
+            if i % 50 == 0 or i == len(jobs):
+                print(f"  {i}/{len(jobs)} done", flush=True)
 
     # ---- 3. score
     rows, check = [], {sc: [] for sc in a.scales}
+    limit_hits = {sc: [0, 0] for sc in a.scales}
     for d, path in spreads:
         gold = E.flat_text(open(path[:-4] + ".xml", encoding="utf-8").read())
         by_prog = sorted(d["boxes"], key=lambda b: b["program_order"])
@@ -216,7 +222,12 @@ def main():
         variants = {sc: {} for sc in a.scales}
         for sc in a.scales:
             for b in d["boxes"]:
-                r = json.load(open(os.path.join(raw, f"{b['box_id']}__{sc}.json"), encoding="utf-8"))
+                fp = os.path.join(raw, f"{b['box_id']}__{sc}.json")
+                if sc == "page" and not os.path.exists(fp):
+                    fp = os.path.join(raw, f"{b['box_id']}__1.0.json")
+                r = json.load(open(fp, encoding="utf-8"))
+                limit_hits[sc][0] += r.get("finish") == "length"
+                limit_hits[sc][1] += 1
                 variants[sc][b["box_id"]] = E.flat_text(r["text"])
                 w, h = r["sent_wh"]
                 if r["image_tokens"] > 0:
@@ -248,11 +259,13 @@ def main():
         v = [r[key] for r in rows if r["scale"] == sc and (era is None or r["era"] == era)]
         return statistics.mean(v) if v else float("nan")
 
-    order = (["whole"] if a.whole_max_tokens else []) + a.scales[::-1] + ["pipeline_json"]
+    by_size = sorted(a.scales, key=lambda s: statistics.mean(page_scale.values()) if s == "page" else float(s))
+    order = (["whole"] if a.whole_max_tokens else []) + by_size + ["pipeline_json"]
     lines = [f"# Blocks read at different sizes ({len(spreads)} dev spreads, original CHURRO)", "",
              "| Block size | NLS, pipeline order | NLS, correct order | Characters found | Characters correct |",
              "|---|---|---|---|---|"]
-    name = {"whole": "whole spread in one pass (no blocks)", "2.0": "enlarged 2x (pipeline setting)", "1.0": "native size", "page": "shrunk to whole-page size",
+    name = {"whole": "whole spread in one pass (no blocks)", "2.0": "enlarged 2x (pipeline setting)", "1.0": "native size", "page": "whole-page size",
+            "0.5": "half of native size",
             "pipeline_json": "reference: text stored in the pipeline's JSON (fine-tuned reader)"}
     for sc in order:
         lines.append(f"| {name.get(sc, sc + 'x')} | {mean(sc, 'nls'):.1f} | "
@@ -281,6 +294,10 @@ def main():
             m = statistics.median(check[sc])
             lines.append(f"- {name.get(sc, sc)}: median {m:.2f}" + ("  <-- NOT near 1.0: the size was changed by the server; "
                          "do not trust this row" if not 0.8 <= m <= 1.25 else ""))
+    lines += ["", "Block outputs that ran into the token limit (the model kept writing, usually repeating):"]
+    for sc in by_size:
+        h, n = limit_hits[sc]
+        lines.append(f"- {name.get(sc, sc)}: {h} of {n}")
     open(os.path.join(a.out, "summary.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("\n".join(lines))
 
